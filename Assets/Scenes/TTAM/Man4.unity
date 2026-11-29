@@ -2268,7 +2268,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6455be64fbf609449e00c6044f3813d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MidiReader
-  contentMode: 2
+  contentMode: 3
   forcedTrackIndex: 2
   preferNamedTracks: 1
   requireDrumChannel: 1
