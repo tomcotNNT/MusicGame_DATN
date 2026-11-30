@@ -85,7 +85,8 @@ public abstract class EndGameBase : MonoBehaviour
     [SerializeField] protected int comboForStar = 20;
 
     [Header("Hiển thị")]
-    [SerializeField] private float showDelay = 2f;
+    [Tooltip("Chờ bao nhiêu giây sau khi bài kết thúc mới hiện bảng tổng kết")]
+    [SerializeField] private float showDelay = 1f;
     [SerializeField] private float letterDelay = 0.04f;
     [SerializeField] private float rowPause = 0.25f;
     [SerializeField] private float flyDuration = 0.6f;
@@ -98,13 +99,11 @@ public abstract class EndGameBase : MonoBehaviour
     [SerializeField] private AudioClip starSfx;
     [SerializeField] private AudioClip rollTickSfx;
 
-    [Header("Thanh 3 mốc sao trong lúc chơi (dựng bằng code)")]
-    [Tooltip("Bật = hiện thanh tiến độ 3 sao ở mép trên màn hình, sao sáng ngay khi đạt điều kiện")]
-    [SerializeField] private bool showStarHud = true;
+    [Header("HUD máu boss + thời gian bài (dựng bằng code)")]
+    [Tooltip("Bật = hiện thanh máu boss + thanh thời gian neon ở giữa mép trên, ẩn TimeLineBar / HPBoss cũ trong scene")]
+    [SerializeField] private bool showSongHud = true;
     [Tooltip("Vị trí so với giữa mép trên màn hình (khung 1920x1080). Y âm = dịch xuống")]
-    [SerializeField] private Vector2 starHudPosition = new Vector2(0f, -24f);
-    [Tooltip("Tỉ lệ kích thước thanh sao")]
-    [SerializeField, Range(0.5f, 1.5f)] private float starHudScale = 1f;
+    [SerializeField] private Vector2 songHudPosition = new Vector2(0f, -18f);
 
     /// <summary>Bảng kết quả đang hiện / chuẩn bị hiện -> menu Pause không được mở chồng lên.</summary>
     public static bool ResultShowing { get; private set; }
@@ -145,6 +144,16 @@ public abstract class EndGameBase : MonoBehaviour
 
     /// <summary>Tiến độ sao 3 lúc đang chơi (0..1, 1 = đã đạt). -1 = màn này không theo dõi được -> ẩn ô sao 3.</summary>
     protected virtual float LiveThirdStarProgress => -1f;
+
+    /// <summary>Máu boss còn lại lúc đang chơi (1 = đầy, 0 = đã hạ). -1 = màn này không theo dõi được boss.</summary>
+    public float LiveBossHpFraction
+    {
+        get
+        {
+            float p = LiveThirdStarProgress;
+            return p < 0f ? -1f : 1f - Mathf.Clamp01(p);
+        }
+    }
 
     /// <summary>Chữ ngắn dưới ô sao 3 trên thanh sao.</summary>
     protected virtual string ThirdStarShortLabel => "BOSS";
@@ -206,8 +215,8 @@ public abstract class EndGameBase : MonoBehaviour
 
         SubscribeSongEnded(true);
 
-        if (showStarHud)
-            StarProgressHUD.Create(this, starSfx, starHudPosition, starHudScale);
+        if (showSongHud)
+            NeonSongHUD.Create(this, songHudPosition);
     }
 
     protected virtual void OnDestroy()

@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable, IBossGateSpawner
+public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable, IBossGateSpawner, ISongEndInfo
 {
     public event Action SongEnded;
 
@@ -91,6 +91,13 @@ public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPaus
     public float SongTime => isPlaying ? clock.SongTime : 0f;
     public bool IsPlaying => isPlaying;
 
+    [Header("Kết thúc bài")]
+    [Tooltip("Bài kết thúc tại nốt cuối + đuôi (nhạc nhỏ dần), không chờ hết file nhạc")]
+    [SerializeField] private SongEnding songEnding = new SongEnding();
+
+    /// <summary>Mốc kết thúc bài (giây) - thanh thời gian chạy theo mốc này.</summary>
+    public float SongEndTime => songEnding.EndTime;
+
     /// <summary>Tổng số nốt của bài (biết sau khi StartSpawner). 0 = chưa bắt đầu. Thanh sao dùng để tính mốc.</summary>
     public int TotalNotes { get; private set; }
     public SubmarineController Boss => submarine;
@@ -146,6 +153,7 @@ public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPaus
         activeItems.Clear();
 
         clock.Start(musicSource, countdown);
+        songEnding.Setup(musicSource, spawnEvents[spawnEvents.Count - 1].time);
 
         isPlaying = true;
         diagStartedAt = Time.unscaledTime;
@@ -358,14 +366,17 @@ public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPaus
         if (songEnded || musicSource == null || musicSource.clip == null)
             return;
 
+        bool reachedEnd = songEnding.Tick(SongTime);
+
         bool finished =
             nextEventIndex >= spawnEvents.Count &&
-            SongTime >= musicSource.clip.length &&
+            reachedEnd &&
             activeItems.Count == 0;
 
         if (!finished) return;
 
         songEnded = true;
+        songEnding.Finish();
         isPlaying = false;
         SongEnded?.Invoke();
     }

@@ -427,6 +427,10 @@ MonoBehaviour:
   missWindow: 0.2
   showDebug: 0
   bossHpRatio: 0.85
+  earlyMissWindow: 0.15
+  songEnding:
+    tailAfterLastNote: 2
+    fadeOutDuration: 1.5
 --- !u!114 &25114627
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -487,9 +491,8 @@ MonoBehaviour:
   useNewResultPanel: 1
   starSfx: {fileID: 0}
   rollTickSfx: {fileID: 0}
-  showStarHud: 1
-  starHudPosition: {x: 0, y: -24}
-  starHudScale: 1
+  showSongHud: 1
+  songHudPosition: {x: 0, y: -18}
   pendingColor: {r: 0.6, g: 0.6, b: 0.6, a: 1}
   successColor: {r: 0.4, g: 1, b: 0.4, a: 1}
   failColor: {r: 1, g: 0.25, b: 0.25, a: 1}
@@ -2696,8 +2699,8 @@ MonoBehaviour:
   hitVFXPrefab: {fileID: 0}
   vfxDestroyTime: 1.5
   vfxOffset: {x: 0, y: 0, z: 0}
-  attackAudioSource: {fileID: 0}
-  attackHitSound: {fileID: 0}
+  attackAudioSource: {fileID: 25114628}
+  attackHitSound: {fileID: 8300000, guid: 2af577b25b2e1e3489a3ee714f2f5486, type: 3}
   attackTriggers:
   - Attack1
   - Attack2
@@ -5098,8 +5101,8 @@ MonoBehaviour:
   hitVFXPrefab: {fileID: 0}
   vfxDestroyTime: 1.5
   vfxOffset: {x: 0, y: 0, z: 0}
-  attackAudioSource: {fileID: 0}
-  attackHitSound: {fileID: 0}
+  attackAudioSource: {fileID: 25114628}
+  attackHitSound: {fileID: 8300000, guid: 2af577b25b2e1e3489a3ee714f2f5486, type: 3}
   attackTriggers:
   - Attack1
   - Attack2
@@ -6250,6 +6253,7 @@ MonoBehaviour:
   hpFill: {fileID: 1988056673}
   hpSmoothSpeed: 8
   spawnSoul: 1
+  soulLingerTime: 1.5
   soulIdleFrames:
   - {fileID: -9039793773806096620, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
   - {fileID: -3006340612993484250, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
@@ -11065,8 +11069,8 @@ MonoBehaviour:
   hitVFXPrefab: {fileID: 0}
   vfxDestroyTime: 1.5
   vfxOffset: {x: 0, y: 0, z: 0}
-  attackAudioSource: {fileID: 0}
-  attackHitSound: {fileID: 0}
+  attackAudioSource: {fileID: 25114628}
+  attackHitSound: {fileID: 8300000, guid: 2af577b25b2e1e3489a3ee714f2f5486, type: 3}
   attackTriggers:
   - Attack1
   - Attack2
