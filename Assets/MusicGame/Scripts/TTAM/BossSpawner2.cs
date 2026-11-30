@@ -14,6 +14,14 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
     [SerializeField] private Transform player;
     [SerializeField] private List<GameObject> enemyPrefabs = new List<GameObject>();
     [SerializeField] private bool avoidRepeat = true;
+
+    [Header("Vật phẩm theo giai đoạn máu boss")]
+    [Tooltip("Bật = giai đoạn 1 chỉ có Enemy Prefabs; giai đoạn 2 (máu <= 60%) thêm Phase 2 Prefabs; " +
+             "giai đoạn 3 (<= 30%) thêm Phase 3 Prefabs. Tắt = trộn ngẫu nhiên tất cả ngay từ đầu")]
+    [SerializeField] private bool itemsByBossPhase = true;
+    [SerializeField] private List<GameObject> phase2Prefabs = new List<GameObject>();
+    [SerializeField] private List<GameObject> phase3Prefabs = new List<GameObject>();
+    private GameObject lastPrefab;
     [SerializeField] private ComboSystem comboSystem;
 
     [Header("Hit Points")]
@@ -50,6 +58,15 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
     [Range(0.1f, 1f)]
     [SerializeField] private float bossHpRatio = 1f;
 
+    [Header("Điểm xuất phát của dơi")]
+    [Tooltip("Bật = dơi bay vào từ mép màn hình phía làn đó (quãng dài -> bay nhanh, rõ hướng, không chồng nhau). " +
+             "Tắt = bay ra từ tay boss (quãng ngắn)")]
+    [SerializeField] private bool spawnFromScreenEdge = true;
+    [Tooltip("Xuất phát ngoài mép màn hình bao xa (đơn vị thế giới)")]
+    [SerializeField] private float edgeMargin = 0.8f;
+    [Tooltip("Xuất phát cao hơn vạch đánh bao nhiêu (bay chéo xuống)")]
+    [SerializeField] private float edgeHeight = 1.2f;
+
     [Header("Debug")]
     [SerializeField] private bool showDebug = true;
 
@@ -80,7 +97,6 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
     private readonly List<ActiveEnemy> activeEnemies = new List<ActiveEnemy>();
     private readonly float[] lastSpawnTimeOnLane = { -999f, -999f };
 
-    private int lastPrefabIndex = -1;
     private int nextEventIndex;
 
     private readonly SongClock clock = new SongClock();
@@ -456,6 +472,18 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
     // SPAWN ENEMY
     // =========================================
 
+    // Mép màn hình phía làn: trái -> ngoài mép trái, phải -> ngoài mép phải
+    private Vector3 EdgeStart(bool isLeft, Transform hitPoint)
+    {
+        Camera cam = Camera.main;
+        if (cam == null || !cam.orthographic || hitPoint == null)
+            return boss.GetDropPosition();
+
+        float halfWidth = cam.orthographicSize * cam.aspect;
+        float x = cam.transform.position.x + (isLeft ? -1f : 1f) * (halfWidth + edgeMargin);
+        return new Vector3(x, hitPoint.position.y + edgeHeight, hitPoint.position.z);
+    }
+
     private bool SpawnEnemy(int lane, float hitTime, float spawnTime) =>
         SpawnEnemy(lane, hitTime, spawnTime, boss.GetDropPosition());
 
@@ -483,6 +511,9 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
         Transform hitPoint = isLeft
             ? hitPointLeft
             : hitPointRight;
+
+        if (spawnFromScreenEdge)
+            start = EdgeStart(isLeft, hitPoint);
 
 
         GameObject obj = Instantiate(
@@ -613,39 +644,34 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
 
     private GameObject GetRandomPrefab()
     {
-        if (enemyPrefabs == null || enemyPrefabs.Count == 0)
-            return null;
-
-        List<int> valid = new List<int>();
-
-        for (int i = 0; i < enemyPrefabs.Count; i++)
+        // Danh sách được phép theo giai đoạn máu boss (giai đoạn càng cao càng nhiều loại vật phẩm)
+        var pool = new List<GameObject>();
+        void AddAll(List<GameObject> list)
         {
-            if (enemyPrefabs[i] != null)
-                valid.Add(i);
+            if (list == null) return;
+            foreach (GameObject g in list) if (g != null) pool.Add(g);
         }
 
-        if (valid.Count == 0)
+        int phase = boss != null ? boss.Phase : 1;
+        AddAll(enemyPrefabs);
+        if (!itemsByBossPhase || phase >= 2) AddAll(phase2Prefabs);
+        if (!itemsByBossPhase || phase >= 3) AddAll(phase3Prefabs);
+
+        if (pool.Count == 0)
             return null;
 
-        int pick = valid[
-            UnityEngine.Random.Range(0, valid.Count)
-        ];
+        GameObject pick = pool[UnityEngine.Random.Range(0, pool.Count)];
 
-        if (avoidRepeat && valid.Count > 1)
+        // Tránh 2 lần liền nhau cùng 1 loại
+        if (avoidRepeat && pool.Count > 1)
         {
             int guard = 0;
-
-            while (pick == lastPrefabIndex && guard++ < 10)
-            {
-                pick = valid[
-                    UnityEngine.Random.Range(0, valid.Count)
-                ];
-            }
+            while (pick == lastPrefab && guard++ < 10)
+                pick = pool[UnityEngine.Random.Range(0, pool.Count)];
         }
 
-        lastPrefabIndex = pick;
-
-        return enemyPrefabs[pick];
+        lastPrefab = pick;
+        return pick;
     }
 
     // =========================================

@@ -12,11 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f68ab6cdf0bad1d4496d76fce63011d0, type: 3}
   m_Name: Level2
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  levelName: 
-  music: {fileID: 8300000, guid: 2567ca1470ce20146ba19e263ca54b41, type: 3}
-  midiFileName: apalonbeats-halloween-music-597071-edited.mid
+  levelName: Game Streaming
+  music: {fileID: 8300000, guid: c8b94cb43212cb24193dc457ac7e2ed1, type: 3}
+  midiFileName: monume-game-streaming-636275_auto.mid
   forcedTrackIndex: -1
   timeOffset: 0
+  extraSongs:
+  - songName: Monume Game
+    music: {fileID: 8300000, guid: 73ecf30ce5190e445a119d261f595ba0, type: 3}
+    midiFileName: monume-game-636273_auto.mid
+    forcedTrackIndex: -1
+    timeOffset: 0
+    minNoteDistanceOverride: 0
   noteSpeed: 5
   difficulty: 1
   minNoteDistanceOverride: 0

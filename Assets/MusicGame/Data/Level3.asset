@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelName: Level 3
   music: {fileID: 8300000, guid: 45a964d51e335654f87a3f8feb13d1a6, type: 3}
-  midiFileName: Man3.mid
+  midiFileName: Man3_auto.mid
   forcedTrackIndex: -1
   timeOffset: 0
   noteSpeed: 5
   difficulty: 1
-  minNoteDistanceOverride: 0.6
+  minNoteDistanceOverride: 0

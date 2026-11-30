@@ -28,6 +28,8 @@ public class PlayerController2 : MonoBehaviour
     [Header("Attack Sound")]
     [SerializeField] private AudioSource attackAudioSource;
     [SerializeField] private AudioClip attackHitSound;
+    [Tooltip("Âm lượng tiếng đánh trúng (0-1). Nguồn phát dùng chung với READY/GO nên chỉnh ở đây, không chỉnh AudioSource")]
+    [SerializeField, Range(0f, 1f)] private float attackHitVolume = 0.5f;
 
     [Header("Attack Animation")]
     [SerializeField] private string[] attackTriggers =
@@ -256,7 +258,7 @@ public class PlayerController2 : MonoBehaviour
     private void PlayAttackSound()
     {
         if (attackAudioSource != null && attackHitSound != null)
-            if (AudioPrefs.SfxOn) attackAudioSource.PlayOneShot(attackHitSound);
+            if (AudioPrefs.SfxOn) attackAudioSource.PlayOneShot(attackHitSound, attackHitVolume);
     }
 
     private void SpawnHitVFX(Vector3 position)
