@@ -459,7 +459,7 @@ MonoBehaviour:
   comboStarCap: 100
   scoreForStar: 10000
   comboForStar: 20
-  showDelay: 2
+  showDelay: 1
   letterDelay: 0.04
   rowPause: 0.25
   flyDuration: 0.6
