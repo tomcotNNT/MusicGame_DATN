@@ -176,6 +176,10 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
         clock.Start(musicSource, countdown);
         songEnding.Setup(musicSource, spawnEvents[spawnEvents.Count - 1].time);
 
+        // Boss chuyển động theo phách bài hát (idle, phồng nhịp, hào quang, đổi phía lúc nghỉ)
+        boss.SetRhythm(() => SongTime, midiReader.Bpm);
+        lastIdleBeat = int.MinValue;
+
         isPlaying = true;
 
         Debug.Log($"[Man2] Bắt đầu bài: {spawnEvents.Count} sự kiện, nốt đầu tại {spawnEvents[0].time:F2}s, đếm ngược {countdown:F2}s");
@@ -240,9 +244,49 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
             return;
 
         SpawnUpcomingEnemies();
+        TryIdleTeleport();
 
         CheckMissedEnemies();
         CheckSongEnd();
+    }
+
+    // =========================================
+    // ĐỔI PHÍA LÚC NGHỈ (đúng phách, không bao giờ chen vào lúc chuẩn bị thả dơi)
+    // =========================================
+
+    private int lastIdleBeat = int.MinValue;
+
+    private void TryIdleTeleport()
+    {
+        if (!boss.IdleTeleportEnabled || boss.IsDefeated || boss.IsTeleporting ||
+            spawnEventCoroutine != null || SongTime < 0f || midiReader.Bpm <= 1f)
+            return;
+
+        // Chỉ khi nốt kế tiếp còn xa: đủ thời gian nhảy đi rồi nhảy về mà không trễ dơi
+        if (nextEventIndex < spawnEvents.Count)
+        {
+            float nextPrepare = PrepareTime(spawnEvents[nextEventIndex]);
+            if (nextPrepare - SongTime < boss.TeleportTotalDuration * 2f + 0.3f)
+                return;
+        }
+
+        if (boss.TimeSinceTeleport < boss.IdleTeleportMinGap)
+            return;
+
+        // Đúng đầu phách chẵn
+        int beat = Mathf.FloorToInt(SongTime * midiReader.Bpm / 60f);
+        if (beat == lastIdleBeat) return;
+        lastIdleBeat = beat;
+        if (beat % 2 != 0) return;
+
+        boss.TeleportToOtherPoint();
+    }
+
+    // Lúc bắt đầu chuẩn bị 1 sự kiện: đủ cho dịch chuyển + vung tay trước khi thả dơi
+    private float PrepareTime(MidiSpawnEvent ev)
+    {
+        float spawnTime = Mathf.Max(0f, ev.time - travelDuration);
+        return spawnTime - boss.TeleportTotalDuration - boss.SummonLead;
     }
 
     // =========================================
@@ -267,10 +311,8 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
         // Nốt quá sát đầu bài: spawn ngay khi hết đếm ngược, quái bay nhanh hơn để vẫn kịp nhịp
         float spawnTime = Mathf.Max(0f, ev.time - travelDuration);
 
-        // Bắt đầu chuẩn bị trước khi cần spawn
-        float prepareTime = spawnTime - boss.TeleportTotalDuration;
-
-        if (SongTime < prepareTime)
+        // Bắt đầu chuẩn bị trước khi cần spawn (dịch chuyển + vung tay)
+        if (SongTime < PrepareTime(ev))
             return;
 
         nextEventIndex++;
@@ -315,21 +357,51 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
         // Lane 1 = Point B (phải)
         bool targetPointA = targetLane == 0;
 
-        // Nếu Boss chưa ở đúng vị trí thì dịch chuyển
+        // Thời điểm boss vung tay: sớm hơn lúc thả dơi đúng khung "tung dơi" của clip summon
+        float castTime = spawnTime - boss.SummonLead;
+
+        // Phân thân (nếu có): đứng ở phía kia, dơi của làn đó bay ra từ tay phân thân
+        int cloneLane = -1;
+        Vector3 cloneDrop = Vector3.zero;
+
         if (boss.IsAtPointA != targetPointA)
         {
-            boss.MoveToLane(targetLane);
+            float available = castTime - SongTime;
 
-            // Chờ Vanish -> di chuyển -> Appear hoàn thành
-            while (boss.IsTeleporting)
+            if (available >= boss.MinTeleportTime)
             {
-                if (boss.IsDefeated)
-                {
-                    spawnEventCoroutine = null;
-                    yield break;
-                }
+                // Đủ thời gian: dịch chuyển (nhanh hơn bình thường nếu nốt dồn)
+                boss.TeleportTo(targetPointA, Mathf.Min(available, boss.TeleportTotalDuration));
 
-                yield return null;
+                while (boss.IsTeleporting)
+                {
+                    if (boss.IsDefeated)
+                    {
+                        spawnEventCoroutine = null;
+                        yield break;
+                    }
+
+                    yield return null;
+                }
+            }
+            else
+            {
+                // Không kịp dịch chuyển: phân thân hiện ra ở phía đó tung dơi thay boss
+                cloneLane = targetLane;
+                cloneDrop = boss.SummonClone(targetPointA, available);
+            }
+        }
+
+        // Giai đoạn 3: nốt 2 bên cùng lúc -> phân thân ở phía bên kia cùng tung dơi
+        if (cloneLane < 0 && boss.Phase >= 3 && ev.lanes.Count > 1)
+        {
+            int bossLane = boss.IsAtPointA ? 0 : 1;
+            foreach (int lane in ev.lanes)
+            {
+                if (lane == bossLane) continue;
+                cloneLane = lane;
+                cloneDrop = boss.SummonClone(lane == 0, castTime - SongTime);
+                break;
             }
         }
 
@@ -338,6 +410,25 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
             spawnEventCoroutine = null;
             yield break;
         }
+
+        // Chờ tới lúc vung tay (khung tung dơi rơi đúng lúc dơi bay ra)
+        while (SongTime < castTime)
+        {
+            if (boss.IsDefeated)
+            {
+                spawnEventCoroutine = null;
+                yield break;
+            }
+
+            yield return null;
+        }
+
+        // Boss tự vung tay nếu còn làn nào boss phải thả (phân thân tự vung tay riêng)
+        bool bossCasts = false;
+        foreach (int lane in ev.lanes)
+            if (lane != cloneLane) bossCasts = true;
+        if (bossCasts)
+            boss.PlayAttack();
 
         // Chờ đến đúng thời điểm spawn đã tính từ MIDI
         while (SongTime < spawnTime)
@@ -351,13 +442,11 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
             yield return null;
         }
 
-        // Boss chạy Attack1 trước khi thả dơi
-        boss.PlayAttack();
-
         // Nếu có hợp âm, spawn các lane trong cùng sự kiện
         foreach (int lane in ev.lanes)
         {
-            SpawnEnemy(lane, ev.time, spawnTime);
+            Vector3 start = lane == cloneLane ? cloneDrop : boss.GetDropPosition();
+            SpawnEnemy(lane, ev.time, spawnTime, start);
         }
 
         spawnEventCoroutine = null;
@@ -367,7 +456,10 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
     // SPAWN ENEMY
     // =========================================
 
-    private bool SpawnEnemy(int lane, float hitTime, float spawnTime)
+    private bool SpawnEnemy(int lane, float hitTime, float spawnTime) =>
+        SpawnEnemy(lane, hitTime, spawnTime, boss.GetDropPosition());
+
+    private bool SpawnEnemy(int lane, float hitTime, float spawnTime, Vector3 start)
     {
         bool isLeft = lane == 0;
 
@@ -392,7 +484,6 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
             ? hitPointLeft
             : hitPointRight;
 
-        Vector3 start = boss.GetDropPosition();
 
         GameObject obj = Instantiate(
             prefab,
@@ -475,6 +566,7 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
 
                 if (comboSystem != null)
                     comboSystem.MissNote();
+                    boss.OnPlayerMiss();
 
                 // Cho cơ chế màn (ví dụ quái phát nổ ở Màn 4) biết vị trí bị bỏ lỡ
                 RhythmEvents.RaiseNoteMissed(e.rhythm.transform.position, e.rhythm.IsLeft);
@@ -615,7 +707,8 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
 
         activeEnemies.Remove(target);
 
-        boss.TakeHit();
+        // Perfect -> đủ chuỗi thì boss loạng choạng
+        boss.TakeHit(comboSystem != null && bestError <= comboSystem.PerfectWindow);
 
         // Spawner là nơi DUY NHẤT báo trúng cho ComboSystem (EnemyRhythm không báo nữa)
         if (comboSystem != null)
@@ -721,6 +814,7 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
 
         if (comboSystem != null)
             comboSystem.MissNote();
+            boss.OnPlayerMiss();
 
         RhythmEvents.RaiseNoteMissed(early.rhythm.transform.position, early.rhythm.IsLeft);
         Destroy(early.rhythm.gameObject);
