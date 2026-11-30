@@ -1,4 +1,23 @@
+using System.Collections.Generic;
 using UnityEngine;
+
+/// <summary>
+/// Một bài nhạc thay thế cho màn (nhạc + MIDI + chỉnh riêng).
+/// </summary>
+[System.Serializable]
+public class SongVariant
+{
+    public string songName;
+    public AudioClip music;
+    [Tooltip("Tên file trong StreamingAssets/MIDI")]
+    public string midiFileName;
+    [Tooltip("-1 = tự chọn track")]
+    public int forcedTrackIndex = -1;
+    [Tooltip("Dịch toàn bộ nốt (giây)")]
+    public float timeOffset = 0f;
+    [Tooltip("0 = dùng của màn. >0 = khoảng cách tối thiểu giữa 2 nốt (giây)")]
+    public float minNoteDistanceOverride = 0f;
+}
 
 [CreateAssetMenu(fileName = "LevelData", menuName = "Rhythm/Level Data")]
 public class LevelData : ScriptableObject
@@ -17,6 +36,10 @@ public class LevelData : ScriptableObject
 
     [Tooltip("Dịch toàn bộ nốt (giây). Dương = key đến muộn hơn, âm = sớm hơn")]
     public float timeOffset = 0f;
+
+    [Header("Bài thay thế (chọn ngẫu nhiên)")]
+    [Tooltip("Thêm bài vào đây: mỗi lần vào màn sẽ bốc ngẫu nhiên 1 bài trong (bài chính ở trên + các bài này), không trùng bài vừa chơi")]
+    public List<SongVariant> extraSongs = new List<SongVariant>();
 
     [Header("Gameplay")]
     [Tooltip("Tốc độ key (unit/giây)")]
@@ -42,5 +65,54 @@ public class LevelData : ScriptableObject
             case 3:  return 0.15f;
             default: return 0.10f;
         }
+    }
+
+    // Bài vừa chơi của từng màn, để lần sau tránh trùng
+    private static readonly Dictionary<string, int> lastPicked = new Dictionary<string, int>();
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStatics() => lastPicked.Clear();
+
+    /// <summary>Tên bài đang dùng (bài chính lấy levelName hoặc tên AudioClip).</summary>
+    public string CurrentSongName =>
+        !string.IsNullOrEmpty(levelName) ? levelName : (music != null ? music.name : name);
+
+    /// <summary>
+    /// Bốc ngẫu nhiên 1 bài. Không có bài thay thế -> trả về chính asset này.
+    /// Có -> trả về bản sao tạm (không sửa asset gốc) đã thay nhạc + MIDI.
+    /// </summary>
+    public LevelData PickRandomSong()
+    {
+        var valid = new List<SongVariant>();
+        foreach (var v in extraSongs)
+            if (v != null && v.music != null && !string.IsNullOrWhiteSpace(v.midiFileName))
+                valid.Add(v);
+
+        if (valid.Count == 0)
+            return this;
+
+        int total = valid.Count + 1;            // 0 = bài chính
+        int last = lastPicked.TryGetValue(name, out int prev) ? prev : -1;
+
+        int pick = Random.Range(0, total);
+        if (pick == last)
+            pick = (pick + 1 + Random.Range(0, total - 1)) % total;
+        lastPicked[name] = pick;
+
+        if (pick == 0)
+            return this;
+
+        SongVariant song = valid[pick - 1];
+        LevelData copy = Instantiate(this);
+        copy.name = name;
+        copy.levelName = song.songName;
+        copy.music = song.music;
+        copy.midiFileName = song.midiFileName;
+        copy.forcedTrackIndex = song.forcedTrackIndex;
+        copy.timeOffset = song.timeOffset;
+        if (song.minNoteDistanceOverride > 0f)
+            copy.minNoteDistanceOverride = song.minNoteDistanceOverride;
+        copy.extraSongs = new List<SongVariant>();
+        return copy;
     }
 }
