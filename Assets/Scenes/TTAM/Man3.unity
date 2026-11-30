@@ -274,8 +274,8 @@ MonoBehaviour:
   judgeMode: 1
   greatCombo: 5
   perfectCombo: 10
-  perfectWindow: 0.06
-  greatWindow: 0.12
+  perfectWindow: 0.08
+  greatWindow: 0.15
   untimedGrade: 1
   comboLabelText: {fileID: 1609016684}
   comboNumberText: {fileID: 1566575456}

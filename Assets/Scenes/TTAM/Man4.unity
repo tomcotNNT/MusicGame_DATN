@@ -274,8 +274,8 @@ MonoBehaviour:
   judgeMode: 1
   greatCombo: 5
   perfectCombo: 10
-  perfectWindow: 0.06
-  greatWindow: 0.12
+  perfectWindow: 0.08
+  greatWindow: 0.15
   untimedGrade: 1
   comboLabelText: {fileID: 1609016684}
   comboNumberText: {fileID: 1566575456}
@@ -402,7 +402,7 @@ MonoBehaviour:
   maxLaneImbalance: 2
   hitWindow: 0.15
   missWindow: 0.2
-  showDebug: 1
+  showDebug: 0
   bossHpRatio: 0.9
 --- !u!114 &25114634
 MonoBehaviour:
@@ -3837,7 +3837,7 @@ MonoBehaviour:
   - Attack2
   - Attack3
   hurtTrigger: Hurt
-  showDebug: 1
+  showDebug: 0
 --- !u!114 &873599008 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4060049083328188880, guid: 15be0d319aede794fbaf307e4ccfa2d8, type: 3}
@@ -4938,7 +4938,7 @@ MonoBehaviour:
   - Attack2
   - Attack3
   hurtTrigger: Hurt
-  showDebug: 1
+  showDebug: 0
 --- !u!1 &1060471404
 GameObject:
   m_ObjectHideFlags: 0
@@ -12661,7 +12661,7 @@ MonoBehaviour:
   - Attack1
   - Attack3
   hurtTrigger: Hurt
-  showDebug: 1
+  showDebug: 0
 --- !u!4 &8432812381672651461
 Transform:
   m_ObjectHideFlags: 0

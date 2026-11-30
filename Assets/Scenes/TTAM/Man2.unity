@@ -295,8 +295,8 @@ MonoBehaviour:
   judgeMode: 1
   greatCombo: 5
   perfectCombo: 10
-  perfectWindow: 0.06
-  greatWindow: 0.12
+  perfectWindow: 0.08
+  greatWindow: 0.15
   untimedGrade: 1
   comboLabelText: {fileID: 1609016684}
   comboNumberText: {fileID: 1566575456}
@@ -495,7 +495,7 @@ MonoBehaviour:
   spawnOnStart: 0
   missWindow: 0.2
   bossHpRatio: 0.85
-  showDebug: 1
+  showDebug: 0
 --- !u!1 &25239947
 GameObject:
   m_ObjectHideFlags: 0
@@ -1051,7 +1051,7 @@ MonoBehaviour:
   hurtTrigger: Hurt
   perfectScore: 100
   goodScore: 50
-  showDebug: 1
+  showDebug: 0
 --- !u!95 &118611397
 Animator:
   serializedVersion: 7
@@ -5124,7 +5124,7 @@ MonoBehaviour:
   hurtTrigger: Hurt
   perfectScore: 100
   goodScore: 50
-  showDebug: 1
+  showDebug: 0
 --- !u!95 &655034031
 Animator:
   serializedVersion: 7
@@ -17382,7 +17382,7 @@ MonoBehaviour:
   hurtTrigger: Hurt
   perfectScore: 100
   goodScore: 50
-  showDebug: 1
+  showDebug: 0
 --- !u!114 &6690636474042459063
 MonoBehaviour:
   m_ObjectHideFlags: 0
