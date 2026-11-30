@@ -27,6 +27,8 @@ public class ComboSystem : MonoBehaviour
 
     [Header("Timing Window (chế độ Timing, giây lệch so với nốt)")]
     [SerializeField, Min(0.005f)] private float perfectWindow = 0.06f;
+    /// <summary>Lệch tối đa (giây) vẫn tính Perfect.</summary>
+    public float PerfectWindow => perfectWindow;
     [SerializeField, Min(0.01f)] private float greatWindow = 0.12f;
     [Tooltip("Lần trúng không có thông tin thời gian (item, đạn nhặt...) được tính mức này")]
     [SerializeField] private ScoreSystem.ScoreGrade untimedGrade = ScoreSystem.ScoreGrade.Great;
