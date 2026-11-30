@@ -475,7 +475,7 @@ public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPaus
             return;
 
         defeatHandled = true;
-        ClearActiveItems();
+        ClearActiveItems(floatAway: true);
 
         if (showDebug)
             Debug.Log("[Man3] Boss bị hạ tại " + SongTime.ToString("F2") + "s -> ngừng sinh nốt, nhạc chạy tới hết bài");
@@ -483,16 +483,61 @@ public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPaus
         BossGate.RaiseDefeated(this);
     }
 
-    // Xoá nốt đang bay mà không tính Miss
-    private void ClearActiveItems()
+    // Xoá nốt đang bay mà không tính Miss.
+    // floatAway = true: rác nổi lên, nhỏ dần và tan như bong bóng (lúc tàu nổ); false: xoá ngay (SKIP)
+    private void ClearActiveItems(bool floatAway = false)
     {
         foreach (FallingItem item in activeItems)
         {
-            if (item != null)
+            if (item == null)
+                continue;
+
+            if (floatAway)
+                StartCoroutine(FloatAwayAndDestroy(item));
+            else
                 Destroy(item.gameObject);
         }
 
         activeItems.Clear();
+    }
+
+    private System.Collections.IEnumerator FloatAwayAndDestroy(FallingItem item)
+    {
+        item.enabled = false;   // ngừng tự rơi theo nhạc
+
+        Transform t = item.transform;
+        Vector3 start = t.position;
+        Vector3 startScale = t.localScale;
+        SpriteRenderer[] renderers = item.GetComponentsInChildren<SpriteRenderer>();
+        Color[] from = new Color[renderers.Length];
+        for (int i = 0; i < renderers.Length; i++)
+            from[i] = renderers[i].color;
+
+        float drift = UnityEngine.Random.Range(-0.4f, 0.4f);
+        const float duration = 0.9f;
+        float time = 0f;
+
+        while (time < duration && item != null)
+        {
+            time += Time.deltaTime;
+            float k = Mathf.Clamp01(time / duration);
+
+            t.position = start + new Vector3(Mathf.Sin(k * Mathf.PI * 3f) * 0.15f + drift * k, 1.8f * k, 0f);
+            t.localScale = startScale * Mathf.Lerp(1f, 0.3f, k);
+
+            for (int i = 0; i < renderers.Length; i++)
+            {
+                if (renderers[i] == null) continue;
+                Color c = from[i];
+                c.a = from[i].a * (1f - k);
+                renderers[i].color = c;
+            }
+
+            yield return null;
+        }
+
+        if (item != null)
+            Destroy(item.gameObject);
     }
 
     /// <summary>Nút SKIP sau khi hạ boss: vào bảng tổng kết ngay, không chờ hết bài.</summary>

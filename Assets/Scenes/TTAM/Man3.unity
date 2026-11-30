@@ -405,7 +405,7 @@ MonoBehaviour:
   maxLaneImbalance: 2
   hitWindow: 0.15
   missWindow: 0.2
-  showDebug: 1
+  showDebug: 0
   bossHpRatio: 0.9
 --- !u!114 &25114635
 MonoBehaviour:
@@ -3608,7 +3608,7 @@ MonoBehaviour:
   attackTriggers:
   - Attack
   hurtTrigger: Hurt
-  showDebug: 1
+  showDebug: 0
 --- !u!82 &865453642
 AudioSource:
   m_ObjectHideFlags: 0
@@ -4693,7 +4693,7 @@ MonoBehaviour:
   attackTriggers:
   - Attack
   hurtTrigger: Hurt
-  showDebug: 1
+  showDebug: 0
 --- !u!82 &1053951332
 AudioSource:
   m_ObjectHideFlags: 0
@@ -8736,6 +8736,37 @@ MonoBehaviour:
   hpSmoothSpeed: 8
   defeatShakeDuration: 1.17
   defeatShakeMagnitude: 1.03
+  explodeOnDefeat: 1
+  explosionFrames:
+  - {fileID: 2800000, guid: 1403fd0806de893469def68f328322b5, type: 3}
+  - {fileID: 2800000, guid: 4c15f9763cf5a944883e17ada2a2938f, type: 3}
+  - {fileID: 2800000, guid: dd06d84f73f3d774390986231e8c0797, type: 3}
+  - {fileID: 2800000, guid: aa5beeb388753d94e8bd1f0fcd21a4f0, type: 3}
+  - {fileID: 2800000, guid: 22131d27fb885b84a9a248e5daa7bb25, type: 3}
+  - {fileID: 2800000, guid: 4c0365dfbe247fc4688bbb133ceb707f, type: 3}
+  - {fileID: 2800000, guid: bc126ed8a53dc4d4cb19d0fbcb62ee57, type: 3}
+  explosionFps: 14
+  explosionScale: 4
+  explosionBursts: 3
+  burstInterval: 0.22
+  burstSpread: {x: 1.2, y: 0.5}
+  sinkDistance: 3
+  sinkTime: 1.6
+  seaLayers:
+  - graphic: {fileID: 1689918214}
+    sprite: {fileID: 0}
+    pollutedTint: {r: 0.45, g: 0.5, b: 0.35, a: 1}
+  - graphic: {fileID: 1591839033}
+    sprite: {fileID: 0}
+    pollutedTint: {r: 0.58, g: 0.6, b: 0.45, a: 1}
+  - graphic: {fileID: 306096762}
+    sprite: {fileID: 0}
+    pollutedTint: {r: 0.5, g: 0.55, b: 0.4, a: 1}
+  - graphic: {fileID: 1386829998}
+    sprite: {fileID: 0}
+    pollutedTint: {r: 0.5, g: 0.55, b: 0.4, a: 1}
+  seaRestoreDelay: 0.4
+  seaRestoreTime: 2.5
 --- !u!95 &1699163247
 Animator:
   serializedVersion: 7
@@ -11748,7 +11779,7 @@ MonoBehaviour:
   attackTriggers:
   - Attack2
   hurtTrigger: Hurt
-  showDebug: 1
+  showDebug: 0
 --- !u!4 &8432812381672651461
 Transform:
   m_ObjectHideFlags: 0
