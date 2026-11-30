@@ -75,8 +75,12 @@ public class Boss1Controller : MonoBehaviour
     [SerializeField] private float hpSmoothSpeed = 8f;
 
     [Header("Hồn boss sau khi chết (bossHpRatio < 1 -> còn nốt)")]
-    [Tooltip("Bật = boss hết máu thì hồn bay lên, nốt còn lại bay ra từ tay hồn")]
+    [Tooltip("Bật = boss hết máu thì hồn tách khỏi xác bay lên (hiệu ứng kết liễu Màn 1). " +
+             "Cổng Boss X%: sau khi boss bị hạ không còn nốt, hồn chỉ bay lên rồi tan")]
     [SerializeField] private bool spawnSoul = true;
+    [Tooltip("Hồn lơ lửng bao lâu (giây) rồi tan biến - giai điệu bị đánh cắp được giải thoát. " +
+             "0 = hồn ở lại tới khi hiện bảng tổng kết")]
+    [SerializeField, Min(0f)] private float soulLingerTime = 1.5f;
     [Tooltip("Các khung hồn lơ lửng (lặp). Trống = dùng Soul Sprite / hình boss lúc còn đứng")]
     [SerializeField] private Sprite[] soulIdleFrames;
     [Tooltip("Các khung hồn tung chiêu (chạy 1 lần mỗi khi thả nốt)")]
@@ -408,6 +412,10 @@ public class Boss1Controller : MonoBehaviour
 
             if (hasFrames)
                 soul.SetFrames(soulIdleFrames, soulCastFrames, soulFps);
+
+            // Cổng Boss X%: không còn nốt để tung -> hồn lơ lửng một lúc rồi tan
+            if (soulLingerTime > 0f)
+                StartCoroutine(DissolveSoulAfter(soulRiseTime + soulLingerTime));
         }
 
         // Xác mờ dần (không làm gì nếu boss đã bị huỷ)
@@ -433,6 +441,14 @@ public class Boss1Controller : MonoBehaviour
         }
 
         defeatRoutine = null;
+    }
+
+    private IEnumerator DissolveSoulAfter(float delay)
+    {
+        yield return new WaitForSeconds(delay);
+
+        if (soul != null)
+            soul.Dissolve();
     }
 
     private void OnDestroy()

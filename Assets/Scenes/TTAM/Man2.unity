@@ -494,7 +494,7 @@ MonoBehaviour:
   minSpawnInterval: 0.15
   spawnOnStart: 0
   missWindow: 0.2
-  bossHpRatio: 1
+  bossHpRatio: 0.85
   showDebug: 1
 --- !u!1 &25239947
 GameObject:

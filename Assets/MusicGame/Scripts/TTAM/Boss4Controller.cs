@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -41,6 +42,25 @@ public class Boss4Controller : MonoBehaviour
     [Tooltip("Image kiểu Filled (Image Type = Filled, Fill Method = Horizontal)")]
     [SerializeField] private Image hpFill;
     [SerializeField] private float hpSmoothSpeed = 8f;
+
+    [Header("Kết liễu (Màn 4): hoá đá rồi rơi xuống vực")]
+    [Tooltip("Bật = boss hết máu thì đứng khựng, hoá đá (xám dần), rồi rơi xuống vực. Tắt = chạy anim Die như cũ")]
+    [SerializeField] private bool petrifyOnDefeat = true;
+    [Tooltip("Màu đá (nhân với màu sprite)")]
+    [SerializeField] private Color stoneColor = new Color(0.55f, 0.55f, 0.6f, 1f);
+    [Tooltip("Thời gian chuyển sang màu đá (giây)")]
+    [SerializeField, Min(0.05f)] private float petrifyTime = 0.8f;
+    [Tooltip("Đứng hoá đá bao lâu rồi mới rơi (giây)")]
+    [SerializeField, Min(0f)] private float holdBeforeFall = 0.6f;
+    [Tooltip("Gia tốc rơi (đơn vị world / giây^2)")]
+    [SerializeField, Min(0.1f)] private float fallGravity = 20f;
+    [Tooltip("Xoay khi rơi (độ / giây, 0 = không xoay)")]
+    [SerializeField] private float fallSpinSpeed = 30f;
+    [Tooltip("Rơi xuống bao xa (đơn vị world) thì ẩn hẳn - đặt đủ để ra khỏi màn hình")]
+    [SerializeField, Min(1f)] private float fallDistance = 14f;
+    [Tooltip("Hiệu ứng đá vụn / bụi khi bắt đầu rơi (tuỳ chọn)")]
+    [SerializeField] private GameObject rubbleVfxPrefab;
+    [SerializeField, Min(0f)] private float rubbleVfxLifetime = 2f;
 
     public static event Action AnyBossDefeated;
 
@@ -121,6 +141,7 @@ public class Boss4Controller : MonoBehaviour
         if (animator != null)
         {
             ResetAllTriggers();
+            animator.speed = 1f;   // bỏ trạng thái khựng của lần hoá đá trước
             animator.Rebind();
             animator.Update(0f);
         }
@@ -144,8 +165,15 @@ public class Boss4Controller : MonoBehaviour
         if (animator != null)
         {
             ResetAllTriggers();   // tránh Attack / Hit chen vào lúc đang chết
-            animator.SetTrigger(dieHash);
+
+            if (petrifyOnDefeat)
+                animator.speed = 0f;          // đứng khựng ở tư thế hiện tại
+            else
+                animator.SetTrigger(dieHash);
         }
+
+        if (petrifyOnDefeat)
+            StartCoroutine(PetrifyAndFall());
 
         if (cameraShake != null)
             cameraShake.Shake(defeatShakeDuration, defeatShakeMagnitude);
@@ -154,6 +182,65 @@ public class Boss4Controller : MonoBehaviour
 
         if (destroyAfterDie > 0f)
             Destroy(gameObject, destroyAfterDie);
+    }
+
+    // Màn 4: hoá đá (xám dần) -> đứng một nhịp -> rơi xuống vực, xoay nhẹ -> ẩn hẳn
+    private IEnumerator PetrifyAndFall()
+    {
+        SpriteRenderer[] renderers = GetComponentsInChildren<SpriteRenderer>();
+        Color[] from = new Color[renderers.Length];
+        for (int i = 0; i < renderers.Length; i++)
+            from[i] = renderers[i].color;
+
+        // 1. Hoá đá
+        float time = 0f;
+        while (time < petrifyTime)
+        {
+            time += Time.deltaTime;
+            float k = Mathf.Clamp01(time / petrifyTime);
+
+            for (int i = 0; i < renderers.Length; i++)
+            {
+                if (renderers[i] == null) continue;
+                Color stone = from[i] * stoneColor;
+                stone.a = from[i].a;
+                renderers[i].color = Color.Lerp(from[i], stone, k);
+            }
+
+            yield return null;
+        }
+
+        if (holdBeforeFall > 0f)
+            yield return new WaitForSeconds(holdBeforeFall);
+
+        // 2. Rơi xuống vực
+        if (rubbleVfxPrefab != null)
+        {
+            GameObject vfx = Instantiate(rubbleVfxPrefab, transform.position, Quaternion.identity);
+            if (rubbleVfxLifetime > 0f)
+                Destroy(vfx, rubbleVfxLifetime);
+        }
+
+        if (cameraShake != null)
+            cameraShake.Shake(0.25f, 0.2f);
+
+        Vector3 start = transform.position;
+        float speed = 0f;
+        float fallen = 0f;
+
+        while (fallen < fallDistance)
+        {
+            speed += fallGravity * Time.deltaTime;
+            fallen += speed * Time.deltaTime;
+
+            transform.position = start + Vector3.down * fallen;
+            transform.Rotate(0f, 0f, fallSpinSpeed * Time.deltaTime);
+
+            yield return null;
+        }
+
+        foreach (SpriteRenderer r in renderers)
+            if (r != null) r.enabled = false;
     }
 
     public void PlayAttack()

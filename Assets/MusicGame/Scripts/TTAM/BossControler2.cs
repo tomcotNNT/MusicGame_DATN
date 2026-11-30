@@ -58,6 +58,14 @@ public class BossController2 : MonoBehaviour
     [SerializeField] private float defeatShakeDuration = 0.6f;
     [SerializeField] private float defeatShakeMagnitude = 0.4f;
 
+    [Header("Kết liễu (Màn 2): ma cà rồng tan biến")]
+    [Tooltip("Bật = boss hết máu thì chạy Die, sau đó Vanish và mờ dần, không xuất hiện lại")]
+    [SerializeField] private bool vanishOnDefeat = true;
+    [Tooltip("Chờ bao lâu (giây) sau khi Die rồi mới tan biến")]
+    [SerializeField, Min(0f)] private float defeatVanishDelay = 0.6f;
+    [Tooltip("Thời gian mờ dần tới khi biến mất hẳn (giây)")]
+    [SerializeField, Min(0.05f)] private float defeatFadeTime = 0.8f;
+
     public static event Action AnyBossDefeated;
 
     public int MaxHp { get; private set; }
@@ -244,6 +252,9 @@ public class BossController2 : MonoBehaviour
             Shake(defeatShakeDuration, defeatShakeMagnitude);
 
             AnyBossDefeated?.Invoke();
+
+            if (vanishOnDefeat)
+                StartCoroutine(VanishForever());
         }
     }
 
@@ -340,6 +351,46 @@ public class BossController2 : MonoBehaviour
 
         isTeleporting = false;
         teleportCoroutine = null;
+    }
+
+    // Boss bị hạ: Die -> Vanish + VFX -> mờ dần rồi ẩn hẳn (không quay lại)
+    private IEnumerator VanishForever()
+    {
+        if (defeatVanishDelay > 0f)
+            yield return new WaitForSeconds(defeatVanishDelay);
+
+        if (animator != null)
+        {
+            animator.ResetTrigger(vanishHash);
+            animator.SetTrigger(vanishHash);
+        }
+
+        SpawnTeleportVFX(transform.position);
+
+        SpriteRenderer[] renderers = GetComponentsInChildren<SpriteRenderer>();
+        Color[] from = new Color[renderers.Length];
+        for (int i = 0; i < renderers.Length; i++)
+            from[i] = renderers[i].color;
+
+        float time = 0f;
+        while (time < defeatFadeTime)
+        {
+            time += Time.deltaTime;
+            float k = 1f - Mathf.Clamp01(time / defeatFadeTime);
+
+            for (int i = 0; i < renderers.Length; i++)
+            {
+                if (renderers[i] == null) continue;
+                Color c = from[i];
+                c.a = from[i].a * k;
+                renderers[i].color = c;
+            }
+
+            yield return null;
+        }
+
+        foreach (SpriteRenderer r in renderers)
+            if (r != null) r.enabled = false;
     }
 
     private void SnapToCurrentPoint()

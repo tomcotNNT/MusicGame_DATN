@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
+public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable, IBossGateSpawner
 {
     public event Action SongEnded;
 
@@ -61,6 +61,16 @@ public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPaus
     [Tooltip("Máu boss = số nốt x tỉ lệ này. 1 = phải trúng hết mọi nốt mới hạ được")]
     [Range(0.1f, 1f)]
     [SerializeField] private float bossHpRatio = 1f;
+
+    [Header("Chống spam")]
+    [Tooltip("Bấm sớm hơn cửa sổ trúng trong khoảng này (giây) thì nốt sắp tới cùng làn bị tính Miss. " +
+             "Spam liên tục luôn chạm vùng này trước nên không ăn được nốt. 0 = tắt")]
+    [SerializeField, Min(0f)] private float earlyMissWindow = 0.15f;
+
+    private bool defeatHandled;
+
+    /// <summary>Boss đã bị hạ trong bài này chưa (cổng Boss X%).</summary>
+    public bool BossDefeated => submarine != null && submarine.IsDefeated;
 
     private class MidiSpawnEvent
     {
@@ -130,6 +140,7 @@ public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPaus
 
         nextEventIndex = 0;
         songEnded = false;
+        defeatHandled = false;
         lastSpawnTimeOnLane[0] = -999f;
         lastSpawnTimeOnLane[1] = -999f;
         activeItems.Clear();
@@ -260,6 +271,10 @@ public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPaus
                 break;
 
             nextEventIndex++;
+
+            // Boss đã bị hạ: không sinh nốt nữa (vẫn tăng chỉ số để bài kết thúc đúng lúc)
+            if (BossDefeated)
+                continue;
 
             bool dropped = false;
             foreach (int lane in ev.lanes)
@@ -423,7 +438,10 @@ public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPaus
         }
 
         if (target == null)
+        {
+            TryEarlyMiss(isLeft);
             return false;
+        }
 
         hitPosition = target.transform.position;
 
@@ -441,7 +459,94 @@ public class SubmarineRhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPaus
         if (comboSystem != null)
             comboSystem.HitNoteTimed(bestError);
 
+        CheckBossDefeated();
+
         return true;
+    }
+
+    // =========================================
+    // CỔNG BOSS X% + CHỐNG SPAM
+    // =========================================
+
+    // Boss vừa hết máu: xoá nốt đang bay (không tính Miss) và báo hạ boss đúng 1 lần
+    private void CheckBossDefeated()
+    {
+        if (defeatHandled || !BossDefeated)
+            return;
+
+        defeatHandled = true;
+        ClearActiveItems();
+
+        if (showDebug)
+            Debug.Log("[Man3] Boss bị hạ tại " + SongTime.ToString("F2") + "s -> ngừng sinh nốt, nhạc chạy tới hết bài");
+
+        BossGate.RaiseDefeated(this);
+    }
+
+    // Xoá nốt đang bay mà không tính Miss
+    private void ClearActiveItems()
+    {
+        foreach (FallingItem item in activeItems)
+        {
+            if (item != null)
+                Destroy(item.gameObject);
+        }
+
+        activeItems.Clear();
+    }
+
+    /// <summary>Nút SKIP sau khi hạ boss: vào bảng tổng kết ngay, không chờ hết bài.</summary>
+    public void SkipToEnd()
+    {
+        if (songEnded)
+            return;
+
+        songEnded = true;
+        isPlaying = false;
+        ClearActiveItems();
+
+        if (musicSource != null)
+            musicSource.Stop();
+
+        SongEnded?.Invoke();
+    }
+
+    // Chống spam: không có nốt trong cửa sổ trúng nhưng nốt cùng làn sắp tới đang cách
+    // (hitWindow, hitWindow + earlyMissWindow] -> bấm quá sớm, nốt đó bị tính Miss.
+    private void TryEarlyMiss(bool isLeft)
+    {
+        if (earlyMissWindow <= 0f)
+            return;
+
+        float now = SongTime;
+        FallingItem early = null;
+        float nearest = float.MaxValue;
+
+        foreach (FallingItem item in activeItems)
+        {
+            if (item == null || item.IsLeft != isLeft)
+                continue;
+
+            float ahead = item.HitTime - now;   // > 0: nốt chưa tới
+
+            if (ahead > hitWindow && ahead <= hitWindow + earlyMissWindow && ahead < nearest)
+            {
+                nearest = ahead;
+                early = item;
+            }
+        }
+
+        if (early == null)
+            return;
+
+        activeItems.Remove(early);
+        PlayHitPointAnimation(early.IsLeft, false);
+
+        if (comboSystem != null)
+            comboSystem.MissNote();
+
+        RhythmEvents.RaiseNoteMissed(early.transform.position, early.IsLeft);
+        Destroy(early.gameObject);
     }
 
     public void StopSpawner()

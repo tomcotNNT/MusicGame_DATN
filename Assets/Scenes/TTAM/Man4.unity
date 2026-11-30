@@ -403,7 +403,7 @@ MonoBehaviour:
   hitWindow: 0.15
   missWindow: 0.2
   showDebug: 1
-  bossHpRatio: 1
+  bossHpRatio: 0.9
 --- !u!114 &25114634
 MonoBehaviour:
   m_ObjectHideFlags: 0
