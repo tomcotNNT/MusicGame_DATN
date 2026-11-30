@@ -426,7 +426,7 @@ MonoBehaviour:
   hitWindow: 0.15
   missWindow: 0.2
   showDebug: 1
-  bossHpRatio: 0.8
+  bossHpRatio: 0.1
 --- !u!114 &25114627
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6223,6 +6223,18 @@ MonoBehaviour:
   defeatShakeMagnitude: 0.4
   hpFill: {fileID: 1988056673}
   hpSmoothSpeed: 8
+  spawnSoul: 1
+  soulSprite: {fileID: 0}
+  soulTint: {r: 0.62, g: 0.78, b: 1, a: 1}
+  soulAlpha: 0.5
+  soulRise: 1.5
+  soulDelay: 0.35
+  soulRiseTime: 0.8
+  soulBobAmplitude: 0.12
+  soulBobSpeed: 2.2
+  soulSortingOffset: 1
+  corpseFadeTo: 0.35
+  corpseFadeTime: 1
 --- !u!1 &966395961
 GameObject:
   m_ObjectHideFlags: 0

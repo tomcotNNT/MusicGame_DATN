@@ -253,16 +253,16 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
 
             nextEventIndex++;
 
-            bool dropped = false;
+            int droppedCount = 0;
             foreach (int lane in ev.lanes)
             {
                 if (DropItem(lane, ev.time, dropTime))
-                    dropped = true;
+                    droppedCount++;
             }
 
-            // Mỗi lần thả thì rung màn (hợp âm chỉ rung một lần)
-            if (dropped)
-                boss.Shake();
+            // Mỗi lần thả thì rung màn (hợp âm chỉ rung một lần). Thả 2 làn cùng lúc -> boss ra đòn mạnh
+            if (droppedCount > 0)
+                boss.Shake(droppedCount > 1);
         }
     }
 
