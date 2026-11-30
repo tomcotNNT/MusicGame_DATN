@@ -5,7 +5,7 @@ using UnityEngine.UI;
 /// <summary>
 /// Màn hình phủ khi boss bị hạ (tự tạo, không cần đặt trong scene):
 ///   - Chữ "BOSS DEFEATED!" bật to rồi mờ dần.
-///   - Nút "SKIP >>" ở góc phải dưới: bấm để vào bảng tổng kết ngay, không phải nghe hết bài.
+///   - Nút "SKIP >>" ở giữa màn hình, dưới chữ: bấm để vào bảng tổng kết ngay, không phải nghe hết bài.
 /// Tự biến mất khi bảng tổng kết hiện ra.
 /// </summary>
 public class BossDefeatOverlay : MonoBehaviour
@@ -45,10 +45,10 @@ public class BossDefeatOverlay : MonoBehaviour
 
         skipButton = NeonUI.MakeButton(transform, "SKIP >>", NeonUI.Violet, Vector2.zero,
                                        new Vector2(260f, 90f), 40f, OnSkip, font);
-        // Góc phải dưới, chừa chỗ cho nút bấm làn
-        skipButton.anchorMin = skipButton.anchorMax = new Vector2(1f, 0f);
-        skipButton.pivot = new Vector2(1f, 0f);
-        skipButton.anchoredPosition = new Vector2(-40f, 260f);
+        // Giữa màn hình, ngay dưới chữ BOSS DEFEATED! (tránh xa 2 nút bấm làn ở 2 góc dưới)
+        skipButton.anchorMin = skipButton.anchorMax = new Vector2(0.5f, 0.5f);
+        skipButton.pivot = new Vector2(0.5f, 0.5f);
+        skipButton.anchoredPosition = new Vector2(0f, -40f);
 
         skipButtonComp = skipButton.GetComponent<Button>();
         skipGroup = skipButton.gameObject.AddComponent<CanvasGroup>();

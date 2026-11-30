@@ -36,6 +36,12 @@ public class PlayerControllerSub : MonoBehaviour
     [Tooltip("Trigger chạy khi để lọt / hụt nốt")]
     [SerializeField] private string hurtTrigger = "Hurt";
 
+    [Header("Quay mặt theo làn")]
+    [Tooltip("Bật: đánh làn trái thì nhân vật quay sang trái, làn phải thì quay sang phải")]
+    [SerializeField] private bool faceLane = true;
+    [Tooltip("Sprite gốc đang nhìn sang phải thì để bật")]
+    [SerializeField] private bool spriteFacesRight = true;
+
     [Header("Debug")]
     [SerializeField] private bool showDebug = true;
 
@@ -103,7 +109,7 @@ public class PlayerControllerSub : MonoBehaviour
         if (spawner == null || !spawner.IsPlaying)
             return;
 
-        // Không lật sprite khi đánh trái / phải
+        FaceLane(isLeft);
 
         // đánh trước, biết trúng/trượt rồi mới chọn animation
         bool hit = spawner.TryHit(isLeft, out Vector3 hitPos);
@@ -124,6 +130,15 @@ public class PlayerControllerSub : MonoBehaviour
             if (missOnEmptyPress && comboSystem != null)
                 comboSystem.MissNote();
         }
+    }
+
+    // Quay mặt về phía làn vừa đánh (giữ nguyên hướng cho tới lần đánh sau)
+    private void FaceLane(bool isLeft)
+    {
+        if (!faceLane || spriteRenderer == null)
+            return;
+
+        spriteRenderer.flipX = spriteFacesRight ? isLeft : !isLeft;
     }
 
     // =========================================

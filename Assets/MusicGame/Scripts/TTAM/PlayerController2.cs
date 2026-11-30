@@ -45,6 +45,12 @@ public class PlayerController2 : MonoBehaviour
     [SerializeField] private int perfectScore = 100;
     [SerializeField] private int goodScore = 50;
 
+    [Header("Quay mặt theo làn")]
+    [Tooltip("Bật: đánh làn trái thì nhân vật quay sang trái, làn phải thì quay sang phải")]
+    [SerializeField] private bool faceLane = true;
+    [Tooltip("Sprite gốc đang nhìn sang phải thì để bật")]
+    [SerializeField] private bool spriteFacesRight = true;
+
     [Header("Debug")]
     [SerializeField] private bool showDebug = true;
 
@@ -115,16 +121,26 @@ public class PlayerController2 : MonoBehaviour
     // PLAYER ATTACK
     // =========================================
 
-    // Không lật sprite khi đánh trái / phải
     private void AttackLeft()
     {
+        FaceLane(true);
         // đánh trước, biết trúng/trượt rồi mới chọn animation
         PlayAttackAnimation(HandleAttack(true, hitPointL));
     }
 
     private void AttackRight()
     {
+        FaceLane(false);
         PlayAttackAnimation(HandleAttack(false, hitPointR));
+    }
+
+    // Quay mặt về phía làn vừa đánh (giữ nguyên hướng cho tới lần đánh sau)
+    private void FaceLane(bool isLeft)
+    {
+        if (!faceLane || spriteRenderer == null)
+            return;
+
+        spriteRenderer.flipX = spriteFacesRight ? isLeft : !isLeft;
     }
 
     private bool HandleAttack(bool isLeft, Transform hitPoint)
