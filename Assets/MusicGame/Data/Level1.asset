@@ -12,11 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f68ab6cdf0bad1d4496d76fce63011d0, type: 3}
   m_Name: Level1
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  levelName: 
-  music: {fileID: 8300000, guid: 907c2a2dea8f0ef4592a51fadc1226ab, type: 3}
-  midiFileName: "Ph\xE1o - 2 Ph\xFAt H\u01A1n (KAIZ Remix) - Distraction-more.mid"
+  levelName: Man1.1
+  music: {fileID: 8300000, guid: 9232f4d332b1de24ca8bc70f2584dc9a, type: 3}
+  midiFileName: Man1_1.mid
   forcedTrackIndex: -1
   timeOffset: 0
+  extraSongs:
+  - songName: Man1.2
+    music: {fileID: 8300000, guid: e22744fb052411b4c8dd1fb793a8513e, type: 3}
+    midiFileName: Man1_2.mid
+    forcedTrackIndex: -1
+    timeOffset: 0
+    minNoteDistanceOverride: 0
   noteSpeed: 5
   difficulty: 1
   minNoteDistanceOverride: 0

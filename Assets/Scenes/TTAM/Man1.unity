@@ -425,7 +425,7 @@ MonoBehaviour:
   maxLaneImbalance: 2
   hitWindow: 0.15
   missWindow: 0.2
-  showDebug: 1
+  showDebug: 0
   bossHpRatio: 0.85
 --- !u!114 &25114627
 MonoBehaviour:
@@ -2703,7 +2703,7 @@ MonoBehaviour:
   - Attack2
   - Attack3
   hurtTrigger: Hurt
-  showDebug: 1
+  showDebug: 0
 --- !u!1 &442836964
 GameObject:
   m_ObjectHideFlags: 0
@@ -5105,7 +5105,7 @@ MonoBehaviour:
   - Attack2
   - Attack3
   hurtTrigger: Hurt
-  showDebug: 1
+  showDebug: 0
 --- !u!1 &689808817
 GameObject:
   m_ObjectHideFlags: 0
@@ -6046,8 +6046,8 @@ MonoBehaviour:
   judgeMode: 1
   greatCombo: 5
   perfectCombo: 10
-  perfectWindow: 0.06
-  greatWindow: 0.12
+  perfectWindow: 0.08
+  greatWindow: 0.15
   untimedGrade: 1
   comboLabelText: {fileID: 4412273279962260505}
   comboNumberText: {fileID: 9130037974858707546}
@@ -11072,7 +11072,7 @@ MonoBehaviour:
   - Attack2
   - Attack3
   hurtTrigger: Hurt
-  showDebug: 1
+  showDebug: 0
 --- !u!1 &2021493255
 GameObject:
   m_ObjectHideFlags: 0

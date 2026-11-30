@@ -4024,7 +4024,7 @@ MonoBehaviour:
   - levelId: 2
     levelName: Man2
     sceneName: StoryMan2
-    unlockCost: 1500
+    unlockCost: 1400
     itemRect: {fileID: 1702897427}
     selectedFrame: {fileID: 0}
     lockedOverlay: {fileID: 500282106}
