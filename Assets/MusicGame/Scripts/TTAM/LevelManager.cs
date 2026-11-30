@@ -34,6 +34,12 @@ public class LevelManager : MonoBehaviour
             return;
         }
 
+        // Màn có nhiều bài -> bốc ngẫu nhiên 1 bài (không trùng bài vừa chơi)
+        LevelData baseLevel = currentLevel;
+        currentLevel = currentLevel.PickRandomSong();
+        if (currentLevel != baseLevel)
+            currentLevel.hideFlags = HideFlags.DontSave;
+
         // Load MIDI
         midiReader.LoadMidi(currentLevel);
 
@@ -48,6 +54,7 @@ public class LevelManager : MonoBehaviour
             Debug.LogWarning("Level chưa có AudioClip!");
         }
 
-        Debug.Log("Loaded Level: " + currentLevel.levelName);
+        Debug.Log("Loaded Level: " + currentLevel.name + " | Bài: " + currentLevel.CurrentSongName +
+                  " | MIDI: " + currentLevel.midiFileName);
     }
 }
