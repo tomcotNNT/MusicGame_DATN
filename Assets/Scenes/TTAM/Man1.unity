@@ -3278,6 +3278,7 @@ GameObject:
   - component: {fileID: 519420030}
   - component: {fileID: 519420033}
   - component: {fileID: 519420034}
+  - component: {fileID: 519420035}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -3449,6 +3450,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
   player: {fileID: 2008411973}
   followSpeed: 5
+--- !u!114 &519420035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3172cc9a47297854aa513c2e615912a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraShake
 --- !u!1 &536433943
 GameObject:
   m_ObjectHideFlags: 0
@@ -6128,7 +6141,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6528059107493505087, guid: b9219202a4bee31439127479a212027c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.088233
+      value: 6.59
       objectReference: {fileID: 0}
     - target: {fileID: 6528059107493505087, guid: b9219202a4bee31439127479a212027c, type: 3}
       propertyPath: m_LocalPosition.y
@@ -6215,26 +6228,52 @@ MonoBehaviour:
   attackTrigger: Attack1
   hitTrigger: Hit
   dieTrigger: Die
+  heavyAttackTrigger: AttackHeavy
+  tauntTrigger: Taunt
+  staggerTrigger: Stagger
+  enragedBool: Enraged
   destroyAfterDie: 0
+  tauntOnStart: 1
+  tauntAfterMisses: 3
+  staggerEveryHits: 15
+  expressionCooldown: 3
+  expressionLock: 0.55
+  enrageHpRatio: 0.3
+  enrageTint: {r: 1, g: 0.45, b: 0.45, a: 1}
+  enragePulseSpeed: 6
   cameraShake: {fileID: 0}
   attackShakeDuration: 0.1
   attackShakeMagnitude: 0.08
+  heavyShakeMagnitude: 0.18
   defeatShakeDuration: 0.6
   defeatShakeMagnitude: 0.4
   hpFill: {fileID: 1988056673}
   hpSmoothSpeed: 8
   spawnSoul: 1
+  soulIdleFrames:
+  - {fileID: -9039793773806096620, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
+  - {fileID: -3006340612993484250, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
+  - {fileID: 8140175944760228271, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
+  - {fileID: -2141791403107044924, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
+  - {fileID: -4380263969076402953, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
+  - {fileID: 5960032663143620782, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
+  soulCastFrames:
+  - {fileID: 28871354669896555, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
+  - {fileID: -8795209707407634296, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
+  - {fileID: 28871354669896555, guid: 85b6ce807940a8849a9539bcb234ad47, type: 3}
+  soulFps: 10
   soulSprite: {fileID: 0}
-  soulTint: {r: 0.62, g: 0.78, b: 1, a: 1}
-  soulAlpha: 0.5
-  soulRise: 1.5
-  soulDelay: 0.35
+  soulTint: {r: 1, g: 1, b: 1, a: 1}
+  soulAlpha: 0.85
+  soulRise: 1.2
+  soulDelay: 1.1666666
   soulRiseTime: 0.8
   soulBobAmplitude: 0.12
   soulBobSpeed: 2.2
   soulSortingOffset: 1
-  corpseFadeTo: 0.35
-  corpseFadeTime: 1
+  corpseFadeTo: 0
+  corpseFadeDelay: 0.25
+  corpseFadeTime: 0.4
 --- !u!1 &966395961
 GameObject:
   m_ObjectHideFlags: 0
