@@ -2271,7 +2271,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6455be64fbf609449e00c6044f3813d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MidiReader
-  contentMode: 3
+  contentMode: 2
   forcedTrackIndex: 2
   preferNamedTracks: 1
   requireDrumChannel: 1
@@ -3834,7 +3834,7 @@ MonoBehaviour:
   vfxDestroyTime: 1.5
   vfxOffset: {x: 0, y: 0, z: 0}
   attackAudioSource: {fileID: 25114627}
-  attackHitSound: {fileID: 8300000, guid: f77c85b8fe755d246825eacb02cb45b6, type: 3}
+  attackHitSound: {fileID: 8300000, guid: 55d85d35424a408c8a40a8764d7bf9bf, type: 3}
   attackTriggers:
   - Attack1
   - Attack2
@@ -4935,7 +4935,7 @@ MonoBehaviour:
   vfxDestroyTime: 1.5
   vfxOffset: {x: 0, y: 0, z: 0}
   attackAudioSource: {fileID: 25114627}
-  attackHitSound: {fileID: 8300000, guid: f77c85b8fe755d246825eacb02cb45b6, type: 3}
+  attackHitSound: {fileID: 8300000, guid: 55d85d35424a408c8a40a8764d7bf9bf, type: 3}
   attackTriggers:
   - Attack1
   - Attack2
@@ -12667,7 +12667,7 @@ MonoBehaviour:
   vfxDestroyTime: 1.5
   vfxOffset: {x: 0, y: 0, z: 0}
   attackAudioSource: {fileID: 25114627}
-  attackHitSound: {fileID: 8300000, guid: f77c85b8fe755d246825eacb02cb45b6, type: 3}
+  attackHitSound: {fileID: 8300000, guid: 55d85d35424a408c8a40a8764d7bf9bf, type: 3}
   attackTriggers:
   - Attack2
   - Attack1

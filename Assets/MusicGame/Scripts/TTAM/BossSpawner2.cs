@@ -66,6 +66,8 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
     [SerializeField] private float edgeMargin = 0.8f;
     [Tooltip("Xuất phát cao hơn vạch đánh bao nhiêu (bay chéo xuống)")]
     [SerializeField] private float edgeHeight = 1.2f;
+    [Tooltip("Phân thân boss đứng cách mép màn hình vào trong bao xa (đơn vị thế giới)")]
+    [SerializeField] private float cloneInsideEdge = 1.6f;
 
     [Header("Debug")]
     [SerializeField] private bool showDebug = true;
@@ -404,7 +406,7 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
             {
                 // Không kịp dịch chuyển: phân thân hiện ra ở phía đó tung dơi thay boss
                 cloneLane = targetLane;
-                cloneDrop = boss.SummonClone(targetPointA, available);
+                cloneDrop = SummonCloneForLane(targetLane, available);
             }
         }
 
@@ -416,7 +418,7 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
             {
                 if (lane == bossLane) continue;
                 cloneLane = lane;
-                cloneDrop = boss.SummonClone(lane == 0, castTime - SongTime);
+                cloneDrop = SummonCloneForLane(lane, castTime - SongTime);
                 break;
             }
         }
@@ -471,6 +473,21 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
     // =========================================
     // SPAWN ENEMY
     // =========================================
+
+    // Phân thân: vật phẩm bay từ mép màn hình -> đứng ngay trong mép đó (như đang ném vật phẩm vào); còn không -> ở điểm A/B
+    private Vector3 SummonCloneForLane(int lane, float castDelay)
+    {
+        bool isLeft = lane == 0;
+        if (!spawnFromScreenEdge)
+            return boss.SummonClone(isLeft, castDelay);
+
+        Transform hitPoint = isLeft ? hitPointLeft : hitPointRight;
+        Vector3 edge = EdgeStart(isLeft, hitPoint);
+        float inward = edgeMargin + cloneInsideEdge;
+        Vector3 stand = new Vector3(edge.x + (isLeft ? inward : -inward), boss.transform.position.y, boss.transform.position.z);
+        boss.SummonCloneAt(stand, isLeft, castDelay);
+        return edge;
+    }
 
     // Mép màn hình phía làn: trái -> ngoài mép trái, phải -> ngoài mép phải
     private Vector3 EdgeStart(bool isLeft, Transform hitPoint)

@@ -583,12 +583,22 @@ public class AudioToChartTool : EditorWindow
     {
         private static UnityWebRequest req;
         private static Action<float[], int> onDone;
+        private static Action<float[], int, int> onRaw;   // dữ liệu gốc xen kẽ kênh, số kênh, tần số
         private static Action<string> onError;
         public static bool Busy => req != null;
+
+        /// <summary>Đọc file, trả dữ liệu gốc (xen kẽ kênh) + số kênh + tần số (dùng để cắt / sửa âm thanh).</summary>
+        public static void LoadRaw(string assetPath, Action<float[], int, int> done, Action<string> error)
+        {
+            if (Busy) return;
+            Load(assetPath, null, error);
+            onRaw = done;
+        }
 
         public static void Load(string assetPath, Action<float[], int> done, Action<string> error)
         {
             if (Busy) return;
+            onRaw = null;
             string full = Path.GetFullPath(assetPath).Replace('\\', '/');
             string ext = Path.GetExtension(full).ToLowerInvariant();
             AudioType type = ext == ".wav" ? AudioType.WAV : ext == ".ogg" ? AudioType.OGGVORBIS : AudioType.MPEG;
@@ -612,6 +622,7 @@ public class AudioToChartTool : EditorWindow
                 AudioClip c = DownloadHandlerAudioClip.GetContent(r);
                 var raw = new float[c.samples * c.channels];
                 c.GetData(raw, 0);
+                if (onRaw != null) { onRaw(raw, c.channels, c.frequency); return; }
                 var mono = new float[c.samples];
                 for (int i = 0; i < c.samples; i++)
                 {

@@ -1,0 +1,221 @@
+# Nhật ký tự động – BeatRun
+
+Ghi lại các thay đổi và quyết định Claude tự đưa ra khi chạy tự động (trưởng nhóm vắng mặt).
+Quy tắc: không `git push`, không reset/xoá lịch sử, không tự commit; không chạm `.qldatn/tracker.json`
+và `Assets/Editor/QLDATNSceneTracker.cs`; giữ CRLF của `.unity` / `.prefab`; sau mỗi bước kiểm tra biên dịch.
+
+## ★ BÀN GIAO (01/12/2026) – đọc phần này trước
+
+### Trạng thái
+- `dotnet build` (Assembly-CSharp + Editor): **0 lỗi**, 32 cảnh báo có sẵn từ code cũ.
+- `git status`: không xung đột, **không có gì staged, chưa commit, chưa push**. Tracker `.qldatn/` không bị đụng.
+- `.unity` / `.prefab` / `ProjectSettings.asset` đã sửa đều giữ CRLF (Man2.unity + TeleportPuff.prefab do Unity lưu
+  trước đó ở dạng LF → đã đưa về CRLF; repo có `core.autocrlf=true` nên không sinh diff thừa).
+
+### Đã làm (chi tiết ở các mục bên dưới)
+1. **Màn 4:** chart mới `Man4_auto.mid` (2.2 nốt/s, khớp nhạc 86%), MidiReader → Drums, tiếng đánh `sound_man4.wav` đã cắt khoảng lặng.
+2. **Màn 3:** tạo lại chart, bỏ 16 cặp nốt cùng làn sát nhau (dễ Miss oan), khớp 85%.
+3. **Kinh tế:** gói nạp giảm mạnh + nhãn DEMO; giá mở màn 0/1 400/2 500/3 500; popup **Hết lượt** mới với nút hồi đầy 20 kim cương.
+4. **Phát hành:** package `com.datn.beatrun`; báo cáo asset thừa ~420 MB; bản nháp Credits.
+5. **Công cụ:** `Tools/chart/audio_to_chart.py` tạo chart không cần mở Unity.
+
+### Việc trưởng nhóm cần làm tay trong Unity
+1. **Focus Unity** → chờ import (file .cs mới, .wav mới, .mid mới). Console phải không có lỗi đỏ.
+   Nếu Unity hỏi *"scene changed on disk – Reload?"* → bấm **Reload** (Man2, Man4, SelectSong).
+2. **Icon app:** chuẩn bị PNG 1024×1024 (không trong suốt cho icon legacy) → *Project Settings › Player › Android ›
+   Icon* gán Adaptive (foreground + background 432×432) và Legacy.
+3. **Keystore thật** (cần cho bản nộp/cài lâu dài): *Player › Publishing Settings › Keystore Manager › Create New*
+   → lưu `beatrun.keystore` **NGOÀI repo** (hoặc thêm vào `.gitignore`), ghi mật khẩu vào nơi an toàn của nhóm,
+   tick *Custom Keystore*. Mất keystore = không cập nhật được bản đã cài.
+4. **Tăng `Bundle Version Code`** mỗi lần phát hành APK mới (đang = 1).
+5. **Nhạc Màn 4 riêng:** hiện Màn 4 dùng chung `Man3.wav`. Khi có bài mới (2:00–2:30, 120–140 BPM): *Tools › Audio To Chart*
+   (hoặc `python Tools/chart/audio_to_chart.py <file> --name Man4 --density 2.2 --min-gap 0.3 --min-gap-lane 0.35 --latency -75`)
+   → gán `Level4.asset` (song + `Man4_auto.mid`).
+6. **Kiểm tra bằng mắt:** nhãn DEMO trên bảng Nạp (không đè tiêu đề), popup Hết lượt, chữ combo Màn 2 trên cổng đá.
+7. **Màn 2:** cân nhắc bỏ `Monume Game` khỏi `Level2.extraSongs` (khớp 51%) và tìm bài dài hơn Game Streaming (1:12).
+8. **Credits:** điền các mục [CẦN ĐIỀN] trong `Docs/Credits.md`; xoá 2 bài nhạc có bản quyền (Suga Suga, Pháo – 2 Phút Hơn).
+9. (Tuỳ chọn) Màn hình kết thúc sau Màn 4; Tutorial (đang tắt trong Build Settings).
+10. Xem diff trong GitHub Desktop rồi commit. Gợi ý message:
+    `Man4 chart moi + Man3 chart sua spam; can bang kinh te (goi nap DEMO, gia mo man, hoi luot bang kim cuong); package com.datn.beatrun; docs credits/asset thua`
+
+### Checklist test trên điện thoại (10–15 phút)
+*Trước khi test: gỡ bản cũ (package name đã đổi nên sẽ cài thành app mới, dữ liệu bắt đầu từ 0).*
+- [ ] (1') Mở app: Loading → MainMenu, nhạc nền phát, không giật; tên app "BeatRun".
+- [ ] (1') Bảng Nạp: thấy chữ DEMO; gói vàng +300/+800/+1 500/+3 000, kim cương +20/+50/+100/+200; số tiền trên thanh trên cùng tăng đúng.
+- [ ] (1') Chọn màn: giá mở Màn 2/3/4 = 1 400/2 500/3 500; Màn chưa đủ sao/tiền thì không mở được.
+- [ ] (2') Màn 1: READY/GO có tiếng, nốt khớp nhạc, tiếng đánh vừa phải, thắng ≥1 sao → **lượt được hoàn lại**, có tiền thưởng.
+- [ ] (2') Màn 2: dơi/vật phẩm bay vào từ mép, boss dịch chuyển có khói, phân thân đứng trong màn hình; đọc được số combo.
+- [ ] (2') Màn 3: chart mới – không có cặp nốt cùng làn quá sát; tiếng đánh không trễ.
+- [ ] (2') Màn 4: nốt dày hơn Màn 3 (~2.2 nốt/s), nốt khớp phách trống, tiếng đánh mới (không trễ); thắng → nút Next ẩn, về menu bình thường.
+- [ ] (1') Hết lượt: chơi thua liên tục tới 0 lượt (hoặc dùng Admin ở bản Development) → bấm vào màn → **popup HẾT LƯỢT** hiện;
+      không đủ kim cương → nút xám; nạp kim cương → "HỒI ĐẦY - 20 KIM CƯƠNG" → lượt về 5/5, kim cương −20, popup tự đóng.
+- [ ] (1') Nhiệm vụ ngày / thành tựu vẫn cập nhật sau khi chơi; nhận thưởng được.
+- [ ] (1') Thoát app giữa chừng rồi mở lại: tiền, lượt, sao còn nguyên; đồng hồ hồi lượt chạy đúng.
+
+---
+
+## Cách kiểm tra biên dịch khi Unity không được focus
+
+- Máy không có Unity CLI, dự án không có package `com.unity.pipeline` → không điều khiển được Editor từ xa.
+- Dùng `dotnet build Assembly-CSharp-Editor.csproj` (build kèm Assembly-CSharp) với thư mục output
+  và obj trong scratchpad của phiên → không tạo file rác trong dự án. csproj do Unity sinh đã liệt kê đủ file mới.
+- Script Editor "chạy 1 lần" (runner) chỉ thực thi khi Unity được focus lại → kết quả của chúng ghi vào
+  Editor.log với tiền tố riêng (vd. `[MAN4FIX]`) để kiểm tra sau.
+
+## 01/12/2026
+
+### Sửa tạm Màn 4 – kế hoạch ban đầu bằng runner (ĐÃ THAY THẾ, runner đã xoá – xem Giai đoạn 1 bên dưới)
+- **Vấn đề:** Màn 4 dùng chung bài `Man3.wav` với Màn 3; chart cũ (track bass của `Man3.mid`)
+  chỉ 132 nốt, 1.03 nốt/s (dễ hơn Màn 3: 1.9 nốt/s) và lệch nhạc ~160 ms; `sound_man4.mp3` có 110 ms im lặng đầu.
+- **Runner `Assets/MusicGame/Editor/Man4FixTemp.cs`** sẽ:
+  1. Tạo `StreamingAssets/MIDI/Man4_auto.mid` từ `Man3.wav` bằng Audio To Chart: 2.2 nốt/s,
+     cách tối thiểu 0.3 s (cùng làn 0.35 s) vì Màn 4 có chống spam 0.15 s + cửa sổ trúng 0.15 s, bù trễ −75 ms.
+  2. Giải mã `sound_man4.mp3`, cắt khoảng lặng đầu → `Audio/Sound Effect/sound_man4.wav` (giữ file mp3 gốc).
+  3. `Level4.asset`: midiFileName = `Man4_auto.mid`, forcedTrackIndex −1, timeOffset 0, minNoteDistanceOverride 0.
+  4. Scene Man4: MidiReader Content Mode Bass → Drums (danh sách pitch cho phép đã có 36/38);
+     3 nhân vật (`PlayerControllerBoss4`) dùng `sound_man4.wav`. Tự lưu scene; nếu Man4 đang có chỉnh sửa
+     chưa lưu thì KHÔNG ghi đè, chỉ báo trong Console.
+- **Lý do không sửa YAML `Level4` ngay:** chart `Man4_auto.mid` chưa tồn tại cho tới khi runner chạy;
+  sửa trước sẽ làm Màn 4 trỏ tới file thiếu. Để runner làm cả hai cùng lúc là an toàn nhất.
+- **Sửa lỗi:** `dotnet build` báo runner dùng sai tên class (`PlayerController4` → tên thật `PlayerControllerBoss4`). Đã sửa.
+- **Thêm vào tool:** `AudioToChartTool.Decoder.LoadRaw` (đọc âm thanh giữ nguyên số kênh, dùng để cắt âm).
+- **Biên dịch:** `dotnet build` 0 lỗi (23 cảnh báo có sẵn từ code cũ).
+- **Việc còn lại khi Unity chạy runner:** đo độ khớp chart Man4 bằng phép đo độc lập, xoá runner + file đánh dấu
+  `Audio/Sound Effect/_man4fix.txt`.
+
+### Giai đoạn 1 – Chốt sửa tạm Màn 4 & hoàn thiện Màn 2 (ĐÃ XONG, không cần Unity)
+**Quyết định:** Unity không được focus nên runner `Man4FixTemp.cs` không chạy được. Thay bằng các bước ngoài Unity
+(an toàn hơn chờ đợi): bản Python của Audio To Chart + `miniaudio` (giải mã MP3/WAV, cài bằng `pip --user`,
+không cần ffmpeg) + sửa YAML giữ nguyên CRLF. Runner đã xoá để Unity không làm lại lần nữa.
+
+- **Công cụ mới `Tools/chart/audio_to_chart.py`:** cùng thuật toán và tham số với `AudioToChartTool.cs`
+  (dải trầm/cao, lưới phách, hạn mức mỗi đoạn 4 s, bù trễ, không đặt nốt trước 1.6 s, cân 2 làn, xuất MIDI kênh 10, 36/38).
+  Dùng được để tạo chart không cần mở Unity.
+- **Chart Màn 4 `StreamingAssets/MIDI/Man4_auto.mid`:** từ `Man3.wav`, BPM 120 (đã kiểm chứng trước đó),
+  296 nốt, **2.20 nốt/s** (khó nhất game; Màn 3: 1.90), cách tối thiểu 0.3 s / cùng làn 0.35 s, bù trễ −75 ms.
+  Đo độc lập: **khớp nhạc 86% ở 0 ms** (chart cũ: 2%), 0 cặp nốt sát < 0.35 s, đoạn dày nhất 5 nốt/s (gồm nốt đôi).
+- **Phát hiện thêm – chart Màn 3:** 16 cặp nốt CÙNG LÀN sát < 0.30 s (vùng chống spam 0.15 + cửa sổ 0.15 của Màn 3
+  → dễ Miss oan). Đã tạo lại `Man3_auto.mid` với cách cùng làn ≥ 0.35 s (giữ 1.9 nốt/s, −75 ms):
+  khớp **85%** (trước 80%). Bản cũ sao lưu trong scratchpad. Màn 1/2 kiểm tra: 0 cặp vi phạm.
+- **Tiếng đánh trúng Màn 4:** giải mã `sound_man4.mp3`, cắt 63 ms im lặng trước tiếng thật (số 110 ms đo trước đây
+  gồm cả độ trễ đệm của bộ mã MP3), lưu `Audio/Sound Effect/sound_man4.wav` (PCM 16-bit, 0.45 s) + `.meta`
+  chép cài đặt import của file mp3, GUID mới `55d85d35424a408c8a40a8764d7bf9bf`. File mp3 gốc giữ nguyên.
+- **Gán:** `Level4.asset` → `Man4_auto.mid`, forcedTrackIndex −1 (timeOffset / minNoteDistanceOverride vốn đã 0).
+  `Man4.unity` → MidiReader Content Mode 3 (Bass) → 2 (Drums) (danh sách pitch cho phép sẵn 36/38),
+  3 `PlayerControllerBoss4` dùng `sound_man4.wav`. Cả hai file giữ CRLF, chỉ đổi đúng các dòng đó.
+- **Biên dịch:** csproj của Unity còn liệt kê file runner đã xoá → kiểm bằng bản sao csproj tạm (bỏ file không tồn tại,
+  thêm file .cs mới) rồi xoá bản sao: **0 lỗi** (32 cảnh báo có sẵn).
+- **Màn 2 – rà soát (không sửa code):**
+  - *Chữ combo đè cổng đá:* khu combo chỉ có chữ (không có ảnh nền); ô xám là phần trên cổng đá trong ảnh nền
+    (`Canvas (1)/Ground/Midground`). Không dời UI khi chưa nhìn được bằng mắt → **cần kiểm tra trực quan**;
+    nếu khó đọc: dời `Canvas/UICombo/Combo` xuống ~60–80 px hoặc thêm viền chữ.
+  - *Animation "vỡ" 0.2 s khi trúng muộn:* đã kiểm lại – `EnemyMan2.MarkHit` huỷ quái đúng 0.2 s SAU lúc trúng và
+    animation Vỡ bắt đầu ngay lúc trúng → luôn chạy đủ 6 frame dù trúng sớm hay muộn. **Không phải lỗi** (đánh giá trước là nhầm).
+  - *Bài hát:* bài chính **Game Streaming chỉ dài 1:12** (khớp 96%) → màn chơi ngắn hơn mục tiêu 2:00–2:30;
+    bài phụ **Monume Game khớp 51%** (phách yếu) → nên chơi thử, nếu lệch thì bỏ khỏi `Level2.extraSongs`.
+    Đề xuất: tìm 1 bài 2:00–2:30, 110–130 BPM cho Màn 2.
+
+### Giai đoạn 2 – Kinh tế A11–A13 & luồng toàn game (ĐÃ XONG)
+- **A11 – Bảng Nạp (`SelectSong.unity`, giữ CRLF, bản cũ sao lưu `scratchpad/SelectSong_truoc_GD2.unity`):**
+  - Gói vàng 500/5 000/20 000/50 000 → **300/800/1 500/3 000**; gói kim cương 60/180/500/1 000 → **20/50/100/200**.
+    Sửa cả số cộng (`PurchasePanel.packs[].amount`) lẫn chữ hiển thị `SLNhanDuoc` của từng gói (chữ là text cố định, không tự cập nhật).
+  - *Lý do:* 1 lần bấm 50 000 vàng mở được mọi màn + mọi nhân vật → phá vòng lặp chơi để kiếm tiền.
+    Gói lớn nhất (3 000) giờ < giá mở Màn 4 (3 500).
+  - `PurchasePanel.cs`: thêm nhãn **"DEMO - NẠP THỬ MIỄN PHÍ, KHÔNG DÙNG TIỀN THẬT"** tự tạo lúc chạy, đặt ở mép trên
+    `Canvas/PurchasePanel` (tắt được bằng ô `showDemoBadge`). Không sửa scene để đặt nhãn → không đụng bố cục có sẵn.
+    **Cần nhìn lại vị trí nhãn** (nếu đè tiêu đề: đổi `anchoredPosition` trong `CreateDemoBadge`).
+  - Chưa sửa: `DailyDiscountPanel` ("50000 GOLDS") và `VIPPackPanel` ("100000 GOLDS") – chỉ là chữ trang trí, kiểm tra
+    không có script nào cộng tiền từ 2 bảng này.
+- **A12 – Giá mở màn (`LevelSelectionManager2.levels[].unlockCost`):** 0/1 400/3 000/5 000 → **0/1 400/2 500/3 500**.
+  Giá hiển thị đọc từ code nên tự cập nhật. Thưởng sao đầu tiên ~300–900 vàng/màn → cần chơi lại 2–3 lần mỗi màn,
+  không phải "cày" quá lâu trước buổi bảo vệ.
+- **A13 – Chỗ tiêu Kim cương: `TurnShopPopup.cs` (mới, tự khởi tạo, không cần kéo thả):**
+  - Trước đây hết lượt chỉ ghi log – `PlayTurnUI.notEnoughPanel` trong SelectSong trống, SelectChar không có UI nào
+    → người chơi bấm vào màn mà không thấy gì xảy ra.
+  - Nay: bắt sự kiện `PlayerDataManager.OnNotEnoughTurns` ở mọi scene → popup "HẾT LƯỢT CHƠI" (số lượt, đồng hồ hồi,
+    số kim cương) + nút **"HỒI ĐẦY - 20 KIM CƯƠNG"** + "ĐÓNG". Tự đóng khi lượt đầy lại.
+  - Chỉ gọi `SpendDiamond` + `RefillTurns` có sẵn → **không đổi** `UseTurn` / `RefundTurn` / `RecordLevelResult` / nhiệm vụ ngày.
+  - Canvas thứ tự 31000 (dưới SceneFader 32000); sống qua đổi scene nên vẫn hiện khi `LevelFlow` đưa về SelectSong.
+- **Kết thúc sau Màn 4:** `LevelFlow.IsNextLevelAvailable()` → không có màn 5 → nút Next tự ẩn, chỉ còn về menu.
+  Không lỗi, nhưng **chưa có màn hình/cốt truyện kết thúc**. Không tự thêm (cần nội dung cốt truyện của nhóm) → ghi vào bàn giao.
+- **Tutorial:** `Tutorial.unity` đang **TẮT trong Build Settings** và không scene nào mở nó (chỉ nút "chơi lại" trong chính nó);
+  xong thì `SceneLoader.Load("Man1")` – bỏ qua trừ lượt và `SelectedLevelData`. Giữ nguyên (theo quyết định trước:
+  giữ file Tutorial). Nếu muốn dùng: bật trong Build Settings + thêm nút "Hướng dẫn" ở MainMenu, đổi `nextSceneName` → `SelectSong`.
+- **Biên dịch:** 0 lỗi (32 cảnh báo có sẵn).
+
+### Giai đoạn 3 – Phát hành & tài liệu (ĐÃ XONG phần làm được ngoài Unity)
+- **Package Name Android:** `com.DefaultCompany.urp_2d` → **`com.datn.beatrun`** (`ProjectSettings/ProjectSettings.asset`,
+  giữ CRLF – lần đầu `sed` làm mất CRLF, đã khôi phục và kiểm tra lại: diff chỉ 1 dòng).
+  - Giữ nguyên `companyName: DefaultCompany`: đổi nó sẽ đổi thư mục `persistentDataPath` trên Windows/Editor →
+    mất `PlayerData.json` đang test. Trên Android dữ liệu đi theo package name (máy test cũ cần cài lại sạch).
+  - Không đổi `Standalone` (không build PC).
+- **Icon:** `m_Icons` đang trống (APK dùng icon Unity mặc định) và dự án chưa có ảnh icon riêng → **việc tay** (xem bàn giao).
+- **Keystore:** không tìm thấy file `.keystore`/`.jks`, `androidUseCustomKeystore: 0` → build đang ký bằng debug key.
+  Không tự tạo keystore (mật khẩu là bí mật của nhóm) → hướng dẫn trong phần bàn giao.
+- **Asset không dùng:** `Docs/BaoCao_AssetThua.md` – quét tham chiếu GUID từ scene đang bật trong Build + Resources/
+  StreamingAssets/Plugins/Editor + ProjectSettings: **1 820 file, ~420 MB** (lớn nhất: `Member/NTam` 132 MB,
+  `Prefabs/Member` 66 MB, `Member/TTAM` 44 MB). **Chỉ liệt kê, không xoá.**
+- **File tracker:** `git diff --cached` rỗng (không có gì đang staged). `.qldatn/tracker.json` có trong repo nhưng không đổi;
+  `Assets/Editor/QLDATNSceneTracker.cs` nằm trong `.gitignore`. Không chạm 2 file này.
+- **Credits:** `Docs/Credits.md` (bản nháp) – nhạc Pixabay (Monume, Alex Morgan), ảnh Gemini Màn 2, tên nhân vật
+  lấy cảm hứng Scott Pilgrim, font OFL, các gói asset bên thứ ba. Phát hiện **2 bài nhạc thương mại có bản quyền**
+  trong repo (Suga Suga, Pháo – 2 Phút Hơn) – không vào build nhưng nên xoá. Các nguồn chưa rõ ghi **[CẦN ĐIỀN]**.
+- **Biên dịch:** 0 lỗi (32 cảnh báo có sẵn).
+
+### Trước đó trong ngày (đã làm cùng trưởng nhóm, chưa commit)
+- Màn 2: khói dịch chuyển boss (`Prefabs/TTAM/TeleportPuff.prefab`, gán qua API), phân thân đứng ở mép màn hình
+  (`BossControler2.SummonCloneAt`, `BossSpawner2.SummonCloneForLane`, ô `cloneInsideEdge`),
+  cắt 110 ms im lặng đầu `cú đấm.wav` (bản gốc sao lưu trong scratchpad).
+
+### Sau khi trưởng nhóm mở lại Unity (01/12/2026)
+- Editor.log: import xong `TurnShopPopup.cs`, `sound_man4.wav` (đúng GUID 55d85d35…), `Man4_auto.mid` (Unity tự tạo
+  `Man4_auto.mid.meta` – cần commit cùng). **Không có lỗi biên dịch.** Các dòng `Curl error 35 … Cert verify failed`
+  là lỗi mạng của dịch vụ Unity (chứng chỉ), không liên quan dự án.
+- csproj đã sinh lại: có `TurnShopPopup.cs`, không còn runner `Man4FixTemp.cs`.
+- Phát hiện thêm: `StreamingAssets/` vào APK nguyên thư mục → 20 file MIDI, nhiều bài không dùng và có bản quyền
+  (Conan, Doraemon…). Ghi vào `Docs/Credits.md`, chưa xoá.
+- **Sửa lỗi (08:45):** `PurchasePanel.CreateDemoBadge` gây `NullReferenceException` ở `TMP_Text.outlineWidth` vì bảng nạp đang
+  tắt lúc `Awake` (TextMeshPro chưa có material). Console bật *Error Pause* → Unity dừng game ngay lúc vào SelectSong
+  (màn đen, không bấm được). Sửa: không đặt outline bằng code (thay bằng nền tối sau chữ), gắn listener nút nạp TRƯỚC,
+  bọc tạo nhãn trong try/catch. `TurnShopPopup` không bị lỗi này (canvas của nó đang bật khi tạo chữ). Biên dịch 0 lỗi.
+
+### Bắt beat khó hơn / phím A-D khựng (01/12/2026, ~09:00)
+Không có thay đổi cửa sổ chấm điểm (vẫn Perfect 0.08 / Great 0.15 / chống spam 0.15) và chart Màn 1–2 không đổi.
+Nguyên nhân tìm được:
+1. **Đồng hồ bài hát (`SongClock` trong `SongPause.cs`) dùng `AudioSettings.dspTime` thô.** dspTime nhảy theo từng khối
+   âm thanh (~10–21 ms) không khớp khung hình → nốt bay giật, độ lệch chấm điểm dao động thêm ±10–20 ms (với cửa sổ
+   Perfect ±80 ms là đáng kể). Từ 30/11 khoá 60 FPS + DSP buffer 512 làm nhịp nhảy dễ thấy hơn.
+   **Sửa:** làm mượt (tiến theo thời gian thật mỗi khung, kéo 15% về dspTime; lệch > 50 ms thì bám thẳng).
+   Dùng chung cho cả 4 màn (Boss1/BossSpawner2/Submarine/Boss4 + đếm ngược).
+2. **Chế độ dự phòng kẹt cả bài:** Editor.log ghi `[SongClock] dspTime không chạy` ở Màn 4 → đồng hồ chuyển sang thời gian
+   thật và KHÔNG BAO GIỜ quay lại → nốt lệch nhạc tới hết bài. **Sửa:** dspTime chạy lại thì quay về bám nhạc.
+3. **Editor khoá 60 FPS với vSync = 0** (`AppPerformanceBoot`): Windows hẹn giờ không đều → giật; phím A/D (`Input.GetKeyDown`)
+   chỉ đọc 60 lần/giây. **Sửa:** chỉ khoá 60 trên điện thoại thật; Editor/PC dùng vSync theo màn hình.
+   (Device Simulator báo `isMobilePlatform = true` nên loại Editor ra riêng.)
+4. **Device Simulator:** Editor.log có 480 dòng `[remote] Dropped touch events` – Simulator làm rơi sự kiện chạm;
+   phím A/D chỉ nhận khi cửa sổ Simulator/Game đang được focus. → Test phím bằng tab **Game**, test chạm trên điện thoại.
+- Biên dịch 0 lỗi.
+
+### Kiểm tra số bài mỗi màn + dung lượng bản mobile (01/12/2026, ~09:30)
+- **Số bài:** Màn 1 = 2 bài, Màn 2 = 2 bài, Màn 3 = 1 bài (`Man3.wav`), Màn 4 = 1 bài (cùng `Man3.wav`).
+  - Thử chart 2 bài Pixabay còn thừa: `alex-morgan-fantasy-adventure-quest` khớp 36%, `monume-adventure` 40%
+    (ngẫu nhiên ≈ 33%) → nhạc không có phách rõ, **không dùng**.
+  - `apalonbeats-halloween-music` (Pixabay, 1:45): khớp 78% ở độ khó Màn 4 (2.2 nốt/s) → **thêm làm bài thứ 2 của Màn 4**
+    (`Level4.asset → extraSongs: Halloween`, chart `StreamingAssets/MIDI/Man4_halloween_auto.mid`, Drums 36/38, −60 ms).
+    Màn 4 giờ bốc ngẫu nhiên giữa Man3.wav và Halloween, không lặp bài liền nhau.
+  - **Màn 3 vẫn thiếu bài thứ 2** – trong dự án không còn bài phù hợp → cần nhóm tìm (Pixabay, 110–140 BPM, trống rõ).
+  - `Tools/chart/audio_to_chart.py`: sửa lỗi in tiếng Việt trên console Windows (UTF-8).
+- **Dung lượng mobile (đã tốt):** IL2CPP + ARM64, Strip Engine Code, nén ảnh mặc định ASTC; nhạc Vorbis q0.7
+  "Compressed In Memory"; SFX ngắn "Decompress On Load"; StreamingAssets 0.25 MB.
+- **Chưa tối ưu:** 102 ảnh trong build để **không nén** (RGBA32) ≈ 172 MB dữ liệu ảnh thô. Lớn nhất là 3 ảnh nhân vật
+  (Knives Chau 2458×3572 = 35 MB, Ramona 15 MB, Stephen 14 MB) và **mỗi ảnh có 2 bản** (`Scenes/TTAM/Char/` và
+  `Prefabs/Member/Long/Characters/`), 3 ảnh nút UI 1536×1024 (6 MB mỗi ảnh), 5 ảnh vật phẩm Màn 1 (2.3 MB mỗi ảnh).
+  Ảnh dùng lọc Point (pixel art) – từng bị mờ khi nén (vụ A5) → **không tự sửa**, chờ trưởng nhóm duyệt.
+- **Giảm ảnh nhân vật (đã duyệt):** 6 file meta (Knives Chau, Ramona, Stephen × 2 bản) – thêm override Android:
+  tối đa 2048 px, RGBA32 (KHÔNG nén), giữ lọc Point. Giữ CRLF, mỗi file đổi 3 dòng.
+  Hiệu quả: Knives Chau 2458×3572 → 1409×2048, 35 → 11.5 MB mỗi bản (tiết kiệm ~47 MB cho 2 bản).
+  Ramona (2033×1871) và Stephen (2066×1673) vốn ≈ 2048 nên gần như không đổi – muốn giảm tiếp cần mức 1024.
+- **Hoàn tác (09:15):** trưởng nhóm thấy ảnh nhân vật bị xấu khi giảm 2048 → `git restore` 6 file meta, ảnh về như cũ.
+  Kết luận: giữ ảnh nhân vật gốc (không nén) – chấp nhận APK nặng hơn.
+- **Sẵn sàng build Android:** Build Profile Android: Development TẮT, nén LZ4HC; scene đầu = LoadingScene;
+  IL2CPP + ARM64; package `com.datn.beatrun`; ký bằng debug key (cài thử được, chưa phát hành lên Store được).

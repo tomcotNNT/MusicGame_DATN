@@ -39,6 +39,10 @@ public class PurchasePanel : MonoBehaviour
     [Tooltip("Chữ phía sau số, VD: \" Coin\"")]
     [SerializeField] private string suffix = "";
 
+    [Header("Nhãn DEMO (đồ án: nạp thử, không thanh toán thật)")]
+    [SerializeField] private bool showDemoBadge = true;
+    [SerializeField] private string demoText = "DEMO - NẠP THỬ MIỄN PHÍ, KHÔNG DÙNG TIỀN THẬT";
+
     private void Awake()
     {
         foreach (PurchasePack pack in packs)
@@ -49,11 +53,63 @@ public class PurchasePanel : MonoBehaviour
             PurchasePack p = pack; // tránh lỗi closure trong vòng lặp
             pack.button.onClick.AddListener(() => Buy(p));
         }
+
+        // Nhãn chỉ để trang trí: lỗi gì cũng không được làm hỏng nút nạp / chặn scene
+        if (showDemoBadge)
+        {
+            try { CreateDemoBadge(); }
+            catch (Exception e) { Debug.LogWarning("PurchasePanel: không tạo được nhãn DEMO - " + e.Message); }
+        }
     }
 
     private void Start()
     {
         RefreshTexts();
+    }
+
+    // Gắn dòng chữ DEMO lên đầu bảng nạp (cha chung của các gói: Canvas/PurchasePanel)
+    private void CreateDemoBadge()
+    {
+        Button first = null;
+        foreach (PurchasePack p in packs)
+            if (p != null && p.button != null) { first = p.button; break; }
+        if (first == null) return;
+
+        Transform panel = first.transform;
+        while (panel.parent != null && panel.parent.GetComponent<Canvas>() == null)
+            panel = panel.parent;                       // đi lên tới con trực tiếp của Canvas
+        if (panel.Find("DemoBadge") != null) return;
+
+        // Lưu ý: bảng nạp đang TẮT lúc Awake -> TextMeshPro chưa khởi tạo material,
+        // nên KHÔNG đặt outline/material bằng code (sẽ NullReference). Dùng nền tối phía sau cho dễ đọc.
+        TMP_Text sample = first.GetComponentInChildren<TMP_Text>(true);
+
+        var go = new GameObject("DemoBadge", typeof(RectTransform));
+        go.transform.SetParent(panel, false);
+        var bg = go.AddComponent<Image>();
+        bg.color = new Color(0.05f, 0.03f, 0.12f, 0.85f);
+        bg.raycastTarget = false;
+        var rt = (RectTransform)go.transform;
+        rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 1f);
+        rt.pivot = new Vector2(0.5f, 1f);
+        rt.anchoredPosition = new Vector2(0f, -12f);
+        rt.sizeDelta = new Vector2(1100f, 52f);
+
+        var textGo = new GameObject("Text", typeof(RectTransform));
+        textGo.transform.SetParent(go.transform, false);
+        var trt = (RectTransform)textGo.transform;
+        trt.anchorMin = Vector2.zero;
+        trt.anchorMax = Vector2.one;
+        trt.offsetMin = trt.offsetMax = Vector2.zero;
+        var t = textGo.AddComponent<TextMeshProUGUI>();
+        if (sample != null && sample.font != null) t.font = sample.font;
+        t.text = demoText;
+        t.fontSize = 30;
+        t.color = new Color32(255, 214, 64, 255);
+        t.alignment = TextAlignmentOptions.Center;
+        t.raycastTarget = false;
+
+        go.transform.SetAsLastSibling();
     }
 
     private void OnValidate()

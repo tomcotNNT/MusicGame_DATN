@@ -38,28 +38,67 @@ public class SongClock
     /// <summary>Giây tính từ lúc nhạc bắt đầu (âm khi đang đếm ngược). Đứng yên khi pause.</summary>
     public float SongTime => (float)((IsPaused ? pauseStartDsp : Now()) - songStartDsp);
 
-    // Thời điểm hiện tại của đồng hồ bài hát (dspTime, hoặc thời gian thật nếu dspTime bị kẹt)
+    // Làm mượt: dspTime chỉ nhảy theo từng khối âm thanh (~10–20 ms, không đều với khung hình)
+    // -> nốt bay giật và độ lệch chấm điểm dao động. Mỗi khung hình: tiến theo thời gian thật,
+    // rồi kéo dần về dspTime (lệch lớn thì nhảy thẳng). Tính 1 lần / khung hình để mọi lời gọi cùng giá trị.
+    private const double SnapError = 0.05;     // lệch > 50 ms (hitch, tua) -> bám thẳng dspTime
+    private const double Pull = 0.15;          // mỗi khung hình kéo 15% phần lệch còn lại
+    private double smooth;
+    private float smoothAtUnscaled;
+    private int smoothFrame = -1;
+
+    // Thời điểm hiện tại của đồng hồ bài hát (dspTime đã làm mượt, hoặc thời gian thật nếu dspTime bị kẹt)
     private double Now()
     {
-        double dsp = AudioSettings.dspTime;
-        float u = Time.unscaledTime;
+        int frame = Time.frameCount;
+        if (frame == smoothFrame) return smooth;
 
-        if (fallback)
-            return fallbackBase + (u - fallbackBaseUnscaled);
+        float u = Time.unscaledTime;
+        double raw = RawNow(u);
+
+        if (smoothFrame < 0)
+        {
+            smooth = raw;
+        }
+        else
+        {
+            double predicted = smooth + (u - smoothAtUnscaled);
+            double err = raw - predicted;
+            smooth = (err > SnapError || err < -SnapError) ? raw : predicted + err * Pull;
+        }
+
+        smoothFrame = frame;
+        smoothAtUnscaled = u;
+        return smooth;
+    }
+
+    private double RawNow(float u)
+    {
+        double dsp = AudioSettings.dspTime;
 
         if (dsp != lastDsp)
         {
             lastDsp = dsp;
             lastDspChangeAt = u;
+
+            if (fallback)
+            {
+                // Âm thanh chạy lại -> quay về bám nhạc (trước đây kẹt ở thời gian thật cả bài -> nốt lệch nhạc)
+                fallback = false;
+                Debug.LogWarning("[SongClock] dspTime chạy lại -> bám theo nhạc như bình thường.");
+            }
             return dsp;
         }
+
+        if (fallback)
+            return fallbackBase + (u - fallbackBaseUnscaled);
 
         if (u - lastDspChangeAt > StallSeconds)
         {
             fallback = true;
             fallbackBase = dsp;
             fallbackBaseUnscaled = lastDspChangeAt;
-            Debug.LogWarning("[SongClock] AudioSettings.dspTime không chạy (thiết bị âm thanh?) -> chuyển sang đếm theo thời gian thật. " +
+            Debug.LogWarning("[SongClock] AudioSettings.dspTime không chạy (thiết bị âm thanh?) -> tạm đếm theo thời gian thật. " +
                              "Kiểm tra loa/tai nghe hoặc Project Settings > Audio.");
             return fallbackBase + (u - fallbackBaseUnscaled);
         }
@@ -74,6 +113,7 @@ public class SongClock
         fallback = false;
         lastDsp = AudioSettings.dspTime;
         lastDspChangeAt = Time.unscaledTime;
+        smoothFrame = -1;          // bắt đầu bài: bám thẳng dspTime, không mang độ mượt của bài trước
 
         songStartDsp = AudioSettings.dspTime + leadIn;
 

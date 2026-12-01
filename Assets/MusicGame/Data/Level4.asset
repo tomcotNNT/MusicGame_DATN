@@ -14,9 +14,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
   levelName: Level 4
   music: {fileID: 8300000, guid: 45a964d51e335654f87a3f8feb13d1a6, type: 3}
-  midiFileName: Man3.mid
-  forcedTrackIndex: 2
+  midiFileName: Man4_auto.mid
+  forcedTrackIndex: -1
   timeOffset: 0
+  extraSongs:
+  - songName: Halloween
+    music: {fileID: 8300000, guid: 2567ca1470ce20146ba19e263ca54b41, type: 3}
+    midiFileName: Man4_halloween_auto.mid
+    forcedTrackIndex: -1
+    timeOffset: 0
+    minNoteDistanceOverride: 0
   noteSpeed: 5
   difficulty: 1
   minNoteDistanceOverride: 0

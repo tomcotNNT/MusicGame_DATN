@@ -13,9 +13,20 @@ public static class AppPerformanceBoot
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     private static void Init()
     {
-        // vSync = 0 để targetFrameRate có hiệu lực cả trên PC / Editor (Android luôn bỏ qua vSync)
-        QualitySettings.vSyncCount = 0;
-        Application.targetFrameRate = TargetFps;
+        // Device Simulator trong Editor cũng báo isMobilePlatform = true -> loại Editor ra
+        if (Application.isMobilePlatform && !Application.isEditor)
+        {
+            // Điện thoại: mặc định chỉ 30 FPS -> ép 60 (Android bỏ qua vSync)
+            QualitySettings.vSyncCount = 0;
+            Application.targetFrameRate = TargetFps;
+        }
+        else
+        {
+            // Editor / PC: KHÔNG khoá 60 bằng vSync = 0 (Windows hẹn giờ không đều -> khung hình giật,
+            // phím A/D chỉ được đọc 60 lần/giây). Dùng vSync theo tần số màn hình (60/120/144 Hz).
+            QualitySettings.vSyncCount = 1;
+            Application.targetFrameRate = -1;
+        }
         Screen.sleepTimeout = SleepTimeout.NeverSleep;
 
         // Bản release (không tick Development Build): bỏ Debug.Log thường, vẫn giữ Warning / Error

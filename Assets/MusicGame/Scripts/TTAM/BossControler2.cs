@@ -348,6 +348,29 @@ public class BossController2 : MonoBehaviour
         if (target == null || spriteRenderer == null)
             return GetDropPosition();
 
+        bool mirror = atPointA != atA;
+        Vector3 delta = spriteRenderer.transform.position - transform.position;
+        if (mirror) delta.x = -delta.x;
+        CreateClone(target.position + delta, FlipFor(atPointA), castDelay);
+
+        Vector3 drop = GetDropPosition() - transform.position;
+        if (mirror) drop.x = -drop.x;
+        return target.position + drop;
+    }
+
+    /// <summary>
+    /// Phân thân đứng ở vị trí cho trước (vd. sát mép màn hình, chỗ vật phẩm bay vào), quay mặt vào giữa sân.
+    /// </summary>
+    public void SummonCloneAt(Vector3 standPosition, bool onLeftSide, float castDelay)
+    {
+        if (spriteRenderer == null) return;
+        Vector3 delta = spriteRenderer.transform.position - transform.position;
+        if (onLeftSide != atA) delta.x = -delta.x;
+        CreateClone(standPosition + delta, FlipFor(onLeftSide), castDelay);
+    }
+
+    private void CreateClone(Vector3 position, bool flipX, float castDelay)
+    {
         GameObject src = spriteRenderer.gameObject;
         GameObject clone = Instantiate(src, src.transform.parent);
         clone.name = "BossClone";
@@ -359,25 +382,18 @@ public class BossController2 : MonoBehaviour
         Transform cloneAura = clone.transform.Find("Aura");
         if (cloneAura != null) Destroy(cloneAura.gameObject);
 
-        bool mirror = atPointA != atA;
-        Vector3 delta = src.transform.position - transform.position;
-        if (mirror) delta.x = -delta.x;
-        clone.transform.position = target.position + delta;
+        clone.transform.position = position;
         clone.transform.localScale = Vector3.Scale(visualBaseScale, src.transform.parent != null ? src.transform.parent.lossyScale : Vector3.one);
         clone.transform.rotation = src.transform.parent != null ? src.transform.parent.rotation * visualBaseRot : visualBaseRot;
 
         SpriteRenderer sr = clone.GetComponent<SpriteRenderer>();
         if (sr != null)
         {
-            sr.flipX = FlipFor(atPointA);
+            sr.flipX = flipX;
             sr.color = cloneTint;
         }
 
         StartCoroutine(CloneRoutine(clone, clone.GetComponent<Animator>(), sr, Mathf.Max(0.05f, castDelay)));
-
-        Vector3 drop = GetDropPosition() - transform.position;
-        if (mirror) drop.x = -drop.x;
-        return target.position + drop;
     }
 
     private IEnumerator CloneRoutine(GameObject clone, Animator anim, SpriteRenderer sr, float castDelay)

@@ -1061,7 +1061,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: +50000
+  m_text: +3000
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
   m_sharedMaterial: {fileID: 7148952429060436824, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
@@ -4032,7 +4032,7 @@ MonoBehaviour:
   - levelId: 3
     levelName: Man3
     sceneName: StoryMan3
-    unlockCost: 3000
+    unlockCost: 2500
     itemRect: {fileID: 210673226}
     selectedFrame: {fileID: 0}
     lockedOverlay: {fileID: 658314767}
@@ -4040,7 +4040,7 @@ MonoBehaviour:
   - levelId: 4
     levelName: Man4
     sceneName: StoryMan4
-    unlockCost: 5000
+    unlockCost: 3500
     itemRect: {fileID: 999281318}
     selectedFrame: {fileID: 0}
     lockedOverlay: {fileID: 1824642465}
@@ -4160,42 +4160,42 @@ MonoBehaviour:
   - name: 
     button: {fileID: 1348935382}
     currencyType: 0
-    amount: 5000
+    amount: 800
     amountText: {fileID: 0}
   - name: 
     button: {fileID: 542861958}
     currencyType: 0
-    amount: 500
+    amount: 300
     amountText: {fileID: 0}
   - name: 
     button: {fileID: 124180766}
     currencyType: 0
-    amount: 20000
+    amount: 1500
     amountText: {fileID: 0}
   - name: 
     button: {fileID: 693871205}
     currencyType: 0
-    amount: 50000
+    amount: 3000
     amountText: {fileID: 0}
   - name: 
     button: {fileID: 143843693}
     currencyType: 1
-    amount: 60
+    amount: 20
     amountText: {fileID: 0}
   - name: 
     button: {fileID: 1623741331}
     currencyType: 1
-    amount: 180
+    amount: 50
     amountText: {fileID: 0}
   - name: 
     button: {fileID: 1512137623}
     currencyType: 1
-    amount: 500
+    amount: 100
     amountText: {fileID: 0}
   - name: 
     button: {fileID: 2092515772}
     currencyType: 1
-    amount: 1000
+    amount: 200
     amountText: {fileID: 0}
   prefix: 
   suffix: 
@@ -4653,7 +4653,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: +60
+  m_text: +20
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
   m_sharedMaterial: {fileID: 7148952429060436824, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
@@ -5273,7 +5273,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: +5000
+  m_text: +800
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
   m_sharedMaterial: {fileID: 7148952429060436824, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
@@ -13818,7 +13818,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: +180
+  m_text: +50
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
   m_sharedMaterial: {fileID: 7148952429060436824, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
@@ -17090,7 +17090,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: +20000
+  m_text: +1500
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
   m_sharedMaterial: {fileID: 7148952429060436824, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
@@ -18511,7 +18511,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: +500
+  m_text: +300
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
   m_sharedMaterial: {fileID: 7148952429060436824, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
@@ -25563,7 +25563,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: +1000
+  m_text: +200
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
   m_sharedMaterial: {fileID: 7148952429060436824, guid: 58ce5fe5fd1911b4e819881a5ece5582, type: 2}
@@ -35104,7 +35104,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '+500
+  m_text: '+100
 
 '
   m_isRightToLeft: 0
