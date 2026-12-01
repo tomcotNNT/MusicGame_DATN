@@ -219,3 +219,23 @@ Nguyên nhân tìm được:
   Kết luận: giữ ảnh nhân vật gốc (không nén) – chấp nhận APK nặng hơn.
 - **Sẵn sàng build Android:** Build Profile Android: Development TẮT, nén LZ4HC; scene đầu = LoadingScene;
   IL2CPP + ARM64; package `com.datn.beatrun`; ký bằng debug key (cài thử được, chưa phát hành lên Store được).
+
+### Lỗi mở khoá: Màn 3 mở được khi Màn 2 còn khoá (01/12/2026)
+- Cơ chế: Màn 1 luôn mở. Màn N mở bằng nút Unlock khi (a) màn N−1 đạt ≥ `requiredStarsOnPrevious` (= 1) sao và
+  (b) đủ vàng `unlockCost` (1 400 / 2 500 / 3 500). Danh sách màn đã mở lưu ở `PlayerData.json → progression.unlockedLevels`.
+- Nguyên nhân: điều kiện (a) chỉ xét SAO của màn trước, không xét màn trước đã mở chưa. Save test có Màn 2 = 1 sao
+  nhưng không nằm trong `unlockedLevels` (chơi thẳng scene Man2 trong Editor / Admin khoá lại) → Màn 3 được mở.
+  Người chơi thật không gặp (không thể có sao ở màn chưa mở), nhưng dễ lộ khi demo.
+- Sửa `LevelSelectionManager.IsRequirementMet`: màn trước phải ĐÃ MỞ **và** đủ sao; thông báo "Cần mở khóa X trước!".
+  Không tự khoá lại màn đã mở trong save hiện tại (Màn 3, 4) – dùng Admin để dọn. Biên dịch 0 lỗi.
+
+### Cân lại sao: chỉ ra 1 hoặc 3 sao, không ra 2 sao (01/12/2026)
+- Cơ chế (`EndGameBase`): 3 điều kiện ĐỘC LẬP, mỗi cái 1 sao, ≥ 1 sao = qua màn:
+  1. Điểm ≥ `scoreStarRatio` × (số nốt × 300). 2. Combo cao nhất ≥ `comboStarRatio` × số nốt (tối đa `comboStarCap`).
+  3. Hạ boss – máu boss = số nốt × `bossHpRatio`, mỗi nốt trúng −1 máu, không hồi máu.
+- Vì sao không có 2 sao: cũ 0.6 / 0.25 / cap 100 / boss 0.85 (M1–2), 0.9 (M3–4). Great = 200 = 2/3 Perfect →
+  sao điểm cần trúng ~75–90% nốt; sao boss cần trúng 85–90% → 2 sao này gần như cùng đạt hoặc cùng trượt
+  (đạt cả hai thì combo cũng thường đủ) → chỉ thấy 1 hoặc 3 sao.
+- Sửa (4 scene + mặc định trong code): điểm **0.45**, combo **0.15** (tối đa **50**), boss **0.75** (M1–2) / **0.8** (M3–4).
+  Ước tính: trúng ~55–65% → 1 sao; giữ được chuỗi combo khá → 2 sao; trúng ≥ 75–80% → hạ boss, 3 sao.
+  Man1/Man3.unity đang ở dạng LF do Unity lưu → giữ nguyên LF (git autocrlf tự chuẩn hoá). Biên dịch 0 lỗi.

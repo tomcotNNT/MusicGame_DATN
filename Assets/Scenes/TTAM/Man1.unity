@@ -426,7 +426,7 @@ MonoBehaviour:
   hitWindow: 0.15
   missWindow: 0.2
   showDebug: 0
-  bossHpRatio: 0.85
+  bossHpRatio: 0.75
   earlyMissWindow: 0.15
   songEnding:
     tailAfterLastNote: 2
@@ -477,9 +477,9 @@ MonoBehaviour:
   starOn: {fileID: 4537489976979972008, guid: f241daa206898b54aa6d92d436d36065, type: 3}
   starOff: {fileID: 4537489976979972008, guid: 91f6b621b8a3fb746bccdd37e5c5c50d, type: 3}
   autoStarThresholds: 1
-  scoreStarRatio: 0.6
-  comboStarRatio: 0.25
-  comboStarCap: 100
+  scoreStarRatio: 0.45
+  comboStarRatio: 0.15
+  comboStarCap: 50
   scoreForStar: 10000
   comboForStar: 20
   showDelay: 1

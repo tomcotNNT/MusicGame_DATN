@@ -159,12 +159,18 @@ public class LevelSelectionManager2 : MonoBehaviour
         if (unlockAllLevels || !requirePreviousClear || previous == null)
             return true;
 
-        return PlayerDataManager.Instance.GetBestStars(previous.levelId) >= requiredStarsOnPrevious;
+        // Màn trước phải ĐÃ MỞ KHOÁ và đủ sao. Chỉ xét sao thì dữ liệu lệch (vd. chơi thẳng scene Man2 trong Editor,
+        // hoặc Admin khoá lại màn đã có sao) sẽ cho mở Màn 3 khi Màn 2 còn khoá -> sai thứ tự cốt truyện.
+        return IsUnlocked(previous.levelId) &&
+               PlayerDataManager.Instance.GetBestStars(previous.levelId) >= requiredStarsOnPrevious;
     }
 
     private string RequirementMessage(LevelItem previous)
     {
         // Không dùng ký tự ★ / ≥: font TMP mặc định có thể không có -> hiện ô vuông
+        if (!IsUnlocked(previous.levelId))
+            return "Cần mở khóa " + previous.levelName + " trước!";
+
         return "Cần qua " + previous.levelName + " (ít nhất " + requiredStarsOnPrevious + " sao) trước!";
     }
 

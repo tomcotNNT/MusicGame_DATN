@@ -76,11 +76,11 @@ public abstract class EndGameBase : MonoBehaviour
     [Tooltip("Bật = mốc sao tự tính theo số nốt thật của lượt chơi (đúng cho mọi màn / mọi bài). Tắt = dùng 2 số cố định bên dưới.")]
     [SerializeField] protected bool autoStarThresholds = true;
     [Tooltip("Sao 1: điểm >= tỉ lệ này x điểm tối đa (số nốt x điểm Perfect)")]
-    [SerializeField, Range(0.1f, 1f)] protected float scoreStarRatio = 0.6f;
+    [SerializeField, Range(0.1f, 1f)] protected float scoreStarRatio = 0.45f;
     [Tooltip("Sao 2: combo cao nhất >= tỉ lệ này x số nốt")]
-    [SerializeField, Range(0.05f, 1f)] protected float comboStarRatio = 0.25f;
-    [Tooltip("Mốc combo tối đa (bảng kế hoạch: 100)")]
-    [SerializeField, Min(1)] protected int comboStarCap = 100;
+    [SerializeField, Range(0.05f, 1f)] protected float comboStarRatio = 0.15f;
+    [Tooltip("Mốc combo tối đa (cũ 100, hạ 50 cho dễ đạt 2 sao)")]
+    [SerializeField, Min(1)] protected int comboStarCap = 50;
     [SerializeField] protected int scoreForStar = 10000;
     [SerializeField] protected int comboForStar = 20;
 
