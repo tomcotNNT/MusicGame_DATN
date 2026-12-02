@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894079559958",
+    "project_id": "beatrun-982b7",
+    "storage_bucket": "beatrun-982b7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894079559958:android:d8b9072d570ecdee0cc837",
+        "android_client_info": {
+          "package_name": "com.datn.beatrun"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHmuAnlV23j9Fa0PEY5bm2iAsXZxqvIq0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
