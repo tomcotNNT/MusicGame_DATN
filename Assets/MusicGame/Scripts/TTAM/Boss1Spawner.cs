@@ -78,6 +78,60 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
 
     private bool defeatHandled;
 
+    // ===== Phòng luyện tập / hướng dẫn (scene "Practice"): không boss, không nhạc đục, thả nốt thủ công =====
+    private bool Practice => PracticeMode.InScene;
+    private bool drill;            // đang ở phần hướng dẫn: đồng hồ chạy không nhạc, nốt do PracticeTutorial thả
+    private bool cutShort;         // hướng dẫn: bài kết thúc sớm (chơi thử ~35 s)
+    private float cutAt;
+
+    public Transform HitPointLeft => hitPointLeft;
+    public Transform HitPointRight => hitPointRight;
+    public int ActiveNoteCount => activeItems.Count;
+
+    /// <summary>Hướng dẫn: chạy đồng hồ không nhạc để thả nốt thủ công (bấm / chấm điểm như thật).</summary>
+    public void BeginDrill()
+    {
+        if (isPlaying) return;
+        activeItems.Clear();
+        lastSpawnTimeOnLane[0] = lastSpawnTimeOnLane[1] = -999f;
+        clock.Start(null, 0f);
+        drill = true;
+        isPlaying = true;
+        HideBossForPractice();
+    }
+
+    /// <summary>Hướng dẫn: thả 1 nốt, chạm vòng sau <paramref name="fallTime"/> giây.</summary>
+    public bool DropDrillNote(bool left, float fallTime)
+    {
+        if (!drill) return false;
+        float now = SongTime;
+        return DropItem(left ? 0 : 1, now + Mathf.Max(0.3f, fallTime), now);
+    }
+
+    /// <summary>Hướng dẫn xong phần thả tay: dọn nốt, dừng đồng hồ để đếm ngược READY/GO chạy bài thật.</summary>
+    public void EndDrill()
+    {
+        ClearActiveItems();
+        drill = false;
+        isPlaying = false;
+    }
+
+    /// <summary>Hướng dẫn: bài kết thúc tại giây <paramref name="songTime"/> (nhạc nhỏ dần).</summary>
+    public void EndSongAt(float songTime)
+    {
+        cutShort = true;
+        cutAt = songTime;
+        songEnding.EndEarly(songTime);
+    }
+
+    // Luyện tập không có boss: ẩn hình boss (vẫn giữ object để lấy điểm thả nốt)
+    private void HideBossForPractice()
+    {
+        if (!Practice || boss == null) return;
+        foreach (Renderer r in boss.GetComponentsInChildren<Renderer>(true)) r.enabled = false;
+        foreach (Animator a in boss.GetComponentsInChildren<Animator>(true)) a.enabled = false;
+    }
+
     /// <summary>Boss đã bị hạ trong bài này chưa (cổng Boss X%).</summary>
     public bool BossDefeated => boss != null && boss.IsDefeated;
 
@@ -152,7 +206,10 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
 
         int noteCount = CountDroppableNotes();
         TotalNotes = noteCount;
-        boss.InitHp(Mathf.CeilToInt(noteCount * bossHpRatio));
+        // Luyện tập: boss không bao giờ chết (máu rất lớn, cũng không bị trừ)
+        boss.InitHp(Practice ? int.MaxValue / 4 : Mathf.CeilToInt(noteCount * bossHpRatio));
+        HideBossForPractice();
+        cutShort = false;
 
         nextEventIndex = 0;
         songEnded = false;
@@ -288,7 +345,7 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
 
         lowPass = musicSource.GetComponent<AudioLowPassFilter>();
 
-        if (!muffleUntilRestored)
+        if (!muffleUntilRestored || Practice)
         {
             if (lowPass != null) lowPass.enabled = false;
             return;
@@ -342,6 +399,10 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
             if (BossDefeated)
                 continue;
 
+            // Hướng dẫn: hết thời gian chơi thử thì không thả thêm
+            if (cutShort && ev.time > cutAt - 0.4f)
+                continue;
+
             int droppedCount = 0;
             foreach (int lane in ev.lanes)
             {
@@ -350,7 +411,7 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
             }
 
             // Mỗi lần thả thì rung màn (hợp âm chỉ rung một lần). Thả 2 làn cùng lúc -> boss ra đòn mạnh
-            if (droppedCount > 0)
+            if (droppedCount > 0 && !Practice)
                 boss.Shake(droppedCount > 1);
         }
     }
@@ -425,7 +486,7 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
 
         // Đã hạ boss: không cần chờ hết danh sách nốt (nốt không còn được thả nữa)
         bool finished =
-            (nextEventIndex >= spawnEvents.Count || defeatHandled) &&
+            (nextEventIndex >= spawnEvents.Count || defeatHandled || cutShort) &&
             reachedEnd &&
             activeItems.Count == 0;
 
@@ -517,7 +578,7 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
         float perfectWindow = comboSystem != null ? comboSystem.PerfectWindow : 0.08f;
         target.PlayHit(bestError <= perfectWindow);
 
-        boss.TakeHit();
+        if (!Practice) boss.TakeHit();
 
         // Cộng combo + điểm (mức theo combo hoặc theo độ lệch, tuỳ chế độ của ComboSystem)
         if (comboSystem != null)

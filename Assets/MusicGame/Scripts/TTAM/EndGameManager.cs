@@ -10,6 +10,10 @@ public class EndGameManager : EndGameBase
 
     private bool bossDefeated;
 
+    // Câu kết khi thắng: Màn 2 – nghi thức bị phá, dấu ấn bia mộ thứ hai
+    protected override string DefaultWinStory =>
+        "THE RITUAL IS BROKEN! THE SAME GRAVE MARK GLOWS ON THE ALTAR...";
+
     protected override void Awake()
     {
         base.Awake();

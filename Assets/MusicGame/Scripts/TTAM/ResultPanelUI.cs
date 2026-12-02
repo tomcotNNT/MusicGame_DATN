@@ -23,6 +23,7 @@ public class ResultPanelUI : MonoBehaviour
         public string[] captions;  // chữ ngắn dưới mỗi ngôi sao, ví dụ "SCORE 19,800"
         public int perfect, great, good, miss;
         public bool nextAvailable;
+        public string story;       // câu kết nhiệm vụ khi thắng (cốt truyện), trống = không hiện
     }
 
     public Action OnReplay, OnNext, OnHome;
@@ -114,6 +115,11 @@ public class ResultPanelUI : MonoBehaviour
             gradeNum[i] = NeonUI.Text("Value", box.rectTransform, "0", 44, gCol[i], new Vector2(0, -16), new Vector2(270, 52), font, 0.3f);
         }
         grades.gameObject.AddComponent<CanvasGroup>().alpha = 0f;
+
+        // Câu kết nhiệm vụ: dải trên cùng màn hình, ngay trên thẻ (thẻ đã kín chỗ)
+        storyText = NeonUI.Text("Story", root.transform, "", 32, NeonUI.Cyan, new Vector2(0, CardH * 0.5f + 32f), new Vector2(1800, 52), font, 0.28f);
+        storyText.enableAutoSizing = true;
+        storyText.fontSizeMin = 18; storyText.fontSizeMax = 32;
 
         buttons = NeonUI.NewUI("Buttons", card).GetComponent<RectTransform>();
         buttons.anchoredPosition = new Vector2(0, ButtonsY);
@@ -208,7 +214,26 @@ public class ResultPanelUI : MonoBehaviour
             yield return null;
         }
         btnGroup.interactable = true;
+
+        // 8) câu kết nhiệm vụ (chỉ khi thắng): gõ từng chữ
+        if (win && !string.IsNullOrEmpty(d.story))
+            yield return TypeStory(d.story);
+
         finished = true;
+    }
+
+    private TMP_Text storyText;
+
+    private IEnumerator TypeStory(string s)
+    {
+        storyText.text = s;
+        storyText.maxVisibleCharacters = 0;
+        for (int i = 1; i <= s.Length; i++)
+        {
+            storyText.maxVisibleCharacters = i;
+            if (!skip) yield return new WaitForSecondsRealtime(0.025f);
+        }
+        storyText.maxVisibleCharacters = s.Length;
     }
 
     private IEnumerator LightStar(int i)

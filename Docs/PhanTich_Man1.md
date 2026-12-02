@@ -119,3 +119,25 @@ Nhãn: 🟢 < 1 giờ, chỉ chữ/cấu hình · 🟡 1–3 giờ code nhỏ ·
 **Cách kiểm tra (khi làm gói "nên làm"):** chơi Màn 1 hai lần – lần 1 bỏ nửa đầu bài (nhạc phải còn đục), lần 2 chơi tốt
 (nhạc trong dần, hạ boss xong bài kết thúc gọn); xoá save để thấy gợi ý lần đầu; thắng → bảng kết quả có lời kết + tên mục tiêu;
 Màn 2–4 vẫn như cũ.
+
+---
+
+## 6. Rà lại sau các thay đổi (02/12/2026 chiều)
+
+### Đã khớp cốt truyện ↔ gameplay
+| Cốt truyện | Gameplay hiện tại |
+|---|---|
+| Melodia mất âm thanh, phải trả lại | Nhạc đục lúc đầu, **trong dần theo máu boss mất**, hạ boss = trong hẳn (A1) |
+| Âm thanh bị nhốt trong đồ vật, đánh trúng = giải phóng | Đánh trúng → **nốt nhạc bay lên** (Perfect có nốt vàng) (A3) + vệt chém tại boss |
+| Bóng đen khiêu khích ("So… you're here too?") | Boss khiêu khích lúc vào trận và sau 3 lần trượt, nổi giận đỏ khi máu < 30% |
+| Hạ Vargo → âm nhạc trở lại | Boss tan thành hạt + cột sáng (blink-out), nhạc trong hẳn, 4 s sau kết thúc gọn (D2) |
+| Hội Mạo Hiểm Giả, Ramona mở đầu | Hướng dẫn = "Training Room" của Hội, dùng Ramona; hiệu ứng combo hình nốt nhạc, màu nhân vật |
+| Truyện tranh tiếng Anh | Toàn bộ chữ trong game giờ tiếng Anh, 1 font HollyBerryPop |
+
+### Chưa khớp
+1. **Tên boss không xuất hiện ở đâu trong game** – HUD ghi "BOSS", sao ghi "DEFEAT BOSS"; "Maestro Vargo" chỉ có trong tài liệu.
+2. **3 sao / bảng kết quả chung chung** ("SCORE / COMBO / DEFEAT BOSS") – chưa nói gì về nhiệm vụ trả âm thanh.
+3. **Không có câu kết màn** – manh mối "dấu ấn bia mộ" (nối sang Màn 2–4) chỉ có trong tài liệu.
+4. **Vật phẩm Cafe** vẫn lẫn trong 5 món rơi (lon cà phê – không liên quan âm nhạc). Drone chấp nhận được ("loa bay").
+5. Truyện tranh chỉ vẽ cô gái tóc xanh; chọn Stephen / Knives không có lời giải thích trong game (chỉ trong tài liệu).
+6. Sprite boss là NegaScott (bản quyền Ubisoft) – về truyện đã "hợp thức" là *kẻ bóng đen*, về bản quyền vẫn cần ghi nguồn.

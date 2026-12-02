@@ -18,7 +18,7 @@ public class ComboMilestoneFx : MonoBehaviour
 {
     private const int CanvasOrder = 475;          // trên HUD (470), dưới HUD sao (480), bảng kết quả (490), Pause (500)
     private const int MaxParticles = 70;
-    private static readonly Regex GameplayName = new Regex(@"^Man([1-4])$");
+    private static readonly Regex GameplayName = new Regex(@"^(?:Man([1-4])|Practice)$");
 
     private enum Motif { Note = 1, Ember = 2, Bubble = 3, Crystal = 4 }
 
@@ -69,7 +69,7 @@ public class ComboMilestoneFx : MonoBehaviour
         var go = new GameObject("ComboMilestoneFx (auto)");
         SceneManager.MoveGameObjectToScene(go, scene);
         var fx = go.AddComponent<ComboMilestoneFx>();
-        fx.motif = (Motif)int.Parse(m.Groups[1].Value);
+        fx.motif = m.Groups[1].Success ? (Motif)int.Parse(m.Groups[1].Value) : Motif.Note;   // Practice: nốt nhạc
     }
 
     // ------------------------------------------------------------------ dựng

@@ -54,6 +54,15 @@ public class GameplayCharacterSelector : MonoBehaviour
 
     private int ResolveIndex()
     {
+        // Phòng luyện tập / hướng dẫn: luôn Ramona (không qua màn chọn nhân vật)
+        if (PracticeMode.InScene)
+        {
+            for (int i = 0; i < characters.Count; i++)
+                if (characters[i] != null && characters[i].characterName.ToLowerInvariant().Contains("ramona"))
+                    return i;
+            return 0;
+        }
+
         int savedIndex = SelectedLevelData.CharacterIndex;
         string savedName = SelectedLevelData.CharacterName;
 

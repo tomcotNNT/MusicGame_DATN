@@ -8,6 +8,10 @@ public class EndGameManMan3 : EndGameBase
 
     private bool bossDefeated;
 
+    // Câu kết khi thắng: Màn 3 – kho báu là mảnh bản đồ, dấu ấn bia mộ thứ ba
+    protected override string DefaultWinStory =>
+        "THE SUBMARINE SINKS! IN THE CHEST: AN OLD MAP OF ASTERISK... AND A THIRD GRAVE MARK.";
+
     protected override void Awake()
     {
         base.Awake();

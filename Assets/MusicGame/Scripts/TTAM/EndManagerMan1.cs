@@ -8,6 +8,13 @@ public class EndGameManMan1 : EndGameBase
 
     private bool bossDefeated;
 
+    // Cốt truyện Màn 1: Maestro Vargo – kẻ bóng đen đánh cắp âm thanh Melodia
+    protected override string DefaultBossName => "VARGO";
+
+    // Câu kết khi thắng – nối sang Màn 2 (manh mối dấu ấn bia mộ của The Graves)
+    protected override string DefaultWinStory =>
+        "MUSIC RETURNS TO MELODIA! BUT A GRAVE MARK WAS FOUND ON VARGO'S WRIST...";
+
     protected override void Awake()
     {
         base.Awake();

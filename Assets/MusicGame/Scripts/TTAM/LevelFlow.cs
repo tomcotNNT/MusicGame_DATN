@@ -36,6 +36,9 @@ public static class LevelFlow
 
     public static void Retry()
     {
+        // Phòng luyện tập: chơi lại không tốn lượt
+        if (PracticeMode.InScene) { PracticeMode.Replay(); return; }
+
         int levelId = CurrentLevelId;
         string scene = GameplayPrefix + levelId;
 
@@ -130,6 +133,8 @@ public static class LevelFlow
 
     public static void BackToSelect()
     {
+        if (PracticeMode.InScene) { PracticeMode.BackToLobby(); return; }
+
         LoadScene(SelectSongScene);
     }
 

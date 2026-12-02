@@ -348,3 +348,42 @@ Nguyên nhân tìm được:
   sprite phù thủy có áo choàng rộng nên bề ngang phình); lửa đầu lâu × 1.2 cạnh nhỏ. Màn 3 vệt chém không hợp tàu ngầm →
   `WaterSplashFx.cs` (mới, vẽ bằng code): vệt sóng cong quét qua + gợn sóng tròn dẹt lan ra + giọt nước bắn + bong bóng
   nổi; Perfect nhiều hơn; chiêu kết Màn 3 = sóng lớn (3 gợn, 16 giọt, 12 bong bóng) thay tên lửa phép. Biên dịch 0 lỗi.
+
+### Phòng luyện tập + Hướng dẫn lần đầu (02/12/2026) – theo `Docs/KeHoach_PhongLuyenTap.md`
+- **Scene mới `Practice.unity`** = bản sao `Man1.unity` (GUID mới), chỉ đổi `LevelManager.currentLevel` → `LevelPractice`;
+  thêm vào Build Settings. **`Data/LevelPractice.asset`**: 4 bài (Gameplay Shorts, Theme Game Music, Game Streaming, Monume Game).
+- **`PracticeMode.cs`**: `InScene`, `IsTutorial`, `OpenPractice/OpenTutorial/Replay/BackToLobby`, cờ `TutorialDone`
+  (PlayerPrefs, trùng tên cờ cũ), kỷ lục luyện tập theo bài (`PracticeBest_<bài>`). Vào sảnh lần đầu (chưa có cờ) → tự mở hướng dẫn.
+  Rời hướng dẫn bằng HOME / BỎ QUA = coi như đã xem (không ép vào lại).
+- **`Boss1Spawner`** (chỉ khi ở scene Practice): boss máu cực lớn, không bị trừ máu, ẩn hình + animator, không rung màn,
+  không nhạc đục; API hướng dẫn `BeginDrill / DropDrillNote / EndDrill / EndSongAt`. Màn 1 không đổi.
+- **`GameCharSelector`**: Practice luôn Ramona. **`LevelManager`**: hướng dẫn dùng bài chính, không bốc ngẫu nhiên; lưu `CurrentSongName`.
+- **`EndGameBase`**: Practice → `LiveBossHpFraction = -1` (HUD ẩn thanh máu boss); hết bài → `PracticeResultUI` thay bảng
+  sao: không lưu kết quả, không vàng, không hoàn lượt, không nhiệm vụ. **`LevelFlow.Retry/BackToSelect`**: Practice →
+  chơi lại không tốn lượt / về sảnh. **`RhythmCountdown`**: hướng dẫn giữ READY/GO tới khi xong các bước.
+- **`PracticeResultUI.cs`**: độ chính xác % (Perfect 100 / Great 70 / Good 40), Perfect / Great / Miss, combo cao nhất,
+  kỷ lục / "KỶ LỤC MỚI!"; nút CHƠI LẠI · SẢNH (hướng dẫn: VÀO SẢNH · LUYỆN TIẾP, lưu cờ).
+- **`PracticeTutorial.cs`**: giới thiệu → vòng dưới / trên nhấp nháy → 3 nốt chậm làn dưới → 3 làn trên → 4 xen kẽ →
+  canh nhịp (tốc độ thật) → chơi thử 35 s với nhạc. Nốt thả lần lượt, chờ trúng, trượt thì thả lại. Nút BỎ QUA.
+- **`PracticeButton.cs`**: gắn vào Button bất kỳ ở sảnh = vào luyện tập; sảnh chưa có thì tự tạo nút neon "LUYỆN TẬP"
+  (dưới, giữa SETTING và PLAY), chèn ngay sau nhóm "Buttons" để popup vẫn đè lên.
+- **`ComboMilestoneFx`** chạy cả ở Practice (hình nốt nhạc). Menu Editor **Tools › BeatRun › Reset hướng dẫn lần đầu**.
+- Biên dịch 0 lỗi. Chưa chạy thử trong Unity.
+- Ghi chú: `Man1.unity` hiện `bossHpRatio: 0.59` (trưởng nhóm tự chỉnh sau mốc 0.75 của Claude) – để nguyên.
+- **Font + nút sảnh (02/12):** font chính HollyBerryPop **không có chữ tiếng Việt** (thiếu 134/134 chữ có dấu, kiểm bằng
+  fontTools) → chữ tiếng Việt bị đổi sang LiberationSans, lẫn 2 font. Đổi toàn bộ chữ Hướng dẫn / bảng Luyện tập / nút sang
+  **tiếng Anh** (giống HUD: SCORE, STAGE CLEAR…) → chỉ dùng HollyBerryPop. Nút sảnh: menu **Tools › BeatRun › Tạo nút PRACTICE
+  trong sảnh** tạo object thật `PracticeButton` trong Canvas SelectSong (ảnh "Khung giao diện pixel neon xanh tím", chữ
+  HollyBerryPop tự co, OnClick → `PracticeButton.Open` hiện trong Inspector). Có object này thì nút tự tạo bằng code không xuất hiện.
+- **Màn 1 – tên boss + bỏ Cafe (02/12):** `EndGameBase` thêm ô **Boss Name** (Inspector, để trống = tên mặc định của màn) +
+  `DefaultBossName` (Màn 1 = **VARGO**, các màn khác "BOSS" như cũ); `NeonSongHUD` hiện tên này trên thanh máu, chữ tự co.
+  Bỏ `Item1` (lon **Cafe**) khỏi `itemPrefabs` của `Man1.unity` và `Practice.unity` (còn Cassette, Drone, DVD, Micro).
+  Biên dịch 0 lỗi.
+- **Trả lại lon Cafe + mục #3 câu kết (02/12):** trả `Item1` (Cafe) vào `itemPrefabs` của Man1 + Practice (theo trưởng nhóm).
+  `EndGameBase`: ô **Win Story** (TextArea, trống = câu mặc định của màn, `DefaultWinStory`) → `ResultPanelUI.Data.story`.
+  Bảng kết quả: khi thắng, sau khi nút hiện, gõ từng chữ ở **dải trên cùng màn hình ngay trên thẻ** (thẻ cao 960/1080 đã kín),
+  chữ xanh, tự co 18–32. Màn 1: *"MUSIC RETURNS TO MELODIA! BUT A GRAVE MARK WAS FOUND ON VARGO'S WRIST..."*.
+  Màn 2–4 chưa có câu (trống = không hiện) – điền ô Win Story là xong. Biên dịch 0 lỗi.
+- **Câu kết Màn 2–4 (02/12):** `DefaultWinStory` – Màn 2 *"THE RITUAL IS BROKEN! THE SAME GRAVE MARK GLOWS ON THE ALTAR..."*;
+  Màn 3 *"THE SUBMARINE SINKS! IN THE CHEST: AN OLD MAP OF ASTERISK... AND A THIRD GRAVE MARK."*;
+  Màn 4 *"THE LAST ANCHOR FALLS! THE GRAVES' FORMATION COLLAPSES - ASTERISK IS SAFE!"*. Sửa được ở ô Win Story. Biên dịch 0 lỗi.

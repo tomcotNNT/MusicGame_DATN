@@ -9,6 +9,9 @@ public class LevelManager : MonoBehaviour
     [SerializeField] private MidiReader midiReader;
     [SerializeField] private AudioSource audioSource;
 
+    /// <summary>Tên bài đang chơi (bảng kết quả luyện tập dùng để lưu kỷ lục theo bài).</summary>
+    public static string CurrentSongName { get; private set; } = "";
+
     private void Awake()
     {
         LoadLevel();
@@ -35,8 +38,11 @@ public class LevelManager : MonoBehaviour
         }
 
         // Màn có nhiều bài -> bốc ngẫu nhiên 1 bài (không trùng bài vừa chơi)
+        // Hướng dẫn lần đầu: luôn bài chính (không bốc ngẫu nhiên)
         LevelData baseLevel = currentLevel;
-        currentLevel = currentLevel.PickRandomSong();
+        if (!(PracticeMode.InScene && PracticeMode.IsTutorial))
+            currentLevel = currentLevel.PickRandomSong();
+        CurrentSongName = currentLevel.CurrentSongName;
         if (currentLevel != baseLevel)
             currentLevel.hideFlags = HideFlags.DontSave;
 

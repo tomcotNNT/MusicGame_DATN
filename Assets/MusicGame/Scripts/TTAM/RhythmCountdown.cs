@@ -44,6 +44,12 @@ public abstract class RhythmCountdown : MonoBehaviour
 
     protected virtual void Start()
     {
+        // Hướng dẫn lần đầu: chờ các bước hướng dẫn xong mới đếm ngược (PracticeTutorial gọi StartCountdown)
+        if (PracticeMode.HoldCountdown)
+        {
+            if (countdownText != null) countdownText.gameObject.SetActive(false);   // không để chữ READY mẫu đứng yên
+            return;
+        }
         StartCountdown();
     }
 

@@ -109,7 +109,12 @@ public class NeonSongHUD : MonoBehaviour
         hpRow = NeonUI.NewUI("BossHP", panel).GetComponent<RectTransform>();
         hpRow.anchoredPosition = new Vector2(0f, y);
 
-        hpLabel = NeonUI.Text("Label", hpRow, "BOSS", 44f, NeonUI.Red, new Vector2(-372f, 2f), new Vector2(124f, 54f), font, 0.3f);
+        string bossName = host != null ? host.BossDisplayName : "BOSS";
+        hpLabel = NeonUI.Text("Label", hpRow, bossName, 44f, NeonUI.Red, new Vector2(-372f, 2f), new Vector2(124f, 54f), font, 0.3f);
+        // Tên dài hơn "BOSS" (vd. VARGO) tự thu nhỏ cho vừa ô
+        hpLabel.enableAutoSizing = true;
+        hpLabel.fontSizeMin = 22f;
+        hpLabel.fontSizeMax = 44f;
 
         const float barX = 50f;
         NoRaycast(NeonUI.Img("Edge", hpRow, null, NeonUI.Ink, new Vector2(HpW + 8f, HpH + 8f)))

@@ -8,6 +8,10 @@ public class EndGameManMan4 : EndGameBase
 
     private bool bossDefeated;
 
+    // Câu kết khi thắng: Màn 4 – trận cuối: phá điểm neo cuối, trận pháp sụp đổ
+    protected override string DefaultWinStory =>
+        "THE LAST ANCHOR FALLS! THE GRAVES' FORMATION COLLAPSES - ASTERISK IS SAFE!";
+
     protected override void Awake()
     {
         base.Awake();

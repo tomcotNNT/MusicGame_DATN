@@ -50,6 +50,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/TTAM/StoryEnding.unity
     guid: e44fdd9c23284a6eb5441bf5cabc667a
+  - enabled: 1
+    path: Assets/Scenes/TTAM/Practice.unity
+    guid: df647d4057b14adeaa0ca0b1317feebd
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

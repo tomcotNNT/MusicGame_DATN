@@ -153,6 +153,7 @@ public abstract class EndGameBase : MonoBehaviour
     {
         get
         {
+            if (PracticeMode.InScene) return -1f;           // luyện tập: không boss -> HUD ẩn thanh máu
             float p = LiveThirdStarProgress;
             return p < 0f ? -1f : 1f - Mathf.Clamp01(p);
         }
@@ -160,6 +161,25 @@ public abstract class EndGameBase : MonoBehaviour
 
     /// <summary>Chữ ngắn dưới ô sao 3 trên thanh sao.</summary>
     protected virtual string ThirdStarShortLabel => "BOSS";
+
+    [Header("Tên boss trên thanh máu (HUD)")]
+    [Tooltip("Để trống = dùng tên mặc định của màn (Màn 1: VARGO). Chữ tiếng Anh để đúng font HollyBerryPop")]
+    [SerializeField] private string bossName = "";
+
+    /// <summary>Tên mặc định của boss màn này khi ô Boss Name để trống.</summary>
+    protected virtual string DefaultBossName => "BOSS";
+
+    [Header("Câu kết nhiệm vụ (bảng kết quả, khi thắng)")]
+    [Tooltip("Để trống = câu mặc định của màn. Chữ tiếng Anh (font HollyBerryPop không có tiếng Việt)")]
+    [SerializeField, TextArea(1, 3)] private string winStory = "";
+
+    /// <summary>Câu kết mặc định của màn (cốt truyện). Trống = không hiện.</summary>
+    protected virtual string DefaultWinStory => "";
+
+    public string WinStory => string.IsNullOrWhiteSpace(winStory) ? DefaultWinStory : winStory.Trim();
+
+    /// <summary>Tên boss hiện trên thanh máu HUD.</summary>
+    public string BossDisplayName => string.IsNullOrWhiteSpace(bossName) ? DefaultBossName : bossName.Trim().ToUpperInvariant();
 
     /// <summary>
     /// Thanh sao gọi mỗi khung hình: tiến độ 3 sao (0..1) + chữ dưới mỗi ô.
@@ -291,6 +311,14 @@ public abstract class EndGameBase : MonoBehaviour
         shown = true;
         yield return new WaitForSecondsRealtime(showDelay);
 
+        // Luyện tập / hướng dẫn: không sao, không vàng, không lưu kết quả, không hoàn lượt -> bảng riêng
+        if (PracticeMode.InScene)
+        {
+            if (endPanel != null) endPanel.SetActive(false);
+            PracticeResultUI.Show(scoreSystem, comboSystem);
+            yield break;
+        }
+
         // Thua trong lúc chờ hiện bảng
         if (!CanShowResult())
         {
@@ -380,6 +408,7 @@ public abstract class EndGameBase : MonoBehaviour
                 good = scoreSystem != null ? scoreSystem.GoodCount : 0,
                 miss = scoreSystem != null ? scoreSystem.MissCount : 0,
                 nextAvailable = LevelFlow.IsNextLevelAvailable(),
+                story = WinStory,
             });
             yield break;
         }
