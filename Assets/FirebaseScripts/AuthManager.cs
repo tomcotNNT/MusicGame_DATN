@@ -1,185 +1,189 @@
-
 using UnityEngine;
-using UnityEngine.UI;
 using UnityEngine.SceneManagement;
-using TMPro;
 using Firebase;
 using Firebase.Auth;
-using Firebase.Extensions;
+using TMPro;
 
 public class AuthManager : MonoBehaviour
 {
-    [Header("Input")]
-    public TMP_InputField emailInput;
-    public TMP_InputField passwordInput;
+    [Header("Panels")]
+    public GameObject loginPanel;
+    public GameObject registerPanel;
 
-    [Header("Buttons")]
-    public Button loginButton;
-    public Button registerButton;
-    public Button forgotPasswordButton;
+    [Header("Login UI")]
+    public TMP_InputField loginEmail;
+    public TMP_InputField loginPassword;
+    public TMP_Text loginMessage;
 
-    [Header("Message")]
-    public TMP_Text messageText;
+    [Header("Register UI")]
+    public TMP_InputField registerEmail;
+    public TMP_InputField registerPassword;
+    public TMP_InputField confirmPassword;
+    public TMP_Text registerMessage;
 
     [Header("Scene")]
-    public string nextScene = "SelectSong";
+    public string lobbyScene = "SelectSong";
 
     private FirebaseAuth auth;
     private bool isBusy;
 
-    private void Start()
+    private async void Start()
     {
-        SetButtons(false);
+        ShowLogin();
 
-        passwordInput.contentType =
-            TMP_InputField.ContentType.Password;
+        var status = await FirebaseApp.CheckAndFixDependenciesAsync();
 
-        passwordInput.ForceLabelUpdate();
-
-        FirebaseApp.CheckAndFixDependenciesAsync()
-            .ContinueWithOnMainThread(task =>
+        if (status == DependencyStatus.Available)
         {
-            if (task.IsCanceled || task.IsFaulted)
-            {
-                ShowMessage("Firebase initialization failed!");
-                return;
-            }
-
-            if (task.Result == DependencyStatus.Available)
-            {
-                auth = FirebaseAuth.DefaultInstance;
-
-                SetButtons(true);
-                ShowMessage("Ready!");
-            }
-            else
-            {
-                ShowMessage("Firebase is unavailable!");
-            }
-        });
-    }
-
-    public void Register()
-    {
-        if (auth == null || isBusy) return;
-
-        string email = emailInput.text.Trim();
-        string password = passwordInput.text;
-
-        if (string.IsNullOrEmpty(email) ||
-            password.Length < 6)
-        {
-            ShowMessage("Enter email and at least 6 password characters!");
-            return;
+            auth = FirebaseAuth.DefaultInstance;
+            Debug.Log("Firebase Auth Ready!");
         }
-
-        SetBusy(true);
-        ShowMessage("Creating account...");
-
-        auth.CreateUserWithEmailAndPasswordAsync(email, password)
-            .ContinueWithOnMainThread(task =>
+        else
         {
-            SetBusy(false);
-
-            if (task.IsCanceled || task.IsFaulted)
-            {
-                ShowMessage("Registration failed!");
-                Debug.LogWarning(task.Exception);
-                return;
-            }
-
-            auth.SignOut();
-            ShowMessage("Account created! Please login.");
-            passwordInput.text = "";
-        });
-    }
-
-    public void Login()
-    {
-        if (auth == null || isBusy) return;
-
-        string email = emailInput.text.Trim();
-        string password = passwordInput.text;
-
-        if (string.IsNullOrEmpty(email) ||
-            string.IsNullOrEmpty(password))
-        {
-            ShowMessage("Please enter email and password!");
-            return;
+            loginMessage.text = "Firebase connection failed!";
         }
-
-        SetBusy(true);
-        ShowMessage("Logging in...");
-
-        auth.SignInWithEmailAndPasswordAsync(email, password)
-            .ContinueWithOnMainThread(task =>
-        {
-            SetBusy(false);
-
-            if (task.IsCanceled || task.IsFaulted)
-            {
-                ShowMessage("Login failed!");
-                Debug.LogWarning(task.Exception);
-                return;
-            }
-
-            ShowMessage("Login successful!");
-            Debug.Log("User ID: " + task.Result.User.UserId);
-
-            SceneManager.LoadScene(nextScene);
-        });
     }
 
-    public void ForgotPassword()
+    public void ShowRegister()
     {
-        if (auth == null || isBusy) return;
+        if (isBusy) return;
 
-        string email = emailInput.text.Trim();
+        loginPanel.SetActive(false);
+        registerPanel.SetActive(true);
+        registerMessage.text = "";
+    }
+
+    public void ShowLogin()
+    {
+        if (isBusy) return;
+
+        registerPanel.SetActive(false);
+        loginPanel.SetActive(true);
+        loginMessage.text = "";
+    }
+
+    public async void Register()
+    {
+        if (isBusy || auth == null) return;
+
+        string email = registerEmail.text.Trim();
+        string password = registerPassword.text;
+        string confirm = confirmPassword.text;
 
         if (string.IsNullOrEmpty(email))
         {
-            ShowMessage("Please enter your email!");
+            registerMessage.text = "Enter your email!";
             return;
         }
 
-        SetBusy(true);
-
-        auth.SendPasswordResetEmailAsync(email)
-            .ContinueWithOnMainThread(task =>
+        if (password.Length < 6)
         {
-            SetBusy(false);
+            registerMessage.text = "Password must have at least 6 characters!";
+            return;
+        }
 
-            if (task.IsCanceled || task.IsFaulted)
-            {
-                ShowMessage("Unable to request password reset.");
-                return;
-            }
+        if (password != confirm)
+        {
+            registerMessage.text = "Passwords do not match!";
+            return;
+        }
 
-            ShowMessage("Check your email!");
-        });
+        isBusy = true;
+        registerMessage.text = "Creating account...";
+
+        try
+        {
+            await auth.CreateUserWithEmailAndPasswordAsync(
+                email, password
+            );
+
+            auth.SignOut();
+
+            registerEmail.text = "";
+            registerPassword.text = "";
+            confirmPassword.text = "";
+
+            isBusy = false;
+            ShowLogin();
+
+            loginEmail.text = email;
+            loginPassword.text = "";
+            loginMessage.text = "Account created successfully!";
+        }
+        catch (System.Exception e)
+        {
+            registerMessage.text = "Registration failed!";
+            Debug.LogError(e.Message);
+        }
+        finally
+        {
+            isBusy = false;
+        }
     }
 
-    private void ShowMessage(string message)
+    public async void Login()
     {
-        if (messageText != null)
-            messageText.text = message;
+        if (isBusy || auth == null) return;
+
+        string email = loginEmail.text.Trim();
+        string password = loginPassword.text;
+
+        if (string.IsNullOrEmpty(email) || password.Length < 6)
+        {
+            loginMessage.text = "Enter email and password!";
+            return;
+        }
+
+        isBusy = true;
+        loginMessage.text = "Logging in...";
+
+        try
+        {
+            await auth.SignInWithEmailAndPasswordAsync(
+                email, password
+            );
+
+            loginMessage.text = "Login successful!";
+            SceneManager.LoadScene(lobbyScene);
+        }
+        catch (System.Exception e)
+        {
+            loginMessage.text = "Login failed!";
+            Debug.LogError(e.Message);
+        }
+        finally
+        {
+            isBusy = false;
+        }
     }
 
-    private void SetBusy(bool busy)
+    public async void ForgotPassword()
     {
-        isBusy = busy;
-        SetButtons(!busy);
-    }
+        if (isBusy || auth == null) return;
 
-    private void SetButtons(bool enabled)
-    {
-        if (loginButton != null)
-            loginButton.interactable = enabled;
+        string email = loginEmail.text.Trim();
 
-        if (registerButton != null)
-            registerButton.interactable = enabled;
+        if (string.IsNullOrEmpty(email))
+        {
+            loginMessage.text = "Enter your email first!";
+            return;
+        }
 
-        if (forgotPasswordButton != null)
-            forgotPasswordButton.interactable = enabled;
+        isBusy = true;
+
+        try
+        {
+            await auth.SendPasswordResetEmailAsync(email);
+            loginMessage.text = "Check your email!";
+        }
+        catch (System.Exception e)
+        {
+            loginMessage.text = "Unable to send reset email!";
+            Debug.LogError(e.Message);
+        }
+        finally
+        {
+            isBusy = false;
+        }
     }
 }
