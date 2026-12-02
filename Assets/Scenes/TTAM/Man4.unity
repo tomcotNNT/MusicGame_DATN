@@ -473,6 +473,8 @@ MonoBehaviour:
   pendingColor: {r: 0.6, g: 0.6, b: 0.6, a: 1}
   successColor: {r: 0.4, g: 1, b: 0.4, a: 1}
   failColor: {r: 1, g: 0.25, b: 0.25, a: 1}
+  bossName: 
+  winStory: 
   spawner: {fileID: 25114633}
 --- !u!114 &25114635
 MonoBehaviour:
@@ -913,7 +915,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 722.5, y: 285}
-  m_SizeDelta: {x: 100, y: 100}
+  m_SizeDelta: {x: 122, y: 121}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &191662386
 MonoBehaviour:
@@ -991,7 +993,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -290450790708989858, guid: b5a9843af34c36841862bb5468458dd5, type: 3}
+  m_Sprite: {fileID: 6862485596638840354, guid: c0ec19dabbc57f344a7214cc76d34d06, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3835,6 +3837,7 @@ MonoBehaviour:
   vfxOffset: {x: 0, y: 0, z: 0}
   attackAudioSource: {fileID: 25114627}
   attackHitSound: {fileID: 8300000, guid: 55d85d35424a408c8a40a8764d7bf9bf, type: 3}
+  attackHitVolume: 0.5
   attackTriggers:
   - Attack1
   - Attack2
@@ -4936,6 +4939,7 @@ MonoBehaviour:
   vfxOffset: {x: 0, y: 0, z: 0}
   attackAudioSource: {fileID: 25114627}
   attackHitSound: {fileID: 8300000, guid: 55d85d35424a408c8a40a8764d7bf9bf, type: 3}
+  attackHitVolume: 0.5
   attackTriggers:
   - Attack1
   - Attack2
@@ -12668,6 +12672,7 @@ MonoBehaviour:
   vfxOffset: {x: 0, y: 0, z: 0}
   attackAudioSource: {fileID: 25114627}
   attackHitSound: {fileID: 8300000, guid: 55d85d35424a408c8a40a8764d7bf9bf, type: 3}
+  attackHitVolume: 0.5
   attackTriggers:
   - Attack2
   - Attack1

@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: 036dc60037e996942af5df9a1b47c496
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8735062175842111347
+    second: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_0"
+  - first:
+      213: 6310103912494775235
+    second: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_1"
+  - first:
+      213: 4641865183637914865
+    second: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_2"
+  - first:
+      213: 6253172859884496539
+    second: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_3"
+  - first:
+      213: -5612074207206556976
+    second: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_4"
+  - first:
+      213: -6953724717579519737
+    second: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_5"
+  - first:
+      213: 8315578165032022287
+    second: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_6"
+  - first:
+      213: 3004525490946968089
+    second: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_7"
+  - first:
+      213: 920065086895736059
+    second: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_8"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_0"
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 21
+        width: 1571
+        height: 900
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80fafd3b33d6c680800000000000000
+      internalID: -8735062175842111347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_1"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 730
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbbd08731ef19750800000000000000
+      internalID: 6310103912494775235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_2"
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 690
+        width: 94
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4cdf57ac73b6040800000000000000
+      internalID: 4641865183637914865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_3"
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 724
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b966788d59bb7c650800000000000000
+      internalID: 6253172859884496539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_4"
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 686
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da325a1e38ed12b0800000000000000
+      internalID: -5612074207206556976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_5"
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 661
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709b1d636386f7f90800000000000000
+      internalID: -6953724717579519737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_6"
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 241
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f017ab4884ed66370800000000000000
+      internalID: 8315578165032022287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_7"
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 200
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a008ee30832b920800000000000000
+      internalID: 3004525490946968089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_8"
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 49
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4c8a2625ab4cc00800000000000000
+      internalID: 920065086895736059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_0": -8735062175842111347
+      "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_1": 6310103912494775235
+      "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_2": 4641865183637914865
+      "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_3": 6253172859884496539
+      "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_4": -5612074207206556976
+      "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_5": -6953724717579519737
+      "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_6": 8315578165032022287
+      "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_7": 3004525490946968089
+      "N\xFAt t\u1EA1m d\u1EEBng \u0111\u1EA1i d\u01B0\u01A1ng pixel neon_8": 920065086895736059
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
