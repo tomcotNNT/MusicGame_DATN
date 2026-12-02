@@ -57,6 +57,10 @@ public static class LevelFlow
     {
         int nextId = CurrentLevelId + 1;
 
+        // Màn cuối: nút Next mở cảnh kết thúc (bảng kết quả chỉ hiện Next khi thắng)
+        if (IsFinalLevel(nextId))
+            return true;
+
         PlayerDataManager data = PlayerDataManager.Instance;
         if (data != null && !data.IsLevelUnlocked(nextId))
             return false;
@@ -64,9 +68,21 @@ public static class LevelFlow
         return GetEntryScene(nextId) != null;
     }
 
-    // Vào màn N: ưu tiên scene cốt truyện, không có thì vào thẳng màn chơi
+    /// <summary>Cảnh kết thúc sau màn cuối (thêm vào Build Settings mới có hiệu lực).</summary>
+    public const string EndingScene = "StoryEnding";
+
+    // Đang ở màn cuối = không có màn kế tiếp trong Build Settings, và có cảnh kết thúc
+    private static bool IsFinalLevel(int nextId)
+    {
+        return nextId > 1 && GetEntryScene(nextId) == null && CanLoad(EndingScene);
+    }
+
+    // Vào màn N: ưu tiên trang truyện mở đầu "StoryMan{N}Intro" (nếu có), rồi scene cốt truyện, không có thì vào thẳng màn chơi
     private static string GetEntryScene(int levelId)
     {
+        string intro = StoryPrefix + levelId + "Intro";
+        if (CanLoad(intro)) return intro;
+
         string story = StoryPrefix + levelId;
         if (CanLoad(story)) return story;
 
@@ -79,6 +95,14 @@ public static class LevelFlow
     public static void NextLevel()
     {
         int nextId = CurrentLevelId + 1;
+
+        // Thắng màn cuối -> xem cảnh kết thúc, KHÔNG trừ lượt
+        if (IsFinalLevel(nextId))
+        {
+            if (!SceneFader.IsLoading)
+                LoadScene(EndingScene);
+            return;
+        }
 
         PlayerDataManager data = PlayerDataManager.Instance;
         if (data != null && !data.IsLevelUnlocked(nextId))

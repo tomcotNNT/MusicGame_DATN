@@ -28,6 +28,18 @@ public class Boss1Item : MonoBehaviour
     [SerializeField] private AudioClip collectClip;
     [SerializeField, Range(0f, 1f)] private float collectVolume = 1f;
 
+    [Header("Nốt nhạc bay lên khi trúng (âm thanh được giải phóng)")]
+    [Tooltip("Ảnh nốt nhạc. Phần tử đầu tiên chỉ dùng cho Perfect (nốt vàng). Để trống = tắt hiệu ứng")]
+    [SerializeField] private Sprite[] riseNoteSprites;
+    [Tooltip("Số nốt bay lên khi Perfect / khi Great")]
+    [SerializeField, Min(0)] private int perfectNoteCount = 3;
+    [SerializeField, Min(0)] private int greatNoteCount = 1;
+    [Tooltip("Bề rộng mỗi nốt so với bề rộng món đồ")]
+    [SerializeField, Range(0.1f, 2f)] private float noteSizeRatio = 0.55f;
+    [Tooltip("Bay cao bao nhiêu (so với bề rộng món đồ) và trong bao lâu (giây)")]
+    [SerializeField, Min(0f)] private float noteRiseRatio = 1.8f;
+    [SerializeField, Min(0.1f)] private float noteRiseTime = 0.8f;
+
     public bool IsLeft { get; private set; }
     public float HitTime { get; private set; }
 
@@ -69,10 +81,15 @@ public class Boss1Item : MonoBehaviour
     }
 
     // Spawner gọi khi bấm trúng: âm thanh + VFX, rồi huỷ item
-    public void PlayHit()
+    public void PlayHit() => PlayHit(false);
+
+    /// <param name="perfect">Perfect: nhiều nốt hơn, có nốt vàng</param>
+    public void PlayHit(bool perfect)
     {
         if (IsHit) return;
         IsHit = true;
+
+        SpawnRiseNotes(perfect);
 
         GameplaySfx.Play(collectClip, collectVolume);
 
@@ -84,6 +101,26 @@ public class Boss1Item : MonoBehaviour
         }
 
         Destroy(gameObject);
+    }
+
+    private void SpawnRiseNotes(bool perfect)
+    {
+        if (riseNoteSprites == null || riseNoteSprites.Length == 0) return;
+
+        SpriteRenderer body = GetComponentInChildren<SpriteRenderer>();
+        float itemWidth = body != null ? Mathf.Max(0.2f, body.bounds.size.x) : 1f;
+
+        // Nốt vàng (phần tử 0) dành cho Perfect; Great chỉ dùng các nốt còn lại
+        Sprite[] pool = riseNoteSprites;
+        if (!perfect && riseNoteSprites.Length > 1)
+        {
+            pool = new Sprite[riseNoteSprites.Length - 1];
+            System.Array.Copy(riseNoteSprites, 1, pool, 0, pool.Length);
+        }
+
+        NoteRiseVfx.Spawn(pool, perfect ? perfectNoteCount : greatNoteCount, transform.position,
+                          itemWidth * noteSizeRatio, itemWidth * noteRiseRatio, noteRiseTime, body,
+                          perfect ? riseNoteSprites[0] : null);
     }
 
     // Sai lệch (giây) giữa thời điểm hiện tại và thời điểm nốt

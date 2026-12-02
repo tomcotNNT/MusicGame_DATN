@@ -4039,7 +4039,7 @@ MonoBehaviour:
     baseY: 0
   - levelId: 4
     levelName: Man4
-    sceneName: StoryMan4
+    sceneName: StoryMan4Intro
     unlockCost: 3500
     itemRect: {fileID: 999281318}
     selectedFrame: {fileID: 0}

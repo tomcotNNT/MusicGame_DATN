@@ -1,0 +1,5278 @@
+fileFormatVersion: 2
+guid: 785123a702ff246418283e9fae7f9bea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5151432957474620441
+    second: blink-out_0
+  - first:
+      213: -1004447441030609148
+    second: blink-out_1
+  - first:
+      213: -6418642058099272632
+    second: blink-out_2
+  - first:
+      213: 3811980622497186902
+    second: blink-out_3
+  - first:
+      213: 3860084349125070233
+    second: blink-out_4
+  - first:
+      213: -605240265469977498
+    second: blink-out_5
+  - first:
+      213: -5405258657744593195
+    second: blink-out_6
+  - first:
+      213: 7733645857731449544
+    second: blink-out_7
+  - first:
+      213: 8451068318279441808
+    second: blink-out_8
+  - first:
+      213: 8985361589228808821
+    second: blink-out_9
+  - first:
+      213: 8909501421821285044
+    second: blink-out_10
+  - first:
+      213: 7538288785452251702
+    second: blink-out_11
+  - first:
+      213: -8285497742986346835
+    second: blink-out_12
+  - first:
+      213: -5812958958844507895
+    second: blink-out_13
+  - first:
+      213: 8286517144231817867
+    second: blink-out_14
+  - first:
+      213: -6050791773395527483
+    second: blink-out_15
+  - first:
+      213: 4229914834361142771
+    second: blink-out_16
+  - first:
+      213: 303424735208486520
+    second: blink-out_17
+  - first:
+      213: 2794930886561186243
+    second: blink-out_18
+  - first:
+      213: -1048182334584812211
+    second: blink-out_19
+  - first:
+      213: -3268674312903090125
+    second: blink-out_20
+  - first:
+      213: -2575624192675149939
+    second: blink-out_21
+  - first:
+      213: -4153549789665399125
+    second: blink-out_22
+  - first:
+      213: 4389490185380794224
+    second: blink-out_23
+  - first:
+      213: -8256100165335537838
+    second: blink-out_24
+  - first:
+      213: 2943686894194335740
+    second: blink-out_25
+  - first:
+      213: 5142477884508656043
+    second: blink-out_26
+  - first:
+      213: -2414921546436099902
+    second: blink-out_27
+  - first:
+      213: -8239724415777767952
+    second: blink-out_28
+  - first:
+      213: -7627879635165770559
+    second: blink-out_29
+  - first:
+      213: -665219170773330330
+    second: blink-out_30
+  - first:
+      213: 2333443533892412050
+    second: blink-out_31
+  - first:
+      213: 8951487422287400897
+    second: blink-out_32
+  - first:
+      213: 3066386514635403841
+    second: blink-out_33
+  - first:
+      213: 632509070205368263
+    second: blink-out_34
+  - first:
+      213: 2386862909740192342
+    second: blink-out_35
+  - first:
+      213: -7440733441835127520
+    second: blink-out_36
+  - first:
+      213: 4873587693143353904
+    second: blink-out_37
+  - first:
+      213: -4996030973487605835
+    second: blink-out_38
+  - first:
+      213: -133724035807467115
+    second: blink-out_39
+  - first:
+      213: -7404594088253867512
+    second: blink-out_40
+  - first:
+      213: -3277814097789567557
+    second: blink-out_41
+  - first:
+      213: -411944664499096744
+    second: blink-out_42
+  - first:
+      213: -3770872085706583232
+    second: blink-out_43
+  - first:
+      213: -7863562293414365872
+    second: blink-out_44
+  - first:
+      213: -3032608638046607091
+    second: blink-out_45
+  - first:
+      213: -7168103466276434301
+    second: blink-out_46
+  - first:
+      213: 5075309825422906945
+    second: blink-out_47
+  - first:
+      213: 8234976122688718871
+    second: blink-out_48
+  - first:
+      213: -4523212831626242096
+    second: blink-out_49
+  - first:
+      213: -6583071940160994573
+    second: blink-out_50
+  - first:
+      213: 1513424769903157204
+    second: blink-out_51
+  - first:
+      213: -2131297375651022451
+    second: blink-out_52
+  - first:
+      213: -1691691527440197499
+    second: blink-out_53
+  - first:
+      213: 2189472080346543476
+    second: blink-out_54
+  - first:
+      213: 851021910681944896
+    second: blink-out_55
+  - first:
+      213: -2508349547854000096
+    second: blink-out_56
+  - first:
+      213: -1977117013676611985
+    second: blink-out_57
+  - first:
+      213: -2628476900602798432
+    second: blink-out_58
+  - first:
+      213: -8241216223430989736
+    second: blink-out_59
+  - first:
+      213: 3807276645065460944
+    second: blink-out_60
+  - first:
+      213: 3820164708903524404
+    second: blink-out_61
+  - first:
+      213: -6114614924840926873
+    second: blink-out_62
+  - first:
+      213: -7987611496825777245
+    second: blink-out_63
+  - first:
+      213: 7485037294740586279
+    second: blink-out_64
+  - first:
+      213: -2055723124479796675
+    second: blink-out_65
+  - first:
+      213: 829287185068196562
+    second: blink-out_66
+  - first:
+      213: -7005669034448595162
+    second: blink-out_67
+  - first:
+      213: -8091023706885873471
+    second: blink-out_68
+  - first:
+      213: -1358194930185043405
+    second: blink-out_69
+  - first:
+      213: 3913235263496977332
+    second: blink-out_70
+  - first:
+      213: -5151475984445419339
+    second: blink-out_71
+  - first:
+      213: -1425983319103914826
+    second: blink-out_72
+  - first:
+      213: -9152886817090385631
+    second: blink-out_73
+  - first:
+      213: -34861061754516835
+    second: blink-out_74
+  - first:
+      213: 8844598703366645552
+    second: blink-out_75
+  - first:
+      213: -7771669128845791943
+    second: blink-out_76
+  - first:
+      213: 5224483196588332405
+    second: blink-out_77
+  - first:
+      213: -7475493898971464872
+    second: blink-out_78
+  - first:
+      213: -3887336045843373798
+    second: blink-out_79
+  - first:
+      213: -4184431365923287238
+    second: blink-out_80
+  - first:
+      213: 5155148563092193101
+    second: blink-out_81
+  - first:
+      213: -632856609267265757
+    second: blink-out_82
+  - first:
+      213: 2117239114469329355
+    second: blink-out_83
+  - first:
+      213: -7658926816179140555
+    second: blink-out_84
+  - first:
+      213: -149328540103579409
+    second: blink-out_85
+  - first:
+      213: -490744121941034000
+    second: blink-out_86
+  - first:
+      213: 1228076956472881194
+    second: blink-out_87
+  - first:
+      213: 1046930877420115588
+    second: blink-out_88
+  - first:
+      213: 4201444690160042557
+    second: blink-out_89
+  - first:
+      213: -2543214673918168057
+    second: blink-out_90
+  - first:
+      213: 6978345596121277091
+    second: blink-out_91
+  - first:
+      213: -5877656827582005569
+    second: blink-out_92
+  - first:
+      213: 5226330177265793764
+    second: blink-out_93
+  - first:
+      213: 2442788273237414919
+    second: blink-out_94
+  - first:
+      213: 2171759633562797439
+    second: blink-out_95
+  - first:
+      213: 7542603325067897957
+    second: blink-out_96
+  - first:
+      213: 4459777724239185073
+    second: blink-out_97
+  - first:
+      213: -6618557171360139827
+    second: blink-out_98
+  - first:
+      213: -4605334574071077555
+    second: blink-out_99
+  - first:
+      213: -5153145951856157587
+    second: blink-out_100
+  - first:
+      213: 774641914102060161
+    second: blink-out_101
+  - first:
+      213: 7327941125501712035
+    second: blink-out_102
+  - first:
+      213: 6230910548556018822
+    second: blink-out_103
+  - first:
+      213: -2076657117861602782
+    second: blink-out_104
+  - first:
+      213: -4796898342640895843
+    second: blink-out_105
+  - first:
+      213: -5738713318846942830
+    second: blink-out_106
+  - first:
+      213: 3171788965888413272
+    second: blink-out_107
+  - first:
+      213: -5974842590028411584
+    second: blink-out_108
+  - first:
+      213: -4872988218420424062
+    second: blink-out_109
+  - first:
+      213: 597795181478631036
+    second: blink-out_110
+  - first:
+      213: -724340576058973870
+    second: blink-out_111
+  - first:
+      213: -8119906035604259742
+    second: blink-out_112
+  - first:
+      213: -2511001783862142745
+    second: blink-out_113
+  - first:
+      213: 6374848168086850924
+    second: blink-out_114
+  - first:
+      213: -3450942468695055369
+    second: blink-out_115
+  - first:
+      213: -4288257892445427258
+    second: blink-out_116
+  - first:
+      213: -6479817784611701812
+    second: blink-out_117
+  - first:
+      213: 9164002459290818518
+    second: blink-out_118
+  - first:
+      213: -7189977467609118036
+    second: blink-out_119
+  - first:
+      213: -4483706751028705693
+    second: blink-out_120
+  - first:
+      213: 4111696613127753025
+    second: blink-out_121
+  - first:
+      213: 1134198348769080374
+    second: blink-out_122
+  - first:
+      213: -5928809174516139352
+    second: blink-out_123
+  - first:
+      213: 5568695902518545126
+    second: blink-out_124
+  - first:
+      213: -2857940927766709370
+    second: blink-out_125
+  - first:
+      213: -741329258035154932
+    second: blink-out_126
+  - first:
+      213: 8055134398484861726
+    second: blink-out_127
+  - first:
+      213: -6559871880708451666
+    second: blink-out_128
+  - first:
+      213: 3723735978256959139
+    second: blink-out_129
+  - first:
+      213: -6115376583632861028
+    second: blink-out_130
+  - first:
+      213: 8837705242083290444
+    second: blink-out_131
+  - first:
+      213: 6756189250198207535
+    second: blink-out_132
+  - first:
+      213: 4112001876744191707
+    second: blink-out_133
+  - first:
+      213: -5942474779895266301
+    second: blink-out_134
+  - first:
+      213: 6010253483833718562
+    second: blink-out_135
+  - first:
+      213: 6994866998597615749
+    second: blink-out_136
+  - first:
+      213: -1996157272790266848
+    second: blink-out_137
+  - first:
+      213: -652416183754306591
+    second: blink-out_138
+  - first:
+      213: 5088515936957381555
+    second: blink-out_139
+  - first:
+      213: -6319511360379711379
+    second: blink-out_140
+  - first:
+      213: 8487100213964635579
+    second: blink-out_141
+  - first:
+      213: 7284735244119730790
+    second: blink-out_142
+  - first:
+      213: 178594187733837281
+    second: blink-out_143
+  - first:
+      213: 2337132315134673080
+    second: blink-out_144
+  - first:
+      213: -1325973715100091013
+    second: blink-out_145
+  - first:
+      213: 181086722331680031
+    second: blink-out_146
+  - first:
+      213: -9199751135198911156
+    second: blink-out_147
+  - first:
+      213: 3885506102082038585
+    second: blink-out_148
+  - first:
+      213: -5170656320940612285
+    second: blink-out_149
+  - first:
+      213: -3596285246264210095
+    second: blink-out_150
+  - first:
+      213: 7384035324283972157
+    second: blink-out_151
+  - first:
+      213: -4910804427599900293
+    second: blink-out_152
+  - first:
+      213: -3354963824662889461
+    second: blink-out_153
+  - first:
+      213: 5956744929222559403
+    second: blink-out_154
+  - first:
+      213: 1856185436086907219
+    second: blink-out_155
+  - first:
+      213: -7460031628437681994
+    second: blink-out_156
+  - first:
+      213: 8373259124738639675
+    second: blink-out_157
+  - first:
+      213: -3749963648305323358
+    second: blink-out_158
+  - first:
+      213: -281281191128781952
+    second: blink-out_159
+  - first:
+      213: 4739198288767866521
+    second: blink-out_160
+  - first:
+      213: -4682816502093173871
+    second: blink-out_161
+  - first:
+      213: -249452168174487224
+    second: blink-out_162
+  - first:
+      213: -5919990014910553126
+    second: blink-out_163
+  - first:
+      213: 2603991406452831515
+    second: blink-out_164
+  - first:
+      213: 7662282348178490459
+    second: blink-out_165
+  - first:
+      213: 1262586393991257541
+    second: blink-out_166
+  - first:
+      213: 1335289862569878829
+    second: blink-out_167
+  - first:
+      213: -423189281496774914
+    second: blink-out_168
+  - first:
+      213: -482299024423468414
+    second: blink-out_169
+  - first:
+      213: -2524414383661802759
+    second: blink-out_170
+  - first:
+      213: 1157960089135076693
+    second: blink-out_171
+  - first:
+      213: -6461771953872123277
+    second: blink-out_172
+  - first:
+      213: -8224094066284356344
+    second: blink-out_173
+  - first:
+      213: -4150292835634749645
+    second: blink-out_174
+  - first:
+      213: -5162315903697137060
+    second: blink-out_175
+  - first:
+      213: -1225826483348409315
+    second: blink-out_176
+  - first:
+      213: -7486756846061013710
+    second: blink-out_177
+  - first:
+      213: -2684244260572274523
+    second: blink-out_178
+  - first:
+      213: -8340882720450263641
+    second: blink-out_179
+  - first:
+      213: -3261451558723654897
+    second: blink-out_180
+  - first:
+      213: 794237150838902568
+    second: blink-out_181
+  - first:
+      213: -4182585421061441663
+    second: blink-out_182
+  - first:
+      213: -8460917311491677221
+    second: blink-out_183
+  - first:
+      213: -3164620967855664511
+    second: blink-out_184
+  - first:
+      213: -3383144426735428394
+    second: blink-out_185
+  - first:
+      213: 3556796056780218293
+    second: blink-out_186
+  - first:
+      213: -6331963455763870141
+    second: blink-out_187
+  - first:
+      213: -5561871759235642925
+    second: blink-out_188
+  - first:
+      213: -8619642729854998784
+    second: blink-out_189
+  - first:
+      213: -3577890040580361169
+    second: blink-out_190
+  - first:
+      213: -706747187616475807
+    second: blink-out_191
+  - first:
+      213: -6786776398692763196
+    second: blink-out_192
+  - first:
+      213: -6479876438855570461
+    second: blink-out_193
+  - first:
+      213: -4341933363089560890
+    second: blink-out_194
+  - first:
+      213: -5457613764611484704
+    second: blink-out_195
+  - first:
+      213: -8914644527947016078
+    second: blink-out_196
+  - first:
+      213: 307888409719493734
+    second: blink-out_197
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blink-out_0
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 825
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914c38a3bf09d7740800000000000000
+      internalID: 5151432957474620441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_1
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 769
+        width: 55
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40702d9cf5c7f02f0800000000000000
+      internalID: -1004447441030609148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_2
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 824
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8445c9a3e076ce6a0800000000000000
+      internalID: -6418642058099272632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_3
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 828
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6540e9eed20e6e430800000000000000
+      internalID: 3811980622497186902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_4
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 769
+        width: 65
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d05a09346c19530800000000000000
+      internalID: 3860084349125070233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_5
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 769
+        width: 59
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c16ec6f21c997f0800000000000000
+      internalID: -605240265469977498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_6
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 768
+        width: 57
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de570a93e9acf4b0800000000000000
+      internalID: -5405258657744593195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_7
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 672
+        width: 60
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c211c8deed635b60800000000000000
+      internalID: 7733645857731449544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_8
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 771
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d9a9b1cd9384570800000000000000
+      internalID: 8451068318279441808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_9
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 807
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a2c6842ca62bc70800000000000000
+      internalID: 8985361589228808821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_10
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 813
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2de7da658e4ab70800000000000000
+      internalID: 8909501421821285044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_11
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 802
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a3137f5b16d9860800000000000000
+      internalID: 7538288785452251702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_12
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 797
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae7ff183bff30d80800000000000000
+      internalID: -8285497742986346835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_13
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 782
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909062410a8345fa0800000000000000
+      internalID: -5812958958844507895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_14
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 785
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b823f17507f9ff270800000000000000
+      internalID: 8286517144231817867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_15
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 701
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c857e8c0f4470ca0800000000000000
+      internalID: -6050791773395527483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_16
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 672
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd404c712da3ba30800000000000000
+      internalID: 4229914834361142771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_17
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 672
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8763b26603bf53400800000000000000
+      internalID: 303424735208486520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_18
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 701
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c14f3945d699c620800000000000000
+      internalID: 2794930886561186243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_19
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 672
+        width: 65
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d8b3f58bb1471f0800000000000000
+      internalID: -1048182334584812211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_20
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 672
+        width: 100
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330a7f4d70653a2d0800000000000000
+      internalID: -3268674312903090125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_21
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 672
+        width: 94
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8702b8617b814cd0800000000000000
+      internalID: -2575624192675149939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_22
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 688
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae68160970ab56c0800000000000000
+      internalID: -4153549789665399125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_23
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 576
+        width: 88
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f8fac211a9aec30800000000000000
+      internalID: 4389490185380794224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_24
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 576
+        width: 82
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257a12f64a07c6d80800000000000000
+      internalID: -8256100165335537838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_25
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 576
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff1d6a42a31ad820800000000000000
+      internalID: 2943686894194335740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_26
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 576
+        width: 66
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1d073d360cd5740800000000000000
+      internalID: 5142477884508656043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_27
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 576
+        width: 108
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c04d38f5a97c7ed0800000000000000
+      internalID: -2414921546436099902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_28
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 576
+        width: 102
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdf37ebc4e96ad80800000000000000
+      internalID: -8239724415777767952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_29
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 480
+        width: 96
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc0284d2e3542690800000000000000
+      internalID: -7627879635165770559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_30
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 480
+        width: 90
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666964c40baa4c6f0800000000000000
+      internalID: -665219170773330330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_31
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 480
+        width: 84
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292e61de78e026020800000000000000
+      internalID: 2333443533892412050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_32
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 481
+        width: 78
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf41d032621a3c70800000000000000
+      internalID: 8951487422287400897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_33
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 481
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14234e4e94efd8a20800000000000000
+      internalID: 3066386514635403841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_34
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 530
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7bdcee5af17c800800000000000000
+      internalID: 632509070205368263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_35
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 482
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6529e969b27df1120800000000000000
+      internalID: 2386862909740192342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_36
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 511
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d2c0b7b543db890800000000000000
+      internalID: -7440733441835127520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_37
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 516
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a668f7f2672a340800000000000000
+      internalID: 4873587693143353904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_38
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 508
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b71c6abc488aaab0800000000000000
+      internalID: -4996030973487605835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_39
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 496
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599a3cba2bae42ef0800000000000000
+      internalID: -133724035807467115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_40
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 493
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80abbaf68e89d3990800000000000000
+      internalID: -7404594088253867512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_41
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 387
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd3c75d17dd282d0800000000000000
+      internalID: -3277814097789567557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_42
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 392
+        width: 63
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853f96d928a784af0800000000000000
+      internalID: -411944664499096744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_43
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 392
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043d50621db2babc0800000000000000
+      internalID: -3770872085706583232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_44
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 392
+        width: 73
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05571efc1c30fd290800000000000000
+      internalID: -7863562293414365872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_45
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 392
+        width: 77
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09637ad2820ae5d0800000000000000
+      internalID: -3032608638046607091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_46
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 442
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ec85b20e7c58c90800000000000000
+      internalID: -7168103466276434301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_47
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 392
+        width: 74
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146d165656f1f6640800000000000000
+      internalID: 5075309825422906945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_48
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 414
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7184fae1723884270800000000000000
+      internalID: 8234976122688718871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_49
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 411
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7dd6705e15a31c0800000000000000
+      internalID: -4523212831626242096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_50
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 419
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2ccd3f2fa34a4a0800000000000000
+      internalID: -6583071940160994573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_51
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 412
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfda5c4fc3c00510800000000000000
+      internalID: 1513424769903157204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_52
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 417
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d893995345c1c62e0800000000000000
+      internalID: -2131297375651022451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_53
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 416
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588936dc487e588e0800000000000000
+      internalID: -1691691527440197499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_54
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 413
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475f0bab141926e10800000000000000
+      internalID: 2189472080346543476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_55
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 410
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043854a3bef6fcb00800000000000000
+      internalID: 851021910681944896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_56
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 409
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02096a3406d803dd0800000000000000
+      internalID: -2508349547854000096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_57
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 408
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66ac602d8edf84e0800000000000000
+      internalID: -1977117013676611985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_58
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 410
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae10476f26c58bd0800000000000000
+      internalID: -2628476900602798432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_59
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 406
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858a535328151ad80800000000000000
+      internalID: -8241216223430989736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_60
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 406
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc84c6dfe926d430800000000000000
+      internalID: 3807276645065460944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_61
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 407
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4389da90093f30530800000000000000
+      internalID: 3820164708903524404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_62
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 404
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7610e8a5f16842ba0800000000000000
+      internalID: -6114614924840926873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_63
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 405
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a39fdfe9ad462190800000000000000
+      internalID: -7987611496825777245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_64
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 411
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f309b13c130e760800000000000000
+      internalID: 7485037294740586279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_65
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 398
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a53d0c5ba9873e0800000000000000
+      internalID: -2055723124479796675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_66
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 410
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d206c21d48328b00800000000000000
+      internalID: 829287185068196562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_67
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 395
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627dcbb712dd6ce90800000000000000
+      internalID: -7005669034448595162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_68
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 395
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0adc18ec8e6bf80800000000000000
+      internalID: -8091023706885873471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_69
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 398
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332859238e8b62de0800000000000000
+      internalID: -1358194930185043405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_70
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 394
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbf44b2dba9e4630800000000000000
+      internalID: 3913235263496977332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_71
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 393
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0dc26c2e74288b0800000000000000
+      internalID: -5151475984445419339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_72
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 399
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcbd29f9b3e53ce0800000000000000
+      internalID: -1425983319103914826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_73
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 394
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129c8f51fe96af080800000000000000
+      internalID: -9152886817090385631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_74
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 398
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a01ad8c06248ff0800000000000000
+      internalID: -34861061754516835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_75
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 393
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037ac07f8a35eba70800000000000000
+      internalID: 8844598703366645552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_76
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 397
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93de6477a1c752490800000000000000
+      internalID: -7771669128845791943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_77
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 397
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57515ab69c7118840800000000000000
+      internalID: 5224483196588332405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_78
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 403
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bb43fd7e5b14890800000000000000
+      internalID: -7475493898971464872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_79
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 403
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a112fe856786d0ac0800000000000000
+      internalID: -3887336045843373798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_80
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 400
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fc32fb7d9ede5c0800000000000000
+      internalID: -4184431365923287238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_81
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 402
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fb9731e44ca8740800000000000000
+      internalID: 5155148563092193101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_82
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 397
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fcdd25444a737f0800000000000000
+      internalID: -632856609267265757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_83
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 348
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9c18ac1c1f16d10800000000000000
+      internalID: 2117239114469329355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_84
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 361
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538cde0b3a606b590800000000000000
+      internalID: -7658926816179140555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_85
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 349
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe86c44eb7a7dedf0800000000000000
+      internalID: -149328540103579409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_86
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 351
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbf71832d68039f0800000000000000
+      internalID: -490744121941034000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_87
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 303
+        width: 77
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20b86b3c710b0110800000000000000
+      internalID: 1228076956472881194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_88
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 352
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486930d0612778e00800000000000000
+      internalID: 1046930877420115588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_89
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 329
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32c07c7fa78e4a30800000000000000
+      internalID: 4201444690160042557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_90
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 303
+        width: 52
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704fb858abfa4bcd0800000000000000
+      internalID: -2543214673918168057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_91
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 331
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a268b8c85018d060800000000000000
+      internalID: 6978345596121277091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_92
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 363
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe3358a14e5e6ea0800000000000000
+      internalID: -5877656827582005569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_93
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 332
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eaf4de1b97a78840800000000000000
+      internalID: 5226330177265793764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_94
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 333
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7045ec7fdf686e120800000000000000
+      internalID: 2442788273237414919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_95
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 358
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f750b0851e3a32e10800000000000000
+      internalID: 2171759633562797439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_96
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 364
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c2a5003c5bca860800000000000000
+      internalID: 7542603325067897957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_97
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 349
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b40a76163054ed30800000000000000
+      internalID: 4459777724239185073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_98
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 351
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5f67bb1592624a0800000000000000
+      internalID: -6618557171360139827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_99
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 296
+        width: 116
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d452ba0ea909610c0800000000000000
+      internalID: -4605334574071077555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_100
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 303
+        width: 75
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c1fdf2f095c78b0800000000000000
+      internalID: -5153145951856157587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_101
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 353
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1849e2677b410ca00800000000000000
+      internalID: 774641914102060161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_102
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 354
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a67188e0a312b560800000000000000
+      internalID: 7327941125501712035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_103
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 337
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6847ae19124a87650800000000000000
+      internalID: 6230910548556018822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_104
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 329
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a92999a5b3e23e0800000000000000
+      internalID: -2076657117861602782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_105
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 340
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98ba375f5efd6db0800000000000000
+      internalID: -4796898342640895843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_106
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 332
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291335a34aefb50b0800000000000000
+      internalID: -5738713318846942830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_107
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 341
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e48467245740c20800000000000000
+      internalID: 3171788965888413272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_108
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 313
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d4b780258151da0800000000000000
+      internalID: -5974842590028411584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_109
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 317
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2821366980baf5cb0800000000000000
+      internalID: -4872988218420424062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_110
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 320
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c765970ec8bcb4800800000000000000
+      internalID: 597795181478631036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_111
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 322
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2516a937510a2f5f0800000000000000
+      internalID: -724340576058973870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_112
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 320
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26cf1425b7c405f80800000000000000
+      internalID: -8119906035604259742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_113
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 317
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e856827e21272dd0800000000000000
+      internalID: -2511001783862142745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_114
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 320
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6dcddb22a2087850800000000000000
+      internalID: 6374848168086850924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_115
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 323
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f32f1dcb1acb10d0800000000000000
+      internalID: -3450942468695055369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_116
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 325
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9668fba2c0d74c0800000000000000
+      internalID: -4288257892445427258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_117
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 327
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbf5f27e001316a0800000000000000
+      internalID: -6479817784611701812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_118
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 309
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7d5da0fa31d2f70800000000000000
+      internalID: 9164002459290818518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_119
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 310
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa881c5691183c90800000000000000
+      internalID: -7189977467609118036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_120
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 310
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366c9e3377ca6c1c0800000000000000
+      internalID: -4483706751028705693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_121
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 310
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d08a1f84eaf0930800000000000000
+      internalID: 4111696613127753025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_122
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 311
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6343733936b7dbf00800000000000000
+      internalID: 1134198348769080374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_123
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 318
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa73ebc773a8bda0800000000000000
+      internalID: -5928809174516139352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_124
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 315
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea8acb4b6bf74d40800000000000000
+      internalID: 5568695902518545126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_125
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 313
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b3a634edd8658d0800000000000000
+      internalID: -2857940927766709370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_126
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 230
+        width: 20
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00f531b7f446b5f0800000000000000
+      internalID: -741329258035154932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_127
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 304
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1358b7be0699cf60800000000000000
+      internalID: 8055134398484861726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_128
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 304
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea29c4ab747a6f4a0800000000000000
+      internalID: -6559871880708451666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_129
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 261
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6095d942e5da330800000000000000
+      internalID: 3723735978256959139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_130
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 264
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9842d8d561d12ba0800000000000000
+      internalID: -6115376583632861028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_131
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 268
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d6bffe716d5aa70800000000000000
+      internalID: 8837705242083290444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_132
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 256
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c7065c35ec2cd50800000000000000
+      internalID: 6756189250198207535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_133
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 273
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdeb31babe3c01930800000000000000
+      internalID: 4112001876744191707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_134
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 264
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30400a91ca6188da0800000000000000
+      internalID: -5942474779895266301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_135
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 268
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22776f923b5b86350800000000000000
+      internalID: 6010253483833718562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_136
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 258
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580838e8972c21160800000000000000
+      internalID: 6994866998597615749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_137
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 261
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c068759893c44e0800000000000000
+      internalID: -1996157272790266848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_138
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 254
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebcb9100f622f6f0800000000000000
+      internalID: -652416183754306591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_139
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 231
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb3248d84a0e9640800000000000000
+      internalID: 5088515936957381555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_140
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 262
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60958266e59c48a0800000000000000
+      internalID: -6319511360379711379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_141
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 255
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdf0829dac38c570800000000000000
+      internalID: 8487100213964635579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_142
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 262
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a668cbb14981560800000000000000
+      internalID: 7284735244119730790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_143
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 241
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e523dea77e7a7200800000000000000
+      internalID: 178594187733837281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_144
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 260
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b040bc35792f6020800000000000000
+      internalID: 2337132315134673080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_145
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 264
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d34f17ee1399de0800000000000000
+      internalID: -1325973715100091013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_146
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 263
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d9e1e1a69538200800000000000000
+      internalID: 181086722331680031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_147
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 258
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45e87cb51be35080800000000000000
+      internalID: -9199751135198911156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_148
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 251
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b663ba6371ce530800000000000000
+      internalID: 3885506102082038585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_149
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 258
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345e4bea8732e38b0800000000000000
+      internalID: -5170656320940612285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_150
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 237
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d81795f9d671ec0800000000000000
+      internalID: -3596285246264210095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_151
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 245
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ae1e0510d597660800000000000000
+      internalID: 7384035324283972157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_152
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 254
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b711e73446159dbb0800000000000000
+      internalID: -4910804427599900293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_153
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 248
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cbea44d26c071d0800000000000000
+      internalID: -3354963824662889461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_154
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 245
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba68be3f3fb9aa250800000000000000
+      internalID: 5956744929222559403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_155
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 248
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351b633d1de72c910800000000000000
+      internalID: 1856185436086907219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_156
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 250
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b80bc542c4a87890800000000000000
+      internalID: -7460031628437681994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_157
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 249
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37485e7fcac33470800000000000000
+      internalID: 8373259124738639675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_158
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 250
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a222261ee375fbc0800000000000000
+      internalID: -3749963648305323358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_159
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 242
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b25c83f30b81cf0800000000000000
+      internalID: -281281191128781952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_160
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 242
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996d52afbb305c140800000000000000
+      internalID: 4739198288767866521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_161
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 251
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b2664b33b430fb0800000000000000
+      internalID: -4682816502093173871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_162
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 247
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849328f1394c98cf0800000000000000
+      internalID: -249452168174487224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_163
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 243
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3a5676278f7dda0800000000000000
+      internalID: -5919990014910553126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_164
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 254
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b157acb336c332420800000000000000
+      internalID: 2603991406452831515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_165
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 231
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54ccebf235e55a60800000000000000
+      internalID: 7662282348178490459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_166
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 248
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd1718c2ab958110800000000000000
+      internalID: 1262586393991257541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_167
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 255
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2568aa2e07e78210800000000000000
+      internalID: 1335289862569878829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_168
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 225
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6c1a33797802af0800000000000000
+      internalID: -423189281496774914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_169
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 227
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282c8b5b7978e49f0800000000000000
+      internalID: -482299024423468414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_170
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 219
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa93f33e7a77fcd0800000000000000
+      internalID: -2524414383661802759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_171
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 235
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555d9f0e096e11010800000000000000
+      internalID: 1157960089135076693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_172
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 238
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37aced5d4ac2356a0800000000000000
+      internalID: -6461771953872123277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_173
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 226
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d19b315062edd80800000000000000
+      internalID: -8224094066284356344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_174
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 227
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f542ab7a23766c0800000000000000
+      internalID: -4150292835634749645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_175
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 234
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5258c56905cb58b0800000000000000
+      internalID: -5162315903697137060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_176
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 226
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1470cfde4dfcfee0800000000000000
+      internalID: -1225826483348409315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_177
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 226
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2353fc6a052b91890800000000000000
+      internalID: -7486756846061013710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_178
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 157
+        width: 22
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a065361116afbad0800000000000000
+      internalID: -2684244260572274523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_179
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 241
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a54e5e8b5b3f3c80800000000000000
+      internalID: -8340882720450263641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_180
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 228
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0be126561ffcb2d0800000000000000
+      internalID: -3261451558723654897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_181
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 239
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fcb2b0b72b50b00800000000000000
+      internalID: 794237150838902568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_182
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 233
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187b7e648b874f5c0800000000000000
+      internalID: -4182585421061441663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_183
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 229
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3e5967888c49a80800000000000000
+      internalID: -8460917311491677221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_184
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 224
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182d5322ff10514d0800000000000000
+      internalID: -3164620967855664511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_185
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 216
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc979c8118ac01d0800000000000000
+      internalID: -3383144426735428394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_186
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 242
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf15ee3b274c5130800000000000000
+      internalID: 3556796056780218293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_187
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 238
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e807009c85028a0800000000000000
+      internalID: -6331963455763870141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_188
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 235
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d98b706a1340d2b0800000000000000
+      internalID: -5561871759235642925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_189
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 234
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007e6342b90e06880800000000000000
+      internalID: -8619642729854998784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_190
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 216
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24bccde6f7c85ec0800000000000000
+      internalID: -3577890040580361169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_191
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 224
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1651d186d212136f0800000000000000
+      internalID: -706747187616475807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_192
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 236
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9b9e1c2d680d1a0800000000000000
+      internalID: -6786776398692763196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_193
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 215
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb2791f5bad216a0800000000000000
+      internalID: -6479876438855570461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_194
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 151
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca21ae5c9a5eb3c0800000000000000
+      internalID: -4341933363089560890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_195
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 153
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3dc0f5239a244b0800000000000000
+      internalID: -5457613764611484704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_196
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 156
+        width: 91
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27896dc9802d84480800000000000000
+      internalID: -8914644527947016078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blink-out_197
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 141
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6645acb90e6d54400800000000000000
+      internalID: 307888409719493734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blink-out_0: 5151432957474620441
+      blink-out_1: -1004447441030609148
+      blink-out_10: 8909501421821285044
+      blink-out_100: -5153145951856157587
+      blink-out_101: 774641914102060161
+      blink-out_102: 7327941125501712035
+      blink-out_103: 6230910548556018822
+      blink-out_104: -2076657117861602782
+      blink-out_105: -4796898342640895843
+      blink-out_106: -5738713318846942830
+      blink-out_107: 3171788965888413272
+      blink-out_108: -5974842590028411584
+      blink-out_109: -4872988218420424062
+      blink-out_11: 7538288785452251702
+      blink-out_110: 597795181478631036
+      blink-out_111: -724340576058973870
+      blink-out_112: -8119906035604259742
+      blink-out_113: -2511001783862142745
+      blink-out_114: 6374848168086850924
+      blink-out_115: -3450942468695055369
+      blink-out_116: -4288257892445427258
+      blink-out_117: -6479817784611701812
+      blink-out_118: 9164002459290818518
+      blink-out_119: -7189977467609118036
+      blink-out_12: -8285497742986346835
+      blink-out_120: -4483706751028705693
+      blink-out_121: 4111696613127753025
+      blink-out_122: 1134198348769080374
+      blink-out_123: -5928809174516139352
+      blink-out_124: 5568695902518545126
+      blink-out_125: -2857940927766709370
+      blink-out_126: -741329258035154932
+      blink-out_127: 8055134398484861726
+      blink-out_128: -6559871880708451666
+      blink-out_129: 3723735978256959139
+      blink-out_13: -5812958958844507895
+      blink-out_130: -6115376583632861028
+      blink-out_131: 8837705242083290444
+      blink-out_132: 6756189250198207535
+      blink-out_133: 4112001876744191707
+      blink-out_134: -5942474779895266301
+      blink-out_135: 6010253483833718562
+      blink-out_136: 6994866998597615749
+      blink-out_137: -1996157272790266848
+      blink-out_138: -652416183754306591
+      blink-out_139: 5088515936957381555
+      blink-out_14: 8286517144231817867
+      blink-out_140: -6319511360379711379
+      blink-out_141: 8487100213964635579
+      blink-out_142: 7284735244119730790
+      blink-out_143: 178594187733837281
+      blink-out_144: 2337132315134673080
+      blink-out_145: -1325973715100091013
+      blink-out_146: 181086722331680031
+      blink-out_147: -9199751135198911156
+      blink-out_148: 3885506102082038585
+      blink-out_149: -5170656320940612285
+      blink-out_15: -6050791773395527483
+      blink-out_150: -3596285246264210095
+      blink-out_151: 7384035324283972157
+      blink-out_152: -4910804427599900293
+      blink-out_153: -3354963824662889461
+      blink-out_154: 5956744929222559403
+      blink-out_155: 1856185436086907219
+      blink-out_156: -7460031628437681994
+      blink-out_157: 8373259124738639675
+      blink-out_158: -3749963648305323358
+      blink-out_159: -281281191128781952
+      blink-out_16: 4229914834361142771
+      blink-out_160: 4739198288767866521
+      blink-out_161: -4682816502093173871
+      blink-out_162: -249452168174487224
+      blink-out_163: -5919990014910553126
+      blink-out_164: 2603991406452831515
+      blink-out_165: 7662282348178490459
+      blink-out_166: 1262586393991257541
+      blink-out_167: 1335289862569878829
+      blink-out_168: -423189281496774914
+      blink-out_169: -482299024423468414
+      blink-out_17: 303424735208486520
+      blink-out_170: -2524414383661802759
+      blink-out_171: 1157960089135076693
+      blink-out_172: -6461771953872123277
+      blink-out_173: -8224094066284356344
+      blink-out_174: -4150292835634749645
+      blink-out_175: -5162315903697137060
+      blink-out_176: -1225826483348409315
+      blink-out_177: -7486756846061013710
+      blink-out_178: -2684244260572274523
+      blink-out_179: -8340882720450263641
+      blink-out_18: 2794930886561186243
+      blink-out_180: -3261451558723654897
+      blink-out_181: 794237150838902568
+      blink-out_182: -4182585421061441663
+      blink-out_183: -8460917311491677221
+      blink-out_184: -3164620967855664511
+      blink-out_185: -3383144426735428394
+      blink-out_186: 3556796056780218293
+      blink-out_187: -6331963455763870141
+      blink-out_188: -5561871759235642925
+      blink-out_189: -8619642729854998784
+      blink-out_19: -1048182334584812211
+      blink-out_190: -3577890040580361169
+      blink-out_191: -706747187616475807
+      blink-out_192: -6786776398692763196
+      blink-out_193: -6479876438855570461
+      blink-out_194: -4341933363089560890
+      blink-out_195: -5457613764611484704
+      blink-out_196: -8914644527947016078
+      blink-out_197: 307888409719493734
+      blink-out_2: -6418642058099272632
+      blink-out_20: -3268674312903090125
+      blink-out_21: -2575624192675149939
+      blink-out_22: -4153549789665399125
+      blink-out_23: 4389490185380794224
+      blink-out_24: -8256100165335537838
+      blink-out_25: 2943686894194335740
+      blink-out_26: 5142477884508656043
+      blink-out_27: -2414921546436099902
+      blink-out_28: -8239724415777767952
+      blink-out_29: -7627879635165770559
+      blink-out_3: 3811980622497186902
+      blink-out_30: -665219170773330330
+      blink-out_31: 2333443533892412050
+      blink-out_32: 8951487422287400897
+      blink-out_33: 3066386514635403841
+      blink-out_34: 632509070205368263
+      blink-out_35: 2386862909740192342
+      blink-out_36: -7440733441835127520
+      blink-out_37: 4873587693143353904
+      blink-out_38: -4996030973487605835
+      blink-out_39: -133724035807467115
+      blink-out_4: 3860084349125070233
+      blink-out_40: -7404594088253867512
+      blink-out_41: -3277814097789567557
+      blink-out_42: -411944664499096744
+      blink-out_43: -3770872085706583232
+      blink-out_44: -7863562293414365872
+      blink-out_45: -3032608638046607091
+      blink-out_46: -7168103466276434301
+      blink-out_47: 5075309825422906945
+      blink-out_48: 8234976122688718871
+      blink-out_49: -4523212831626242096
+      blink-out_5: -605240265469977498
+      blink-out_50: -6583071940160994573
+      blink-out_51: 1513424769903157204
+      blink-out_52: -2131297375651022451
+      blink-out_53: -1691691527440197499
+      blink-out_54: 2189472080346543476
+      blink-out_55: 851021910681944896
+      blink-out_56: -2508349547854000096
+      blink-out_57: -1977117013676611985
+      blink-out_58: -2628476900602798432
+      blink-out_59: -8241216223430989736
+      blink-out_6: -5405258657744593195
+      blink-out_60: 3807276645065460944
+      blink-out_61: 3820164708903524404
+      blink-out_62: -6114614924840926873
+      blink-out_63: -7987611496825777245
+      blink-out_64: 7485037294740586279
+      blink-out_65: -2055723124479796675
+      blink-out_66: 829287185068196562
+      blink-out_67: -7005669034448595162
+      blink-out_68: -8091023706885873471
+      blink-out_69: -1358194930185043405
+      blink-out_7: 7733645857731449544
+      blink-out_70: 3913235263496977332
+      blink-out_71: -5151475984445419339
+      blink-out_72: -1425983319103914826
+      blink-out_73: -9152886817090385631
+      blink-out_74: -34861061754516835
+      blink-out_75: 8844598703366645552
+      blink-out_76: -7771669128845791943
+      blink-out_77: 5224483196588332405
+      blink-out_78: -7475493898971464872
+      blink-out_79: -3887336045843373798
+      blink-out_8: 8451068318279441808
+      blink-out_80: -4184431365923287238
+      blink-out_81: 5155148563092193101
+      blink-out_82: -632856609267265757
+      blink-out_83: 2117239114469329355
+      blink-out_84: -7658926816179140555
+      blink-out_85: -149328540103579409
+      blink-out_86: -490744121941034000
+      blink-out_87: 1228076956472881194
+      blink-out_88: 1046930877420115588
+      blink-out_89: 4201444690160042557
+      blink-out_9: 8985361589228808821
+      blink-out_90: -2543214673918168057
+      blink-out_91: 6978345596121277091
+      blink-out_92: -5877656827582005569
+      blink-out_93: 5226330177265793764
+      blink-out_94: 2442788273237414919
+      blink-out_95: 2171759633562797439
+      blink-out_96: 7542603325067897957
+      blink-out_97: 4459777724239185073
+      blink-out_98: -6618557171360139827
+      blink-out_99: -4605334574071077555
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

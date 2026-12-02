@@ -239,3 +239,112 @@ Nguyên nhân tìm được:
 - Sửa (4 scene + mặc định trong code): điểm **0.45**, combo **0.15** (tối đa **50**), boss **0.75** (M1–2) / **0.8** (M3–4).
   Ước tính: trúng ~55–65% → 1 sao; giữ được chuỗi combo khá → 2 sao; trúng ≥ 75–80% → hạ boss, 3 sao.
   Man1/Man3.unity đang ở dạng LF do Unity lưu → giữ nguyên LF (git autocrlf tự chuẩn hoá). Biên dịch 0 lỗi.
+
+### S1 + S2: trang truyện mở đầu Màn 4 + cảnh kết thúc (02/12/2026)
+- **Scene mới** (chép bố cục `StoryMan1`, GUID mới, giữ CRLF; ảnh bật Preserve Aspect để không méo):
+  - `StoryMan4Intro.unity` – 3 khung `Story4_1` (The Graves, Gigadeon, 4 điểm neo), `Story4_2` (điểm neo cuối),
+    `Story4_4` (bầy Medusa); ô 2 dời giữa 759×253, ô 4 rộng 1320×264, ô 3 và ô 5 tắt. Next → `StoryMan4`.
+  - `StoryEnding.unity` – 5 khung `Story5_1…5` (Gigadeon xuất hiện), chữ cuối "TO BE CONTINUED..."
+    (rộng 900, căn phải để không tràn màn hình). Next → `SelectSong`.
+  - Cả hai đã thêm vào Build Settings (sau Man4).
+- **`LevelFlow.cs`:** `GetEntryScene` ưu tiên `StoryMan{N}Intro`; thêm `IsFinalLevel` / `EndingScene`:
+  ở màn cuối (không còn màn kế trong Build) và có `StoryEnding` → nút NEXT hiện khi thắng, mở cảnh kết thúc,
+  **không trừ lượt**. Màn 1–3 không đổi (không có scene Intro, vẫn còn màn kế).
+- `SelectSong.unity`: Màn 4 `sceneName` StoryMan4 → **StoryMan4Intro**.
+- `BackgroundMusic` (code + danh sách trong LoadingScene): thêm `StoryMan4Intro` để tắt nhạc menu như StoryMan4.
+  Cảnh kết thúc cố ý để nhạc menu chạy.
+- Biên dịch 0 lỗi. **Cần xem bằng mắt** bố cục 2 scene mới.
+
+### Màn 1: A1 nhạc trong dần + D2 kết thúc gọn sau khi hạ boss (02/12/2026)
+- **A1 (`Boss1Spawner`):** lúc bắt đầu bài gắn `AudioLowPassFilter` vào nguồn nhạc (object "MIDI System" chỉ có nguồn nhạc,
+  không ảnh hưởng READY/GO hay tiếng đòn). Tần số cắt 900 Hz → 22 kHz theo **phần máu boss đã mất** (thang log, ease-out:
+  mất 50% máu ≈ 10 kHz – đã nghe khá rõ). Hạ boss → trong hẳn rồi tắt bộ lọc. Ô Inspector: `muffleUntilRestored`,
+  `muffledCutoff`, `restoreSmoothTime` (tắt ô đầu = nhạc như cũ).
+- **D2:** hạ boss → `SongEnding.EndEarly(now + endAfterDefeat)` (mặc định 4 s, đủ cho hồn boss bay lên), nhạc nhỏ dần
+  1.5 s rồi hiện bảng kết quả. `CheckSongEnd` không chờ hết danh sách nốt khi đã hạ boss. Nút SKIP có sẵn vẫn dùng được.
+  `endAfterDefeat = 0` = chạy hết bài như cũ. `SongEnding.EndEarly` là hàm mới, Màn 2–4 không gọi nên không đổi.
+- Biên dịch 0 lỗi. Chưa nghe thử trong Unity.
+
+### Phân tích tài nguyên/kinh tế + 2 chỗ tiêu/nguồn mới (02/12/2026, sau 12:00)
+- Báo cáo `Docs/PhanTich_TaiNguyen_KinhTe.md`: vàng chỉ có chỗ tiêu 1 lần (mở màn 7 400 + nhân vật 4 000);
+  kim cương chỉ tiêu ở "hồi đầy lượt" (20) trong khi thành tựu cho ≈ 1 495; vật phẩm trong màn không được lưu.
+- **T1 `TurnShopPopup.cs`:** thêm nút "+1 LƯỢT - 300 VÀNG" (SpendCoin + AddTurns(1)) cạnh nút hồi đầy bằng kim cương.
+- **T2 `DailyLoginReward.cs` (mới) + `PlayerData.loginReward`:** popup tự tạo, hiện 1 lần/ngày ở SelectSong,
+  chuỗi 7 ngày 200/300/5💎/500/600/800/30💎, bỏ 1 ngày về ngày 1. Save cũ tự tạo trường mới.
+- Biên dịch bằng dotnet (Assembly-CSharp): 0 lỗi. **Chưa chạy thử trong Editor** – cần xem bố cục 2 popup.
+
+### Bảng kết quả: sao sáng từ trái qua phải (02/12/2026)
+- `EndGameBase` (bảng kết quả mới, cả 4 màn): xếp điều kiện đã đạt lên trước (giữ thứ tự gốc trong nhóm) rồi mới
+  truyền cho `ResultPanelUI` → 1 sao = sao trái, 2 sao = 2 sao trái; chữ dưới mỗi sao đi cùng điều kiện của nó.
+  Cách tính sao, lưu save, thưởng vàng không đổi (vẫn dùng mảng `earned` gốc). Biên dịch 0 lỗi.
+
+### Màn 1: A3 nốt nhạc bay lên khi đánh trúng (02/12/2026)
+- Phát hiện: 5 vật phẩm vốn đã dùng `VFX_SingleNote` – đó chỉ là chùm hạt chung, không phải hình nốt nhạc
+  (đề xuất A3 trong `PhanTich_Man1.md` ghi nhầm). Giữ chùm hạt cũ, **thêm** nốt nhạc bay lên.
+- `NoteRiseVfx.cs` (mới): tạo SpriteRenderer bằng code, nốt bật to, bay lên, lắc nhẹ, mờ dần ~0.8 s rồi tự huỷ.
+- `Boss1Item`: ô `riseNoteSprites` (+ số nốt, kích thước, độ cao, thời gian); `PlayHit(bool perfect)`.
+  Perfect = 3 nốt, nốt đầu màu **vàng**; Great = 1 nốt tím/xanh. `Boss1Spawner` truyền Perfect theo `ComboSystem.PerfectWindow`.
+- Ảnh: `Prefabs/TTAM/Bộ ba nốt nhạc neon rực rỡ.png` (đã cắt sẵn 3 sprite: _1 vàng, _0 tím, _2 xanh), gán vào
+  `Item1–5.prefab` (giữ CRLF). Để trống ô ảnh = tắt hiệu ứng. Biên dịch 0 lỗi; chưa xem trong Unity.
+
+### Hiệu ứng mốc combo dùng chung Màn 1–4 (02/12/2026)
+- Quyết định của trưởng nhóm: **kết hợp, tự dựng** – hình hạt theo màn (cốt truyện), màu theo nhân vật.
+- `ComboSystem`: thêm sự kiện tĩnh `ComboHit(combo)` (mỗi nốt trúng) và `ComboBroken(comboCũ)` (mất combo), thuộc tính
+  `ComboAnchor`. Không đổi cách tính điểm / combo / Miss.
+- `ComboMilestoneFx.cs` (mới, tự tạo khi vào scene `Man1..Man4`, không sửa scene): canvas thứ tự 475
+  (trên HUD 470, dưới bảng kết quả 490 / Pause 500), tắt GraphicRaycaster → không chặn bấm.
+  - Hình (vẽ pixel bằng code, màu trắng để nhuộm): Màn 1 nốt nhạc · 2 tàn nến (bốc lên, to dần) · 3 bong bóng (nổi, lắc) · 4 pha lê (bắn ra, rơi).
+  - Màu: Ramona xanh ngọc · Knives Chau hồng tím · Stephen đỏ cam (theo tên nhân vật đang bật / tên chọn ở Select Char, dự phòng theo thứ tự 0/1/2).
+  - Mốc: 10 chữ + 14 hạt · 25 + viền sáng thở nhẹ · 50 "ON FIRE!" + viền loé mỗi nốt trúng · 100 mưa 40 hạt,
+    sau đó mỗi 50 combo chữ + hạt · mất combo khi ≥ 10: "COMBO BREAK" xám, mảnh vỡ rơi, tắt viền.
+  - Tối đa 70 hạt dùng lại (pool), không tạo thêm khi đầy. Chữ/hạt bắn ra tại chữ số combo; viền chỉ ở mép.
+- Biên dịch 0 lỗi. Chưa xem bằng mắt.
+
+### Sửa sau khi test: bộ đếm combo, mốc 5/10/15+, làn trái Màn 1 (02/12/2026)
+- **Bộ đếm combo mới** (`ComboMilestoneFx`): "x12 / COMBO" chữ to, màu nhân vật, viền đen, bật to mỗi nốt trúng,
+  **hiện từ combo 2**, tự ẩn sau 2.5 s không trúng hoặc khi mất combo. Đặt ở chỗ chữ combo cũ nếu nằm gọn trong màn hình,
+  không thì giữa, ngay dưới thanh HUD. `ComboSystem.ExternalCounter = true` → ẩn chữ "COMBO / xN" cũ của scene
+  (vẫn đếm combo, chấm điểm, hiện ảnh PERFECT/GREAT như cũ). Áp dụng Màn 1–4.
+- **Mốc hiệu ứng:** 5 nhẹ (chữ + 10 hạt) · 10 vừa (16 hạt + viền sáng) · từ 15 cứ mỗi 5 combo giống nhau
+  (20 hạt, viền sáng hơn, loé theo mỗi nốt trúng). Bỏ mưa hạt mốc 100. "COMBO BREAK" khi mất combo ≥ 5.
+- **Làn trái (điểm bấm dưới – HitBot) Màn 1 khó trúng – kiểm tra thông số:**
+  - Vị trí (thế giới): HitBot (-5.29, 0.02), HitTop (-5.30, 2.45); nhân vật (-7.3, 0) – HitBot ngang tầm thân nhân vật,
+    cách 2 đơn vị. Boss thả đồ từ phải (~x 6.9, y 2.1) → làn trên gần như bay ngang, làn dưới vừa bay ngang vừa rơi 2.1 đơn vị.
+  - **Vật phẩm cùng lớp vẽ + cùng thứ tự với nhân vật** (lớp Player, order 0) → khi rơi vào vòng dưới có thể bị thân /
+    đòn đánh của nhân vật che. Sửa: `m_SortingOrder` 0 → **10** cho 5 prefab vật phẩm (vẫn dưới vòng tròn bấm – lớp UI).
+  - Quỹ đạo ngang `xSnapPower = 2`: vật phẩm tới ~91% quãng ngang ở 70% thời gian rồi gần như đứng yên → trông như
+    "đã tới" sớm 0.3–0.45 s → dễ bấm sớm, rơi vào vùng chống spam (sớm 0.15–0.30 s = Miss). Sửa: **1.4** → vật phẩm vẫn
+    còn trượt ngang lúc chạm vòng, mốc chạm rõ hơn. Cửa sổ chấm (±0.15) và chống spam không đổi.
+- Biên dịch 0 lỗi. Cần chơi thử để xác nhận.
+
+### Mục 4 (khói khi trượt) + Mục 5 (pháo hoa khi thắng) – 02/12/2026
+- `ComboMilestoneFx`:
+  - **Trượt nốt:** nghe `RhythmEvents.NoteMissed` (cả 4 màn đều phát, kèm vị trí) → 7 cụm khói xám nhỏ phồng ra, bay nhẹ lên,
+    tắt sau ~0.5 s tại chỗ nốt biến mất. **Bỏ qua Màn 4** (đã có Medusa nổ khi trượt).
+  - **Thắng màn (≥ 1 sao):** `EndGameBase.ResultStarsShown(stars)` (sự kiện mới, phát ngay sau khi lưu kết quả) →
+    sau 0.9 s bắn pháo hoa hai bên + phía trên bảng kết quả: 1 sao 3 phát · 2 sao 5 phát · 3 sao 8 phát + mưa hạt.
+    Màu: màu nhân vật / vàng / trắng xen kẽ; 1/3 số hạt là hình theo màn (nốt nhạc, tàn nến, bong bóng, pha lê).
+    Vẽ trên lớp riêng thứ tự 495 (trên bảng kết quả 490, dưới Pause 500), không chặn bấm nút. Thua (0 sao) không bắn.
+- Biên dịch 0 lỗi. Chưa xem bằng mắt.
+
+### Gắn 7 VFX pixelfx.io (MIT) vào 4 màn (02/12/2026)
+- Giấy phép MIT (pixelfx.io/license) – ghi thông báo bản quyền trong `Docs/Credits.md`.
+- Ảnh trong `Member/NTam/Asset/VFX/` đang cắt kiểu Automatic (vỡ thành 90–198 mảnh) → **không dùng sprite cắt sẵn**;
+  `SheetFx.cs` cắt theo lưới lúc chạy (Sprite.Create, cache) – không cần sửa ảnh.
+- `VfxLibrary.cs` + `Assets/Resources/VfxLibrary.asset`: lưới / số khung / fps / điểm neo từng sheet
+  (sword 5×4·15 · arcane 6×9·51 · blink 6×8·38 · rune 10×12·120 · necro 9×10·90 · fish 10×15·144 · jelly 11×9·96),
+  điểm neo đo từ ảnh (vd. arcane neo tại chỗ nổ 0.75/0.46, rune neo tại tâm vòng 0.49/0.27).
+- `BossVfxDirector.cs` (tự tạo ở Man1–4, không sửa scene):
+  - Mỗi nốt trúng: sword-slash tại thân boss (Perfect 100%, Great 70% cỡ), xoay/lật ngẫu nhiên, tối đa 6 cùng lúc;
+    màu: Màn 1, 3 giữ gốc, Màn 2 tím, Màn 4 tím pha lê. Vẽ trên boss (+10), dưới UI.
+  - Mỗi 10 combo: arcane-missiles, chỗ nổ trùng thân boss.
+  - Hạ boss (`BossGate.Defeated`): blink-out tại boss – Màn 1, 2, 4 (Màn 3 đã có nổ tàu ngầm).
+  - Màn 2: rune-circle lặp dưới chân phù thủy, theo boss khi dịch chuyển, độ đậm 30%→100% theo máu; máu ≤ 30% thêm
+    necro-skulls quanh boss; hạ boss → cả hai mờ dần. Boss thật = bản có máu (bỏ qua phân thân).
+  - Màn 3: 2 đàn cá bơi ngang nửa trên + 2 sứa trôi lên (x ±0.4 khung, tránh 2 điểm bấm ở mép), lớp "Map" thứ tự
+    10–11 (trên ảnh nền, dưới nốt/boss/nhân vật), độ trong 0.5–0.55.
+- Biên dịch 0 lỗi. Chưa xem bằng mắt – cần chỉnh cỡ / vị trí sau khi chơi thử.
+- **Chỉnh sau test (02/12):** Màn 2 vòng phù chú quá to → cỡ = cạnh nhỏ thân boss × 0.85 (trước: bề ngang × 1.9 –
+  sprite phù thủy có áo choàng rộng nên bề ngang phình); lửa đầu lâu × 1.2 cạnh nhỏ. Màn 3 vệt chém không hợp tàu ngầm →
+  `WaterSplashFx.cs` (mới, vẽ bằng code): vệt sóng cong quét qua + gợn sóng tròn dẹt lan ra + giọt nước bắn + bong bóng
+  nổi; Perfect nhiều hơn; chiêu kết Màn 3 = sóng lớn (3 gợn, 16 giọt, 12 bong bóng) thay tên lửa phép. Biên dịch 0 lỗi.

@@ -153,8 +153,22 @@ public class ComboSystem : MonoBehaviour
     // WAVE
     // =====================================================
 
+    /// <summary>
+    /// true = đã có bộ đếm combo khác (ComboMilestoneFx) -> ẩn chữ COMBO / số combo cũ trong scene
+    /// (vẫn đếm combo, chấm điểm, hiện ảnh PERFECT/GREAT như cũ).
+    /// </summary>
+    public static bool ExternalCounter;
+
     private void LateUpdate()
     {
+        if (ExternalCounter)
+        {
+            // Chạy sau coroutine pop/wave trong cùng khung hình -> luôn giữ ẩn
+            if (comboLabelText != null) comboLabelText.rectTransform.localScale = Vector3.zero;
+            if (comboNumberText != null) comboNumberText.rectTransform.localScale = Vector3.zero;
+            return;
+        }
+
         if (comboVisible)
             AnimateWave();
     }
@@ -286,10 +300,19 @@ public class ComboSystem : MonoBehaviour
     /// <summary>Mức chấm của nốt trúng gần nhất (AttackPicker dùng để chọn đòn đánh).</summary>
     public ScoreSystem.ScoreGrade LastGrade { get; private set; } = ScoreSystem.ScoreGrade.Good;
 
+    /// <summary>Vừa trúng 1 nốt: combo mới (hiệu ứng mốc combo dùng).</summary>
+    public static event System.Action<int> ComboHit;
+    /// <summary>Vừa mất combo: số combo trước khi mất.</summary>
+    public static event System.Action<int> ComboBroken;
+
+    /// <summary>Chữ số combo (để hiệu ứng mốc combo bắn ra đúng chỗ). Có thể null.</summary>
+    public RectTransform ComboAnchor => comboNumberText != null ? comboNumberText.rectTransform : null;
+
     private void RegisterHit(ScoreSystem.ScoreGrade grade)
     {
         LastGrade = grade;
         combo++;
+        ComboHit?.Invoke(combo);
 
         if (combo > MaxCombo)
             MaxCombo = combo;
@@ -360,7 +383,9 @@ public class ComboSystem : MonoBehaviour
 
     public void MissNote()
     {
+        int lost = combo;
         combo = 0;
+        if (lost > 0) ComboBroken?.Invoke(lost);
 
         // Nơi DUY NHẤT đếm Miss cho mọi màn (dùng cho điều kiện sao ở bảng kết thúc)
         if (EnsureScoreSystem())

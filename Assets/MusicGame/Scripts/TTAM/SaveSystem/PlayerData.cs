@@ -27,4 +27,15 @@ public class PlayerData
 
     public DailyMissionData dailyMission =
         new DailyMissionData();
+
+    // Thưởng đăng nhập 7 ngày (save cũ không có trường này -> DailyLoginReward tự tạo)
+    public LoginRewardData loginReward =
+        new LoginRewardData();
+}
+
+[Serializable]
+public class LoginRewardData
+{
+    public string lastClaimDay = "";   // "yyyy-MM-dd" (giờ máy), giống DailyMissions.Today
+    public int streak;                 // Số ngày liên tiếp đã nhận (1..7, sang ngày 8 quay về 1)
 }

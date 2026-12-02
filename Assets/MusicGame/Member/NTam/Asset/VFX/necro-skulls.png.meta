@@ -1,0 +1,2470 @@
+fileFormatVersion: 2
+guid: 4cab5201ce19f7d45b1a92973a9c2c7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1553322448639177703
+    second: necro-skulls_0
+  - first:
+      213: -7136684166781721847
+    second: necro-skulls_1
+  - first:
+      213: 8781197486862459130
+    second: necro-skulls_2
+  - first:
+      213: 7730265016241603876
+    second: necro-skulls_3
+  - first:
+      213: -4859950555103565132
+    second: necro-skulls_4
+  - first:
+      213: -6448734469772565159
+    second: necro-skulls_5
+  - first:
+      213: 6806016764953884160
+    second: necro-skulls_6
+  - first:
+      213: -3879487803409619006
+    second: necro-skulls_7
+  - first:
+      213: 8068251413535865640
+    second: necro-skulls_8
+  - first:
+      213: -3962240496655753834
+    second: necro-skulls_9
+  - first:
+      213: -8532454332643896072
+    second: necro-skulls_10
+  - first:
+      213: -2369687441679964766
+    second: necro-skulls_11
+  - first:
+      213: 2518596850560535596
+    second: necro-skulls_12
+  - first:
+      213: -6009323404215356947
+    second: necro-skulls_13
+  - first:
+      213: -8457857314766343638
+    second: necro-skulls_14
+  - first:
+      213: -6370541564929011581
+    second: necro-skulls_15
+  - first:
+      213: -755140059776848287
+    second: necro-skulls_16
+  - first:
+      213: 3965414054554759404
+    second: necro-skulls_17
+  - first:
+      213: 1911197264782288292
+    second: necro-skulls_18
+  - first:
+      213: -7569413950441410302
+    second: necro-skulls_19
+  - first:
+      213: 5907035189715539241
+    second: necro-skulls_20
+  - first:
+      213: 5118432356355060499
+    second: necro-skulls_21
+  - first:
+      213: 4172581733721994507
+    second: necro-skulls_22
+  - first:
+      213: 992309831749427391
+    second: necro-skulls_23
+  - first:
+      213: -3988960445444095277
+    second: necro-skulls_24
+  - first:
+      213: -7713135024485900814
+    second: necro-skulls_25
+  - first:
+      213: -6636468555851794203
+    second: necro-skulls_26
+  - first:
+      213: -4337419111343723727
+    second: necro-skulls_27
+  - first:
+      213: -1049464531115047558
+    second: necro-skulls_28
+  - first:
+      213: 5451834946057634895
+    second: necro-skulls_29
+  - first:
+      213: 2876089273673941088
+    second: necro-skulls_30
+  - first:
+      213: 4751586354609382682
+    second: necro-skulls_31
+  - first:
+      213: -4290224061420559695
+    second: necro-skulls_32
+  - first:
+      213: 829380451932979382
+    second: necro-skulls_33
+  - first:
+      213: 2619007019952664680
+    second: necro-skulls_34
+  - first:
+      213: 4064471900156924789
+    second: necro-skulls_35
+  - first:
+      213: -8370432712659820538
+    second: necro-skulls_36
+  - first:
+      213: 4422404208760647816
+    second: necro-skulls_37
+  - first:
+      213: 7934206565305110296
+    second: necro-skulls_38
+  - first:
+      213: -2290397333630928890
+    second: necro-skulls_39
+  - first:
+      213: -247713916454957772
+    second: necro-skulls_40
+  - first:
+      213: -7101762713061642827
+    second: necro-skulls_41
+  - first:
+      213: 3647261697307930047
+    second: necro-skulls_42
+  - first:
+      213: -6921263354208147433
+    second: necro-skulls_43
+  - first:
+      213: -9015289236739090851
+    second: necro-skulls_44
+  - first:
+      213: -7164133166144411963
+    second: necro-skulls_45
+  - first:
+      213: 8989391382944077659
+    second: necro-skulls_46
+  - first:
+      213: 3416555636184641099
+    second: necro-skulls_47
+  - first:
+      213: -6701216965083804145
+    second: necro-skulls_48
+  - first:
+      213: 7977381534916921270
+    second: necro-skulls_49
+  - first:
+      213: -7981723316061902647
+    second: necro-skulls_50
+  - first:
+      213: -3913384578276919734
+    second: necro-skulls_51
+  - first:
+      213: 6847020642009962341
+    second: necro-skulls_52
+  - first:
+      213: 8614944150790631744
+    second: necro-skulls_53
+  - first:
+      213: 6522347893643229894
+    second: necro-skulls_54
+  - first:
+      213: -6930137412776164462
+    second: necro-skulls_55
+  - first:
+      213: 1055021179442319741
+    second: necro-skulls_56
+  - first:
+      213: -4693736409965138129
+    second: necro-skulls_57
+  - first:
+      213: 5025539907366841059
+    second: necro-skulls_58
+  - first:
+      213: 3992375831654509638
+    second: necro-skulls_59
+  - first:
+      213: -2364882591039029928
+    second: necro-skulls_60
+  - first:
+      213: 4076072841464612342
+    second: necro-skulls_61
+  - first:
+      213: -7044634008210656508
+    second: necro-skulls_62
+  - first:
+      213: 7938303745304396094
+    second: necro-skulls_63
+  - first:
+      213: -2632784207047882122
+    second: necro-skulls_64
+  - first:
+      213: 6230528178128341179
+    second: necro-skulls_65
+  - first:
+      213: -4580340996555898680
+    second: necro-skulls_66
+  - first:
+      213: 7830697570234114514
+    second: necro-skulls_67
+  - first:
+      213: -4830252153186773450
+    second: necro-skulls_68
+  - first:
+      213: 1762615787634868070
+    second: necro-skulls_69
+  - first:
+      213: 7458522510727746568
+    second: necro-skulls_70
+  - first:
+      213: 5346887567805802549
+    second: necro-skulls_71
+  - first:
+      213: 5617038644186551739
+    second: necro-skulls_72
+  - first:
+      213: 8182009150032026892
+    second: necro-skulls_73
+  - first:
+      213: 1012096678457423841
+    second: necro-skulls_74
+  - first:
+      213: -6999083094605260898
+    second: necro-skulls_75
+  - first:
+      213: -7005932973513106331
+    second: necro-skulls_76
+  - first:
+      213: 2653911670721071984
+    second: necro-skulls_77
+  - first:
+      213: -1165069572914779180
+    second: necro-skulls_78
+  - first:
+      213: -7715044503180301483
+    second: necro-skulls_79
+  - first:
+      213: -6357871604446345179
+    second: necro-skulls_80
+  - first:
+      213: 2578452913560136411
+    second: necro-skulls_81
+  - first:
+      213: 693159936448034115
+    second: necro-skulls_82
+  - first:
+      213: -2163548246534542532
+    second: necro-skulls_83
+  - first:
+      213: 102959909457545903
+    second: necro-skulls_84
+  - first:
+      213: -859567167603607048
+    second: necro-skulls_85
+  - first:
+      213: -7981465858384128151
+    second: necro-skulls_86
+  - first:
+      213: 3308474296139918820
+    second: necro-skulls_87
+  - first:
+      213: -8035507230154391090
+    second: necro-skulls_88
+  - first:
+      213: -5824335495511929441
+    second: necro-skulls_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: necro-skulls_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1044
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cc83b767d717ae0800000000000000
+      internalID: -1553322448639177703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_1
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1044
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90322d4ef8765fc90800000000000000
+      internalID: -7136684166781721847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_2
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1044
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af06dfae6941dd970800000000000000
+      internalID: 8781197486862459130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_3
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 1044
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425c5b8531b674b60800000000000000
+      internalID: 7730265016241603876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_4
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1044
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bae61128bcfd8cb0800000000000000
+      internalID: -4859950555103565132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_5
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1044
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955a366aa2e7186a0800000000000000
+      internalID: -6448734469772565159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_6
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 1044
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006fd6a1034d37e50800000000000000
+      internalID: 6806016764953884160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_7
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1044
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c72f4fa56a492ac0800000000000000
+      internalID: -3879487803409619006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_8
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 1044
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b3956c9ef28ff60800000000000000
+      internalID: 8068251413535865640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_9
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 928
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d9a2ad24b4309c0800000000000000
+      internalID: -3962240496655753834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_10
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 928
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f49488cdf1a69980800000000000000
+      internalID: -8532454332643896072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_11
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 928
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a526f1b3dd2d1fd0800000000000000
+      internalID: -2369687441679964766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_12
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 928
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c0412dd7ad3f220800000000000000
+      internalID: 2518596850560535596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_13
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 928
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de17d4fd3389a9ca0800000000000000
+      internalID: -6009323404215356947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_14
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 928
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22b9687597af9a80800000000000000
+      internalID: -8457857314766343638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_15
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 928
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3809b83033a4797a0800000000000000
+      internalID: -6370541564929011581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_16
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 928
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e6555dd143585f0800000000000000
+      internalID: -755140059776848287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_17
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 928
+        width: 98
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0f31da21bf70730800000000000000
+      internalID: 3965414054554759404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_18
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 812
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5eb0f49cfe58a10800000000000000
+      internalID: 1911197264782288292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_19
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 812
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201bd06dd1a04f690800000000000000
+      internalID: -7569413950441410302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_20
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 812
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9251abe45310af150800000000000000
+      internalID: 5907035189715539241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_21
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 812
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313b8670c13580740800000000000000
+      internalID: 5118432356355060499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_22
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 812
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0578c2cafcf7e930800000000000000
+      internalID: 4172581733721994507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_23
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 812
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb06d84d88465cd00800000000000000
+      internalID: 992309831749427391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_24
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 812
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2883afb9d54a8c0800000000000000
+      internalID: -3988960445444095277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_25
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 812
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdd4e8af8075f490800000000000000
+      internalID: -7713135024485900814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_26
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 812
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8776d820786e3a0800000000000000
+      internalID: -6636468555851794203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_27
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 696
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13bed528c446ec3c0800000000000000
+      internalID: -4337419111343723727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_28
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 696
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75048ab19d8f61f0800000000000000
+      internalID: -1049464531115047558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_29
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 696
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4483d59ffec8ab40800000000000000
+      internalID: 5451834946057634895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_30
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 696
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06085abc4fbe9e720800000000000000
+      internalID: 2876089273673941088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_31
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 696
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15e5125d9601f140800000000000000
+      internalID: 4751586354609382682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_32
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 696
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2a13c52ff0674c0800000000000000
+      internalID: -4290224061420559695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_33
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 696
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b04e15702d828b00800000000000000
+      internalID: 829380451932979382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_34
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 696
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86078803205985420800000000000000
+      internalID: 2619007019952664680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_35
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 696
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5731960a8a7e76830800000000000000
+      internalID: 4064471900156924789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_36
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 580
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6002a99dbcf36db80800000000000000
+      internalID: -8370432712659820538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_37
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 580
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880fe5c62398f5d30800000000000000
+      internalID: 4422404208760647816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_38
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 580
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f459b75d6fb1e60800000000000000
+      internalID: 7934206565305110296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_39
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 580
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6083d6692cfd630e0800000000000000
+      internalID: -2290397333630928890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_40
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 580
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d08c36181ff8cf0800000000000000
+      internalID: -247713916454957772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_41
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 580
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bda8d07078717d90800000000000000
+      internalID: -7101762713061642827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_42
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 580
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd6dee803dad9230800000000000000
+      internalID: 3647261697307930047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_43
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 580
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718ae7756abb2ff90800000000000000
+      internalID: -6921263354208147433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_44
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 580
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5693c8443243e280800000000000000
+      internalID: -9015289236739090851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_45
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 464
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c62e54b7d2e39c90800000000000000
+      internalID: -7164133166144411963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_46
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 464
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57d65fb5dbb0cc70800000000000000
+      internalID: 8989391382944077659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_47
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 464
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ee42adf3b0a6f20800000000000000
+      internalID: 3416555636184641099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_48
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 464
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ecb51ccae7003a0800000000000000
+      internalID: -6701216965083804145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_49
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 464
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7cb727d3a55be60800000000000000
+      internalID: 7977381534916921270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_50
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 464
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c86daadee83b3190800000000000000
+      internalID: -7981723316061902647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_51
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 464
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46ff46c57dd0b9c0800000000000000
+      internalID: -3913384578276919734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_52
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 464
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56755c03ff0850f50800000000000000
+      internalID: 6847020642009962341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_53
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 464
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04174bbaf0e6e8770800000000000000
+      internalID: 8614944150790631744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_54
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 348
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca3f163ad8048a50800000000000000
+      internalID: 6522347893643229894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_55
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 348
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29305d29db433df90800000000000000
+      internalID: -6930137412776164462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_56
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 348
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d715c274c2034ae00800000000000000
+      internalID: 1055021179442319741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_57
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 348
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fe5b68a9f7cdeb0800000000000000
+      internalID: -4693736409965138129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_58
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 348
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea66275bed4eb540800000000000000
+      internalID: 5025539907366841059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_59
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 348
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c2f979aa4c76730800000000000000
+      internalID: 3992375831654509638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_60
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 348
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85dfc9920df3e2fd0800000000000000
+      internalID: -2364882591039029928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_61
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 348
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f58d1247ae119830800000000000000
+      internalID: 4076072841464612342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_62
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 348
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403b7ff81be6c3e90800000000000000
+      internalID: -7044634008210656508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_63
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 232
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31850a82358a2e60800000000000000
+      internalID: 7938303745304396094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_64
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 232
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a07a876b8767bd0800000000000000
+      internalID: -2632784207047882122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_65
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 232
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8c6640e58477650800000000000000
+      internalID: 6230528178128341179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_66
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 232
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0802e912c5f60c0800000000000000
+      internalID: -4580340996555898680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_67
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 232
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1a15983f93cac60800000000000000
+      internalID: 7830697570234114514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_68
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 232
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6369cb9224f77fcb0800000000000000
+      internalID: -4830252153186773450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_69
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 232
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fb87958b1167810800000000000000
+      internalID: 1762615787634868070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_70
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 232
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8049e21e4bef18760800000000000000
+      internalID: 7458522510727746568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_71
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 232
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5386405f9e5f33a40800000000000000
+      internalID: 5346887567805802549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_72
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 116
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb59164f2eab3fd40800000000000000
+      internalID: 5617038644186551739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_73
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 116
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d97a8c8f55c8170800000000000000
+      internalID: 8182009150032026892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_74
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 116
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7bec51190bb0e00800000000000000
+      internalID: 1012096678457423841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_75
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 116
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e979c9812034ede90800000000000000
+      internalID: -6999083094605260898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_76
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 116
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c1e81641de5ce90800000000000000
+      internalID: -7005932973513106331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_77
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 116
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bc79e7a9694d420800000000000000
+      internalID: 2653911670721071984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_78
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 116
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db6ccf6567d4dfe0800000000000000
+      internalID: -1165069572914779180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_79
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 116
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bab9186e7aee490800000000000000
+      internalID: -7715044503180301483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_80
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 116
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528ce61167d44c7a0800000000000000
+      internalID: -6357871604446345179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_81
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 0
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdaa2de734188c320800000000000000
+      internalID: 2578452913560136411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_82
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34574882a499e9900800000000000000
+      internalID: 693159936448034115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_83
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ba3ee255889f1e0800000000000000
+      internalID: -2163548246534542532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_84
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 0
+        width: 99
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faac25dfd79cd6100800000000000000
+      internalID: 102959909457545903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_85
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 0
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9f56a17343214f0800000000000000
+      internalID: -859567167603607048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_86
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 0
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9671b14e6132c3190800000000000000
+      internalID: -7981465858384128151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_87
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 0
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed2ee1e7df0aed20800000000000000
+      internalID: 3308474296139918820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_88
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 0
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec180948fb42c7090800000000000000
+      internalID: -8035507230154391090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro-skulls_89
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 0
+        width: 98
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d0059b9bdcb2fa0800000000000000
+      internalID: -5824335495511929441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      necro-skulls_0: -1553322448639177703
+      necro-skulls_1: -7136684166781721847
+      necro-skulls_10: -8532454332643896072
+      necro-skulls_11: -2369687441679964766
+      necro-skulls_12: 2518596850560535596
+      necro-skulls_13: -6009323404215356947
+      necro-skulls_14: -8457857314766343638
+      necro-skulls_15: -6370541564929011581
+      necro-skulls_16: -755140059776848287
+      necro-skulls_17: 3965414054554759404
+      necro-skulls_18: 1911197264782288292
+      necro-skulls_19: -7569413950441410302
+      necro-skulls_2: 8781197486862459130
+      necro-skulls_20: 5907035189715539241
+      necro-skulls_21: 5118432356355060499
+      necro-skulls_22: 4172581733721994507
+      necro-skulls_23: 992309831749427391
+      necro-skulls_24: -3988960445444095277
+      necro-skulls_25: -7713135024485900814
+      necro-skulls_26: -6636468555851794203
+      necro-skulls_27: -4337419111343723727
+      necro-skulls_28: -1049464531115047558
+      necro-skulls_29: 5451834946057634895
+      necro-skulls_3: 7730265016241603876
+      necro-skulls_30: 2876089273673941088
+      necro-skulls_31: 4751586354609382682
+      necro-skulls_32: -4290224061420559695
+      necro-skulls_33: 829380451932979382
+      necro-skulls_34: 2619007019952664680
+      necro-skulls_35: 4064471900156924789
+      necro-skulls_36: -8370432712659820538
+      necro-skulls_37: 4422404208760647816
+      necro-skulls_38: 7934206565305110296
+      necro-skulls_39: -2290397333630928890
+      necro-skulls_4: -4859950555103565132
+      necro-skulls_40: -247713916454957772
+      necro-skulls_41: -7101762713061642827
+      necro-skulls_42: 3647261697307930047
+      necro-skulls_43: -6921263354208147433
+      necro-skulls_44: -9015289236739090851
+      necro-skulls_45: -7164133166144411963
+      necro-skulls_46: 8989391382944077659
+      necro-skulls_47: 3416555636184641099
+      necro-skulls_48: -6701216965083804145
+      necro-skulls_49: 7977381534916921270
+      necro-skulls_5: -6448734469772565159
+      necro-skulls_50: -7981723316061902647
+      necro-skulls_51: -3913384578276919734
+      necro-skulls_52: 6847020642009962341
+      necro-skulls_53: 8614944150790631744
+      necro-skulls_54: 6522347893643229894
+      necro-skulls_55: -6930137412776164462
+      necro-skulls_56: 1055021179442319741
+      necro-skulls_57: -4693736409965138129
+      necro-skulls_58: 5025539907366841059
+      necro-skulls_59: 3992375831654509638
+      necro-skulls_6: 6806016764953884160
+      necro-skulls_60: -2364882591039029928
+      necro-skulls_61: 4076072841464612342
+      necro-skulls_62: -7044634008210656508
+      necro-skulls_63: 7938303745304396094
+      necro-skulls_64: -2632784207047882122
+      necro-skulls_65: 6230528178128341179
+      necro-skulls_66: -4580340996555898680
+      necro-skulls_67: 7830697570234114514
+      necro-skulls_68: -4830252153186773450
+      necro-skulls_69: 1762615787634868070
+      necro-skulls_7: -3879487803409619006
+      necro-skulls_70: 7458522510727746568
+      necro-skulls_71: 5346887567805802549
+      necro-skulls_72: 5617038644186551739
+      necro-skulls_73: 8182009150032026892
+      necro-skulls_74: 1012096678457423841
+      necro-skulls_75: -6999083094605260898
+      necro-skulls_76: -7005932973513106331
+      necro-skulls_77: 2653911670721071984
+      necro-skulls_78: -1165069572914779180
+      necro-skulls_79: -7715044503180301483
+      necro-skulls_8: 8068251413535865640
+      necro-skulls_80: -6357871604446345179
+      necro-skulls_81: 2578452913560136411
+      necro-skulls_82: 693159936448034115
+      necro-skulls_83: -2163548246534542532
+      necro-skulls_84: 102959909457545903
+      necro-skulls_85: -859567167603607048
+      necro-skulls_86: -7981465858384128151
+      necro-skulls_87: 3308474296139918820
+      necro-skulls_88: -8035507230154391090
+      necro-skulls_89: -5824335495511929441
+      necro-skulls_9: -3962240496655753834
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

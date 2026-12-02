@@ -43,6 +43,13 @@ public class SongEnding
             EndTime = Mathf.Min(EndTime, clipLength);
     }
 
+    /// <summary>Kết thúc sớm hơn mốc hiện tại (vd. đã hạ boss). Mốc mới muộn hơn mốc cũ thì bỏ qua.</summary>
+    public void EndEarly(float endTime)
+    {
+        if (endTime > 0f && (EndTime <= 0f || endTime < EndTime))
+            EndTime = endTime;
+    }
+
     /// <summary>Gọi mỗi frame: nhỏ dần nhạc ở đoạn cuối. Trả về true khi đã tới mốc kết thúc.</summary>
     public bool Tick(float songTime)
     {

@@ -108,6 +108,9 @@ public abstract class EndGameBase : MonoBehaviour
     /// <summary>Bảng kết quả đang hiện / chuẩn bị hiện -> menu Pause không được mở chồng lên.</summary>
     public static bool ResultShowing { get; private set; }
 
+    /// <summary>Vừa tính xong số sao, sắp hiện bảng kết quả (hiệu ứng pháo hoa khi thắng dùng).</summary>
+    public static event System.Action<int> ResultStarsShown;
+
     /// <summary>Scene đang dùng bảng kết quả mới -> các panel kết quả cũ (ResultSystem) không tự hiện.</summary>
     public static bool UsingNewPanel { get; private set; }
 
@@ -327,6 +330,7 @@ public abstract class EndGameBase : MonoBehaviour
 
         earnedCoin = CalculateCoinReward(Stars, previousBestStars);
         SaveResult(score, maxCombo, previousBestStars);
+        ResultStarsShown?.Invoke(Stars);
 
         if (Stars > 0) PlayVictoryPose();
 
@@ -339,6 +343,28 @@ public abstract class EndGameBase : MonoBehaviour
             ui.OnReplay = LevelFlow.Retry;
             ui.OnNext = LevelFlow.NextLevel;
             ui.OnHome = LevelFlow.BackToSelect;
+
+            string[] captions =
+            {
+                "SCORE " + scoreGoal.ToString("#,##0", CultureInfo.InvariantCulture),
+                "COMBO " + comboGoal,
+                (labels[2] ?? "").ToUpperInvariant(),
+            };
+
+            // Sao sáng luôn từ trái qua phải (1 sao = sao trái): đưa điều kiện ĐÃ ĐẠT lên trước,
+            // giữ thứ tự gốc trong mỗi nhóm; chữ dưới sao đi cùng điều kiện của nó
+            int[] order = { 0, 1, 2 };
+            System.Array.Sort(order, (a, b) => earned[a] != earned[b] ? (earned[a] ? -1 : 1) : a.CompareTo(b));
+            bool[] shownEarned = new bool[3];
+            string[] shownLabels = new string[3];
+            string[] shownCaptions = new string[3];
+            for (int i = 0; i < 3; i++)
+            {
+                shownEarned[i] = earned[order[i]];
+                shownLabels[i] = labels[order[i]];
+                shownCaptions[i] = captions[order[i]];
+            }
+
             yield return ui.Play(new ResultPanelUI.Data
             {
                 levelId = levelId,
@@ -346,14 +372,9 @@ public abstract class EndGameBase : MonoBehaviour
                 maxCombo = maxCombo,
                 coin = earnedCoin,
                 stars = Stars,
-                earned = earned,
-                labels = labels,
-                captions = new[]
-                {
-                    "SCORE " + scoreGoal.ToString("#,##0", CultureInfo.InvariantCulture),
-                    "COMBO " + comboGoal,
-                    (labels[2] ?? "").ToUpperInvariant(),
-                },
+                earned = shownEarned,
+                labels = shownLabels,
+                captions = shownCaptions,
                 perfect = scoreSystem != null ? scoreSystem.PerfectCount : 0,
                 great = scoreSystem != null ? scoreSystem.GreatCount : 0,
                 good = scoreSystem != null ? scoreSystem.GoodCount : 0,

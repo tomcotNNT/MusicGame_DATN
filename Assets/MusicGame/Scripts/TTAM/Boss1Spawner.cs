@@ -59,6 +59,23 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
              "Spam liên tục luôn chạm vùng này trước nên không ăn được nốt. 0 = tắt")]
     [SerializeField, Min(0f)] private float earlyMissWindow = 0.15f;
 
+    [Header("Cốt truyện: âm thanh trở lại Melodia")]
+    [Tooltip("Nhạc bị bóp nghẹt lúc đầu (thành phố mất âm thanh), trong dần theo máu boss đã mất, hạ boss = nhạc trong hẳn. " +
+             "Tắt = nhạc bình thường như cũ")]
+    [SerializeField] private bool muffleUntilRestored = true;
+    [Tooltip("Tần số cắt lúc đầu (Hz). Càng nhỏ nhạc càng đục. 900 = nghe như qua bức tường")]
+    [SerializeField, Range(200f, 5000f)] private float muffledCutoff = 900f;
+    [Tooltip("Độ mượt khi nhạc trong dần (giây)")]
+    [SerializeField, Min(0.01f)] private float restoreSmoothTime = 0.35f;
+
+    [Header("Kết thúc sau khi hạ boss")]
+    [Tooltip("Hạ boss xong bao nhiêu giây thì kết thúc bài (nhạc nhỏ dần) thay vì chạy hết bài không còn nốt. 0 = chạy tới hết bài như cũ")]
+    [SerializeField, Min(0f)] private float endAfterDefeat = 4f;
+
+    private const float OpenCutoff = 22000f;
+    private AudioLowPassFilter lowPass;
+    private float currentCutoff;
+
     private bool defeatHandled;
 
     /// <summary>Boss đã bị hạ trong bài này chưa (cổng Boss X%).</summary>
@@ -146,6 +163,7 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
 
         clock.Start(musicSource, countdown);
         songEnding.Setup(musicSource, spawnEvents[spawnEvents.Count - 1].time);
+        SetupMuffle();
 
         isPlaying = true;
         diagStartedAt = Time.unscaledTime;
@@ -255,7 +273,55 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
                              $"paused={clock.IsPaused}, fallback={clock.UsingFallback}, dsp={AudioSettings.dspTime:F2}, timeScale={Time.timeScale}");
         }
         CheckMissedItems();
+        UpdateMuffle();
         CheckSongEnd();
+    }
+
+    // =========================================
+    // ÂM THANH TRỞ LẠI (bộ lọc trên nguồn nhạc)
+    // =========================================
+
+    private void SetupMuffle()
+    {
+        if (musicSource == null)
+            return;
+
+        lowPass = musicSource.GetComponent<AudioLowPassFilter>();
+
+        if (!muffleUntilRestored)
+        {
+            if (lowPass != null) lowPass.enabled = false;
+            return;
+        }
+
+        if (lowPass == null)
+            lowPass = musicSource.gameObject.AddComponent<AudioLowPassFilter>();
+
+        lowPass.lowpassResonanceQ = 1f;
+        currentCutoff = muffledCutoff;
+        lowPass.cutoffFrequency = currentCutoff;
+        lowPass.enabled = true;
+    }
+
+    private void UpdateMuffle()
+    {
+        if (lowPass == null || !lowPass.enabled || boss == null)
+            return;
+
+        // Phần âm thanh đã trả lại = phần máu boss đã mất (hạ boss = 100%)
+        float restored = BossDefeated ? 1f
+            : boss.MaxHp > 0 ? 1f - (float)boss.CurrentHp / boss.MaxHp : 0f;
+
+        // Tai nghe theo thang log tần số; ease-out để nửa đầu trận đã nghe rõ dần, không đục quá lâu
+        float k = 1f - (1f - restored) * (1f - restored);
+        float target = Mathf.Exp(Mathf.Lerp(Mathf.Log(muffledCutoff), Mathf.Log(OpenCutoff), k));
+
+        currentCutoff = Mathf.Lerp(currentCutoff, target, 1f - Mathf.Exp(-Time.unscaledDeltaTime / restoreSmoothTime));
+        lowPass.cutoffFrequency = currentCutoff;
+
+        // Trong hẳn -> tắt bộ lọc, trả nhạc về nguyên bản
+        if (restored >= 1f && currentCutoff >= OpenCutoff * 0.95f)
+            lowPass.enabled = false;
     }
 
     private void DropUpcomingItems()
@@ -357,8 +423,9 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
 
         bool reachedEnd = songEnding.Tick(SongTime);
 
+        // Đã hạ boss: không cần chờ hết danh sách nốt (nốt không còn được thả nữa)
         bool finished =
-            nextEventIndex >= spawnEvents.Count &&
+            (nextEventIndex >= spawnEvents.Count || defeatHandled) &&
             reachedEnd &&
             activeItems.Count == 0;
 
@@ -446,7 +513,9 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
         hitPosition = target.transform.position;
 
         activeItems.Remove(target);
-        target.PlayHit();   // chạy VFX rồi huỷ (miss thì CheckMissedItems Destroy luôn)
+        // chạy VFX rồi huỷ (miss thì CheckMissedItems Destroy luôn). Perfect -> nhiều nốt nhạc bay lên hơn
+        float perfectWindow = comboSystem != null ? comboSystem.PerfectWindow : 0.08f;
+        target.PlayHit(bestError <= perfectWindow);
 
         boss.TakeHit();
 
@@ -473,7 +542,11 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
         ClearActiveItems();
 
         if (showDebug)
-            Debug.Log("[Man1] Boss bị hạ tại " + SongTime.ToString("F2") + "s -> ngừng sinh nốt, nhạc chạy tới hết bài");
+            Debug.Log("[Man1] Boss bị hạ tại " + SongTime.ToString("F2") + "s -> ngừng sinh nốt, kết thúc sau " + endAfterDefeat + "s");
+
+        // Không để 20-30 s cuối bài trống nốt: kết thúc sau khi hồn boss bay lên, nhạc nhỏ dần
+        if (endAfterDefeat > 0f)
+            songEnding.EndEarly(SongTime + endAfterDefeat);
 
         BossGate.RaiseDefeated(this);
     }

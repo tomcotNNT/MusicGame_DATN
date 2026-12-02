@@ -426,8 +426,12 @@ MonoBehaviour:
   hitWindow: 0.15
   missWindow: 0.2
   showDebug: 0
-  bossHpRatio: 0.75
+  bossHpRatio: 0.59
   earlyMissWindow: 0.15
+  muffleUntilRestored: 1
+  muffledCutoff: 900
+  restoreSmoothTime: 0.35
+  endAfterDefeat: 4
   songEnding:
     tailAfterLastNote: 2
     fadeOutDuration: 1.5
@@ -2701,6 +2705,7 @@ MonoBehaviour:
   vfxOffset: {x: 0, y: 0, z: 0}
   attackAudioSource: {fileID: 25114628}
   attackHitSound: {fileID: 8300000, guid: 2af577b25b2e1e3489a3ee714f2f5486, type: 3}
+  attackHitVolume: 0.5
   attackTriggers:
   - Attack1
   - Attack2
@@ -5103,6 +5108,7 @@ MonoBehaviour:
   vfxOffset: {x: 0, y: 0, z: 0}
   attackAudioSource: {fileID: 25114628}
   attackHitSound: {fileID: 8300000, guid: 2af577b25b2e1e3489a3ee714f2f5486, type: 3}
+  attackHitVolume: 0.5
   attackTriggers:
   - Attack1
   - Attack2
@@ -11071,6 +11077,7 @@ MonoBehaviour:
   vfxOffset: {x: 0, y: 0, z: 0}
   attackAudioSource: {fileID: 25114628}
   attackHitSound: {fileID: 8300000, guid: 2af577b25b2e1e3489a3ee714f2f5486, type: 3}
+  attackHitVolume: 0.5
   attackTriggers:
   - Attack1
   - Attack2

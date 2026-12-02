@@ -22,7 +22,7 @@ public class BackgroundMusic : MonoBehaviour
 
     [Header("Scene màn chơi (vào đây sẽ TẮT nhạc)")]
     [Tooltip("Tên chính xác của scene màn chơi")]
-    [SerializeField] private string[] gameplayScenes = { "StoryMan1", "StoryMan2", "StoryMan3", "Tutorial", "Man1", "Man2", "Man3", "Man4", "Man5", "StoryMan4", "StoryMan5" };
+    [SerializeField] private string[] gameplayScenes = { "StoryMan1", "StoryMan2", "StoryMan3", "Tutorial", "Man1", "Man2", "Man3", "Man4", "Man5", "StoryMan4", "StoryMan4Intro", "StoryMan5" };
 
     [Header("Fade (giây)")]
     [SerializeField, Min(0f)] private float fadeOutDuration = 0.5f;

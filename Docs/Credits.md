@@ -49,15 +49,31 @@ Nhạc từ **Pixabay** (Pixabay Content License – dùng miễn phí, kể c�
   - `MusicGame/Prefabs/Member/TTam/Cyberpunk_Man1` (có public-license.pdf) – [CẦN ĐIỀN]
   - Asset nào nằm trong `Docs/BaoCao_AssetThua.md` thì không vào bản build – không bắt buộc ghi, nhưng nên xoá.
 
+## Hiệu ứng VFX – pixelfx.io (MIT)
+- File: `Assets/MusicGame/Member/NTam/Asset/VFX/` – `sword-slash`, `blink-out`, `arcane-missiles`, `necro-skulls`,
+  `rune-circle`, `fish-school`, `jellyfish` (tải 02/12/2026 từ https://pixelfx.io).
+- Giấy phép **MIT** (https://pixelfx.io/license): dùng được cả phi thương mại lẫn thương mại, **bắt buộc giữ thông báo bản quyền**.
+  Ghi trong màn Credits / báo cáo:
+  > *Pixel VFX from pixelfx.io – Copyright (c) 2026 Patch; portions Copyright (c) 2026 Hugo Duprez (Sprite Fusion).
+  > Licensed under the MIT License.*
+- Nên tải thêm `https://pixelfx.io/LICENSE.txt` và `https://pixelfx.io/NOTICE.txt` để vào thư mục VFX (kèm theo bản nộp).
+
 ## Phông chữ
 - Liberation Sans (TextMesh Pro) – SIL Open Font License.
 - Orbitron, Press Start 2P (`UI,UX/Orbitron,Press_Start_2P`) – SIL Open Font License (Google Fonts).
 - HollyBerryPop – **[CẦN ĐIỀN nguồn + giấy phép]**.
 
-## Cảm hứng
-- Tên một số nhân vật lấy cảm hứng từ bộ truyện tranh / phim **Scott Pilgrim** (Bryan Lee O'Malley).
-  Chỉ mượn ý tưởng đặt tên, không dùng hình ảnh, âm thanh hay nội dung gốc. Nên ghi rõ "lấy cảm hứng"
-  trong báo cáo; nếu hội đồng lưu ý, có thể đổi tên mà không ảnh hưởng gameplay.
+## Nhân vật & boss Màn 1 – sprite từ Scott Pilgrim (⚠ SỬA LẠI 02/12/2026)
+- Bản trước ghi "chỉ lấy cảm hứng tên" là **SAI**. Kiểm tra ảnh cho thấy các sprite sheet sau là **ảnh trích nguyên
+  từ game thương mại *Scott Pilgrim vs. the World: The Game* (Ubisoft, 2010)**, trên ảnh ghi "ripped by Maverick PK":
+  - Nhân vật chơi được: `Knives Chau.png`, `RamonaFlower.png` / `RamonaFlower 1.png`, `Stephen Stills.png`
+    (mỗi ảnh có 2 bản: `Scenes/TTAM/Char/` và `MusicGame/Prefabs/Member/Long/Characters/`).
+  - Boss Màn 1: `MusicGame/Member/Viet/Boss/Xbox 360.png` (nhân vật **NegaScott**).
+- Nhân vật gốc thuộc bộ truyện *Scott Pilgrim* của Bryan Lee O'Malley.
+- Cách ghi trong báo cáo / credits: *"Sprite nhân vật và boss Màn 1 trích từ Scott Pilgrim vs. the World: The Game
+  (© Ubisoft / Bryan Lee O'Malley), bản trích bởi Maverick PK – chỉ dùng cho mục đích học tập, phi thương mại."*
+- **Không** phát hành bản có các sprite này lên cửa hàng ứng dụng. Hướng phát triển: thay bằng sprite tự tạo.
+- [CẦN XÁC NHẬN] các sprite khác do thành viên đưa vào (boss Màn 3, 4, hiệu ứng…) – hỏi người đưa vào về nguồn gốc.
 
 ## Thư viện / công cụ
 - Unity 6000.3.24f1, Universal Render Pipeline 2D, TextMesh Pro.
