@@ -688,7 +688,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca699c887a45d894ebbf1ab07fb4e628, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SplashLoading
-  nextSceneName: MainMenu
+  nextSceneName: Login
   minDuration: 2
   maxDuration: 3
   progressBar: {fileID: 0}

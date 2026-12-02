@@ -5378,7 +5378,7 @@ MonoBehaviour:
   registerPassword: {fileID: 744863649}
   confirmPassword: {fileID: 1928579173}
   registerMessage: {fileID: 325474935}
-  lobbyScene: SelectSong
+  lobbyScene: MainMenu
 --- !u!1 &2110631441
 GameObject:
   m_ObjectHideFlags: 0
