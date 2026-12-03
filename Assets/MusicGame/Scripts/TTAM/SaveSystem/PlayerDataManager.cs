@@ -181,8 +181,10 @@ public class PlayerDataManager : MonoBehaviour
             Data.playTurn.turns = 0;
 
         // File save cũ chưa có tổng đã kiếm: tổng đã kiếm không thể nhỏ hơn số đang có
-        if (Data.currency.totalCoinEarned < Data.currency.coin)
-            Data.currency.totalCoinEarned = Data.currency.coin;
+        // (trừ phần vàng nạp trong Shop)
+        long ownEarned = Data.currency.coin - Data.currency.purchasedCoin;
+        if (Data.currency.totalCoinEarned < ownEarned)
+            Data.currency.totalCoinEarned = ownEarned;
 
         if (Data.currency.totalDiamondEarned < Data.currency.diamond)
             Data.currency.totalDiamondEarned = Data.currency.diamond;
@@ -232,6 +234,17 @@ public class PlayerDataManager : MonoBehaviour
 
         Data.currency.coin += amount;
         Data.currency.totalCoinEarned += amount;
+        SaveData();
+        OnCurrencyChanged?.Invoke();
+    }
+
+    /// <summary>Vàng nạp trong Shop: cộng tiền nhưng không tính vào thành tựu "kiếm vàng".</summary>
+    public void AddPurchasedCoin(int amount)
+    {
+        if (amount <= 0) return;
+
+        Data.currency.coin += amount;
+        Data.currency.purchasedCoin += amount;
         SaveData();
         OnCurrencyChanged?.Invoke();
     }

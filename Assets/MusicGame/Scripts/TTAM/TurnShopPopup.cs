@@ -22,7 +22,7 @@ public class TurnShopPopup : MonoBehaviour
 
     private PlayerDataManager subscribedTo;
     private GameObject root;
-    private TMP_Text timerText, diamondText, infoText;
+    private TMP_Text titleText, timerText, diamondText, infoText;
     private Button refillButton, coinButton;
     private Image refillImage, coinImage;
 
@@ -66,6 +66,15 @@ public class TurnShopPopup : MonoBehaviour
         Refresh();
     }
 
+    /// <summary>Nút "+" cạnh thanh lượt ở sảnh.</summary>
+    public static void Open()
+    {
+        PlayerDataManager pdm = PlayerDataManager.Instance;
+        if (instance == null || pdm == null || pdm.Data == null) return;
+        if (pdm.IsTurnFull()) { NeonToast.Show("ENERGY IS FULL!"); return; }
+        instance.Show();
+    }
+
     private void Hide()
     {
         if (root != null) root.SetActive(false);
@@ -85,22 +94,22 @@ public class TurnShopPopup : MonoBehaviour
         var frame = NeonUI.Img("Frame", root.transform, NeonUI.FrameSprite(), Color.white, new Vector2(860f, 500f));
         Transform p = frame.transform;
 
-        NeonUI.Text("Title", p, "HẾT LƯỢT CHƠI", 60, NeonUI.Pink, new Vector2(0, 175), new Vector2(800, 80), font);
+        titleText = NeonUI.Text("Title", p, "OUT OF ENERGY", 60, NeonUI.Pink, new Vector2(0, 175), new Vector2(800, 80), font);
         timerText = NeonUI.Text("Timer", p, "", 36, Color.white, new Vector2(0, 95), new Vector2(800, 50), font);
         diamondText = NeonUI.Text("Diamond", p, "", 34, NeonUI.Cyan, new Vector2(0, 35), new Vector2(800, 50), font);
         infoText = NeonUI.Text("Info", p, "", 28, NeonUI.Yellow, new Vector2(0, -25), new Vector2(800, 40), font);
 
-        RectTransform refill = NeonUI.MakeButton(p, "HỒI ĐẦY - " + RefillDiamondCost + " KIM CƯƠNG",
+        RectTransform refill = NeonUI.MakeButton(p, "REFILL - " + RefillDiamondCost + " DIAMONDS",
             NeonUI.Mint, new Vector2(-195, -105), new Vector2(380, 90), 26, TryRefill, font);
         refillButton = refill.GetComponent<Button>();
         refillImage = refill.GetComponent<Image>();
 
-        RectTransform buy = NeonUI.MakeButton(p, "+1 LƯỢT - " + BuyTurnCoinCost + " VÀNG",
+        RectTransform buy = NeonUI.MakeButton(p, "+1 ENERGY - " + BuyTurnCoinCost + " GOLD",
             NeonUI.Yellow, new Vector2(195, -105), new Vector2(380, 90), 26, TryBuyWithCoin, font);
         coinButton = buy.GetComponent<Button>();
         coinImage = buy.GetComponent<Image>();
 
-        NeonUI.MakeButton(p, "ĐÓNG", NeonUI.Slate, new Vector2(0, -205), new Vector2(300, 74), 32, Hide, font);
+        NeonUI.MakeButton(p, "CLOSE", NeonUI.Slate, new Vector2(0, -205), new Vector2(300, 74), 32, Hide, font);
     }
 
     private void Refresh()
@@ -118,22 +127,23 @@ public class TurnShopPopup : MonoBehaviour
         string time = t.TotalHours >= 1
             ? $"{(int)t.TotalHours}:{t.Minutes:00}:{t.Seconds:00}"
             : $"{t.Minutes:00}:{t.Seconds:00}";
-        timerText.text = $"Lượt: {pdm.GetTurns()}/{pdm.MaxTurns}   -   lượt tiếp theo sau {time}";
+        titleText.text = pdm.GetTurns() > 0 ? "REFILL ENERGY" : "OUT OF ENERGY";
+        timerText.text = $"ENERGY: {pdm.GetTurns()}/{pdm.MaxTurns}   -   NEXT IN {time}";
 
         int diamonds = pdm.Data.currency != null ? pdm.Data.currency.diamond : 0;
         int coins = pdm.Data.currency != null ? pdm.Data.currency.coin : 0;
-        diamondText.text = "Kim cương: " + diamonds.ToString("N0") + "   -   Vàng: " + coins.ToString("N0");
+        diamondText.text = "DIAMONDS: " + diamonds.ToString("N0") + "   -   GOLD: " + coins.ToString("N0");
 
         bool enough = diamonds >= RefillDiamondCost;
         refillButton.interactable = enough;
-        refillImage.color = enough ? NeonUI.Mint : NeonUI.Slate;
+        NeonUI.SetButtonColor(refillImage, enough ? NeonUI.Mint : NeonUI.Slate);
 
         bool enoughCoin = coins >= BuyTurnCoinCost;
         coinButton.interactable = enoughCoin;
-        coinImage.color = enoughCoin ? NeonUI.Yellow : NeonUI.Slate;
+        NeonUI.SetButtonColor(coinImage, enoughCoin ? NeonUI.Yellow : NeonUI.Slate);
 
         if (!enough && !enoughCoin && string.IsNullOrEmpty(infoText.text))
-            infoText.text = "Không đủ tiền - nhận thêm ở Nhiệm vụ, Thành tựu hoặc Cửa hàng";
+            infoText.text = "Not enough - earn more from Missions, Archive or the Shop";
     }
 
     private void TryRefill()
@@ -149,7 +159,7 @@ public class TurnShopPopup : MonoBehaviour
         }
         else
         {
-            infoText.text = "Không đủ kim cương!";
+            infoText.text = "Not enough diamonds!";
         }
     }
 
@@ -166,7 +176,7 @@ public class TurnShopPopup : MonoBehaviour
         }
         else
         {
-            infoText.text = "Không đủ vàng!";
+            infoText.text = "Not enough gold!";
         }
     }
 }

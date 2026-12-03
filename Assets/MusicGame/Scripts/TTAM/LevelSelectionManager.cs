@@ -169,9 +169,10 @@ public class LevelSelectionManager2 : MonoBehaviour
     {
         // Không dùng ký tự ★ / ≥: font TMP mặc định có thể không có -> hiện ô vuông
         if (!IsUnlocked(previous.levelId))
-            return "Cần mở khóa " + previous.levelName + " trước!";
+            return "UNLOCK STAGE " + previous.levelId + " FIRST!";
 
-        return "Cần qua " + previous.levelName + " (ít nhất " + requiredStarsOnPrevious + " sao) trước!";
+        return "CLEAR STAGE " + previous.levelId + " WITH " + requiredStarsOnPrevious +
+               (requiredStarsOnPrevious > 1 ? " STARS" : " STAR") + " FIRST!";
     }
 
     private void SetupLevelItems()
@@ -380,6 +381,13 @@ public class LevelSelectionManager2 : MonoBehaviour
             coinText.text = PlayerDataManager.Instance.Data.currency.coin.ToString();
     }
 
+    // Chưa gán ô Message Text trong scene -> hiện thông báo nổi
+    private void ShowMessage(string message)
+    {
+        if (messageText != null) messageText.text = message;
+        else NeonToast.Show(message);
+    }
+
     private void ShowPurchasePanel()
     {
         if (purchasePanelControl == null)
@@ -404,9 +412,7 @@ public class LevelSelectionManager2 : MonoBehaviour
         {
             Debug.Log("Chưa đủ điều kiện mở " + selected.levelName + ": " + RequirementMessage(previous));
 
-            if (messageText != null)
-                messageText.text = RequirementMessage(previous);
-
+            ShowMessage(RequirementMessage(previous));
             return;
         }
 
@@ -418,8 +424,7 @@ public class LevelSelectionManager2 : MonoBehaviour
         {
             Debug.Log("Không đủ tiền để mở " + selected.levelName);
 
-            if (messageText != null)
-                messageText.text = "Không đủ tiền!";
+            ShowMessage("NOT ENOUGH GOLD!");
 
             ShowPurchasePanel();
 
@@ -469,8 +474,8 @@ public class LevelSelectionManager2 : MonoBehaviour
         // Hết lượt thì không cho sang Select Char (lượt chỉ bị trừ khi thật sự vào màn)
         if (!PlayerDataManager.Instance.CheckCanPlay())
         {
-            if (messageText != null)
-                messageText.text = "Hết lượt chơi!";
+            if (messageText != null)                    // TurnShopPopup tự mở, không cần toast
+                messageText.text = "OUT OF ENERGY!";
             return;
         }
 

@@ -77,6 +77,16 @@ public class LevelData : ScriptableObject
     public string CurrentSongName =>
         !string.IsNullOrEmpty(levelName) ? levelName : (music != null ? music.name : name);
 
+    /// <summary>Bài đúng tên file MIDI (phòng luyện tập). Không có -> null.</summary>
+    public LevelData PickSong(string midi)
+    {
+        if (midi == midiFileName) return this;
+        foreach (var v in extraSongs)
+            if (v != null && v.music != null && v.midiFileName == midi)
+                return MakeCopy(v);
+        return null;
+    }
+
     /// <summary>
     /// Bốc ngẫu nhiên 1 bài. Không có bài thay thế -> trả về chính asset này.
     /// Có -> trả về bản sao tạm (không sửa asset gốc) đã thay nhạc + MIDI.
@@ -102,7 +112,11 @@ public class LevelData : ScriptableObject
         if (pick == 0)
             return this;
 
-        SongVariant song = valid[pick - 1];
+        return MakeCopy(valid[pick - 1]);
+    }
+
+    private LevelData MakeCopy(SongVariant song)
+    {
         LevelData copy = Instantiate(this);
         copy.name = name;
         copy.levelName = song.songName;

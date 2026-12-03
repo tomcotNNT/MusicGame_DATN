@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 /// <summary>
-/// Popup "THƯỞNG ĐĂNG NHẬP" 7 ngày, tự tạo bằng code (không cần kéo thả trong scene).
+/// Popup "DAILY REWARD" 7 ngày, tự tạo bằng code (không cần kéo thả trong scene).
 /// Hiện 1 lần/ngày khi vào scene chọn màn (SelectSong) nếu hôm nay chưa nhận.
 /// Nhận liên tiếp mỗi ngày -> phần thưởng tăng dần, ngày 7 thưởng Kim cương lớn; bỏ 1 ngày -> về lại ngày 1.
 /// Mục đích: kéo người chơi quay lại hằng ngày + là nguồn Kim cương đều đặn cho chỗ tiêu "Hồi đầy lượt".
@@ -13,6 +13,9 @@ using UnityEngine.UI;
 /// </summary>
 public class DailyLoginReward : MonoBehaviour
 {
+    // Tạm ẩn popup thưởng đăng nhập (03/12/2026), đổi thành true để bật lại. static readonly: tránh cảnh báo code không chạy tới
+    private static readonly bool Enabled = false;
+
     private const string TargetScene = "SelectSong";
     private const float ShowDelay = 0.6f;            // chờ SceneFader mờ vào xong
 
@@ -71,6 +74,7 @@ public class DailyLoginReward : MonoBehaviour
 
     private void Update()
     {
+        if (!Enabled) return;
         if (checkedThisScene) return;
         if (SceneManager.GetActiveScene().name != TargetScene) { checkedThisScene = true; return; }
 
@@ -153,7 +157,7 @@ public class DailyLoginReward : MonoBehaviour
         var frame = NeonUI.Img("Frame", root.transform, NeonUI.FrameSprite(), Color.white, new Vector2(1240f, 600f));
         Transform p = frame.transform;
 
-        NeonUI.Text("Title", p, "THƯỞNG ĐĂNG NHẬP", 60, NeonUI.Pink, new Vector2(0, 215), new Vector2(1100, 80), font);
+        NeonUI.Text("Title", p, "DAILY REWARD", 60, NeonUI.Pink, new Vector2(0, 215), new Vector2(1100, 80), font);
         infoText = NeonUI.Text("Info", p, "", 30, NeonUI.Cyan, new Vector2(0, 145), new Vector2(1100, 50), font);
 
         tiles = new Image[Rewards.Length];
@@ -167,13 +171,13 @@ public class DailyLoginReward : MonoBehaviour
             tiles[i] = tile;
 
             Reward r = Rewards[i];
-            string amount = r.diamond > 0 ? r.diamond + "\nKIM CƯƠNG" : r.coin + "\nVÀNG";
-            tileTexts[i] = NeonUI.Text("Label", tile.rectTransform, "NGÀY " + (i + 1) + "\n\n" + amount, 24,
+            string amount = r.diamond > 0 ? r.diamond + "\nDIAMONDS" : r.coin + "\nGOLD";
+            tileTexts[i] = NeonUI.Text("Label", tile.rectTransform, "DAY " + (i + 1) + "\n\n" + amount, 24,
                 Color.white, Vector2.zero, new Vector2(140f, 170f), font);
         }
 
-        NeonUI.MakeButton(p, "NHẬN THƯỞNG", NeonUI.Mint, new Vector2(-150, -190), new Vector2(380, 90), 34, Claim, font);
-        NeonUI.MakeButton(p, "ĐỂ SAU", NeonUI.Slate, new Vector2(190, -190), new Vector2(240, 80), 30, Hide, font);
+        NeonUI.MakeButton(p, "CLAIM", NeonUI.Mint, new Vector2(-150, -190), new Vector2(380, 90), 34, Claim, font);
+        NeonUI.MakeButton(p, "LATER", NeonUI.Slate, new Vector2(190, -190), new Vector2(240, 80), 30, Hide, font);
     }
 
     private void Refresh()
@@ -191,7 +195,7 @@ public class DailyLoginReward : MonoBehaviour
         }
 
         infoText.text = today == 0
-            ? "Đăng nhập mỗi ngày để nhận thưởng lớn hơn - ngày 7: 30 kim cương!"
-            : $"Chuỗi {today} ngày liên tiếp - đừng bỏ lỡ ngày mai!";
+            ? "Log in daily for bigger rewards - day 7: 30 diamonds!"
+            : $"{today} day streak - don't miss tomorrow!";
     }
 }

@@ -195,6 +195,6 @@ public class PracticeSettingsManager : MonoBehaviour
 
         StopPreview();
 
-        SceneManager.LoadScene(practiceSceneName);
+        PracticeMode.OpenPractice();          // luyện tự do (không phải hướng dẫn) + chuyển cảnh tối dần
     }
 }

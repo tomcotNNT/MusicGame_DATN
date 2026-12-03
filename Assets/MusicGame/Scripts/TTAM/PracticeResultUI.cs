@@ -34,8 +34,12 @@ public class PracticeResultUI : MonoBehaviour
         int maxCombo = combo != null ? combo.MaxCombo : 0;
 
         string song = LevelManager.CurrentSongName;
-        int oldBest = PracticeMode.BestAccuracy(song);
-        bool newBest = !tutorial && PracticeMode.SaveBest(song, accuracy);
+        // Kỷ lục riêng theo độ khó (Normal giữ khoá cũ)
+        bool custom = PracticeSettings.Active && PracticeSettings.Difficulty != PracticeDifficulty.Normal;
+        string recordKey = custom ? song + "_" + PracticeSettings.Difficulty : song;
+        int oldBest = PracticeMode.BestAccuracy(recordKey);
+        bool newBest = !tutorial && PracticeMode.SaveBest(recordKey, accuracy);
+        if (PracticeSettings.Active) song += " - " + PracticeSettings.Difficulty;
 
         TMP_FontAsset font = NeonUI.FindGameFont();
         NeonUI.MakeCanvas(gameObject, CanvasOrder);

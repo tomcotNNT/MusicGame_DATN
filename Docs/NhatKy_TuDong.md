@@ -387,3 +387,32 @@ Nguyên nhân tìm được:
 - **Câu kết Màn 2–4 (02/12):** `DefaultWinStory` – Màn 2 *"THE RITUAL IS BROKEN! THE SAME GRAVE MARK GLOWS ON THE ALTAR..."*;
   Màn 3 *"THE SUBMARINE SINKS! IN THE CHEST: AN OLD MAP OF ASTERISK... AND A THIRD GRAVE MARK."*;
   Màn 4 *"THE LAST ANCHOR FALLS! THE GRAVES' FORMATION COLLAPSES - ASTERISK IS SAFE!"*. Sửa được ở ô Win Story. Biên dịch 0 lỗi.
+
+### Đăng nhập / đăng ký (03/12/2026)
+- `AuthManager.cs`: kiểm tra dạng email trước khi gửi; báo lỗi riêng theo `AuthError`; khóa nút khi đang xử lý; báo khi Firebase
+  chưa sẵn sàng; xoá mật khẩu khi đổi bảng; chuyển scene bằng SceneFader; lỗi chỉ ghi Warning (Error Pause không dừng game).
+  Còn phiên cũ → bảng "WELCOME BACK!" CONTINUE / SWITCH ACCOUNT (đăng xuất).
+- `Login.unity` (CRLF): USERNAME → EMAIL (2 chỗ), tiêu đề bảng đăng ký SIGN IN → SIGN UP.
+- `buildcheck.sh` (scratchpad): bỏ qua `Assets/firebase/` (asmdef riêng, trước đó báo lỗi giả). Biên dịch 0 lỗi, chưa chạy thử.
+- Chưa làm: Canvas Constant Pixel Size; Firebase trong mainTemplate.gradle; lưu dữ liệu theo tài khoản.
+
+### ADMIN ở MainMenu + ẩn thưởng đăng nhập (03/12/2026)
+- `MainMenu.unity` (CRLF): object thật `Canvas/AdminButton` (chép từ AdminToggle của sảnh, font HollyBerryPop, góc phải trên) + `MainMenuAdmin.cs`:
+  RESET TUTORIAL xoá cờ TutorialDone → vào sảnh tự chạy hướng dẫn. Ô `onlyInDebugBuild` (đang tắt = hiện cả bản phát hành).
+- `DailyLoginReward`: `Enabled = false` → tạm ẩn popup, dữ liệu streak giữ nguyên. Biên dịch 0 lỗi, chưa chạy thử.
+- **Panel hướng dẫn mới (03/12):** `PracticeTutorial` – thanh gọn 1000×150 ở đáy màn hình (trước 1180×300 ở trên, che combo): ô phím màu theo làn,
+  tên bước, 1 câu ngắn, STEP x/9, chấm tiến độ; quầng sáng ở nút làn cần bấm; SKIP nhỏ góc phải dưới; tạm dừng không tính là chạm tiếp. Biên dịch 0 lỗi.
+- **Đồng bộ giao diện bảng dựng bằng code (03/12):** thêm `UiTheme.cs` + `Resources/UiTheme.asset` (ô khung bảng, nút; để trống = vẽ bằng code).
+  Đang dùng "Khung giao diện pixel neon xanh tím" (cùng ảnh nút PRACTICE ở sảnh), cắt 9 mảnh lúc chạy, không sửa ảnh gốc.
+  `NeonUI.FrameSprite/ThemedButtonSprite/SetButtonColor`; `ThinFrameSprite` giữ khung mảnh cho HUD + thanh hướng dẫn.
+  Màu ý nghĩa của nút chuyển sang chữ (`PauseMenuUI`, `TurnShopPopup` sửa theo). Biên dịch 0 lỗi, chưa chạy thử trong Unity.
+
+### Rà soát tồn đọng trước khi nộp (04/12/2026)
+- `PracticeTutorial`: bỏ "press A / press D" (game chỉ chạy điện thoại), ô phím A/D → L/R.
+- Chữ tiếng Việt người chơi thấy → tiếng Anh: TurnShopPopup, DailyLoginReward, PlayTurnUI, ArchivementPanel, PurchasePanel (nhãn DEMO, đổi tên ô thành `demoLabel`), LevelSelectionManager.
+- Mới `NeonToast`, `LobbyButtons`: Energy "+" mở bảng hồi lượt; VIP/Discount/Share báo COMING SOON; Rate báo cảm ơn. Không sửa scene.
+- Mở khoá màn không được → hiện lý do (toast); nhận thành tựu → toast (2 ô này chưa gán trong scene).
+- PRACTICE: bài + độ khó đã chọn có tác dụng (`PracticeSettings.Active`), kỷ lục riêng theo độ khó, vào qua PracticeMode.OpenPractice.
+- Vàng nạp DEMO không tính vào thành tựu kiếm vàng (`CurrencyData.purchasedCoin`); save cũ đã tính thì giữ nguyên.
+- `SelectLevel`: phím G/R gian lận chỉ còn trong Editor. `AuthManager`: canvas Login co theo màn hình 1920×1080.
+- Biên dịch 0 lỗi, chưa chạy thử. Còn: Firebase chưa có trong mainTemplate.gradle (Force Resolve), MainMenu AdminButton hiện ở bản phát hành.

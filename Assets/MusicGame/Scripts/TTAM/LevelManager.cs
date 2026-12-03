@@ -41,7 +41,11 @@ public class LevelManager : MonoBehaviour
         // Hướng dẫn lần đầu: luôn bài chính (không bốc ngẫu nhiên)
         LevelData baseLevel = currentLevel;
         if (!(PracticeMode.InScene && PracticeMode.IsTutorial))
-            currentLevel = currentLevel.PickRandomSong();
+        {
+            // Luyện tập: đúng bài đã chọn ở bảng PRACTICE
+            LevelData chosen = PracticeSettings.Active ? currentLevel.PickSong(PracticeSettings.SelectedMidi) : null;
+            currentLevel = chosen != null ? chosen : currentLevel.PickRandomSong();
+        }
         CurrentSongName = currentLevel.CurrentSongName;
         if (currentLevel != baseLevel)
             currentLevel.hideFlags = HideFlags.DontSave;

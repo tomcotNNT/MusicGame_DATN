@@ -166,6 +166,8 @@ public class SelectLevel : MonoBehaviour,
         RefreshLayout();
     }
 
+#if UNITY_EDITOR
+    // Phím tắt chỉ để test trong Editor
     private void Update()
     {
         if (Input.GetKeyDown(KeyCode.G))
@@ -178,6 +180,7 @@ public class SelectLevel : MonoBehaviour,
             ResetProgress();
         }
     }
+#endif
 
     private void OnProgressChangedHandler()
     {

@@ -93,7 +93,7 @@ public class NeonSongHUD : MonoBehaviour
         // Khung: bóng đổ + thẻ neon (viền xanh / hồng) giống menu Pause
         NoRaycast(NeonUI.Img("Shadow", panel, null, new Color(0f, 0f, 0f, 0.35f), panel.sizeDelta))
             .rectTransform.anchoredPosition = new Vector2(6f, -7f);
-        var frame = NoRaycast(NeonUI.Img("Frame", panel, NeonUI.FrameSprite(), Color.white, panel.sizeDelta));
+        var frame = NoRaycast(NeonUI.Img("Frame", panel, NeonUI.ThinFrameSprite(), Color.white, panel.sizeDelta));
         frame.color = new Color(1f, 1f, 1f, 0.94f);
 
         float timeY = hasBoss ? -36f : 0f;

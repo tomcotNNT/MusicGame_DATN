@@ -180,8 +180,20 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
         if (comboSystem == null)
             comboSystem = FindFirstObjectByType<ComboSystem>();
 
+        ApplyPracticeDifficulty();
+
         if (spawnOnStart)
             StartSpawner(leadIn);
+    }
+
+    // Luyện tập: độ khó chọn ở bảng PRACTICE (tốc độ rơi, độ dày nốt, cửa sổ bấm)
+    private void ApplyPracticeDifficulty()
+    {
+        if (!PracticeSettings.Active) return;
+        fallDuration = PracticeSettings.FallDuration;
+        minSpawnInterval = PracticeSettings.MinSpawnInterval;
+        hitWindow = PracticeSettings.HitWindow;
+        missWindow = Mathf.Max(missWindow, hitWindow + 0.03f);     // cửa sổ trúng không được dài hơn mốc tính trượt
     }
 
     public void StartSpawner(float countdown = 3f)

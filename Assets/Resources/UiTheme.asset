@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f977ab789aaf43d6a4e4c6fe0f48ea8c, type: 3}
+  m_Name: UiTheme
+  m_EditorClassIdentifier: Assembly-CSharp::UiTheme
+  panel:
+    sprite: {fileID: -8648609282393876087, guid: 5665a0745c22f664991f927ba031ba45, type: 3}
+    trimLeft: 0.0302
+    trimRight: 0.0239
+    trimTop: 0.0790
+    trimBottom: 0.1882
+    cornerX: 0.205
+    cornerY: 0.3
+    cornerSize: 70
+  button:
+    sprite: {fileID: -8648609282393876087, guid: 5665a0745c22f664991f927ba031ba45, type: 3}
+    trimLeft: 0.0302
+    trimRight: 0.0239
+    trimTop: 0.0790
+    trimBottom: 0.1882
+    cornerX: 0.205
+    cornerY: 0.3
+    cornerSize: 36
