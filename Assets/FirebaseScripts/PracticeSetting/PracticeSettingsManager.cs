@@ -11,7 +11,7 @@ public class PracticeSettingsManager : MonoBehaviour
     {
         public string songName;
         public AudioClip music;
-        public TextAsset midiFile;
+        public string midiFileName;
     }
 
     [Header("Panel")]
@@ -175,7 +175,7 @@ public class PracticeSettingsManager : MonoBehaviour
         PracticeSong selectedSong = songs[songIndex];
 
         if (selectedSong.music == null ||
-            selectedSong.midiFile == null)
+    string.IsNullOrEmpty(selectedSong.midiFileName))
         {
             Debug.LogError("Thieu Music hoac MIDI!");
             return;
@@ -190,7 +190,7 @@ public class PracticeSettingsManager : MonoBehaviour
 
         PracticeSettings.Difficulty = difficulty;
         PracticeSettings.SelectedMusic = selectedSong.music;
-        PracticeSettings.SelectedMidi = selectedSong.midiFile;
+        PracticeSettings.SelectedMidi = selectedSong.midiFileName;
         PracticeSettings.SongName = selectedSong.songName;
 
         StopPreview();

@@ -14,7 +14,7 @@ public static class PracticeSettings
 
     public static AudioClip SelectedMusic;
 
-    public static TextAsset SelectedMidi;
+    public static string SelectedMidi;
 
     public static string SongName;
 
