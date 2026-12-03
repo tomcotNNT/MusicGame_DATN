@@ -159,27 +159,48 @@ public class PracticeSettingsManager : MonoBehaviour
 }
 
     public void PreviewSong()
+{
+    if (songs == null || songs.Length == 0)
+        return;
+
+    if (previewSource == null)
+        return;
+
+    // Bấm lần nữa để dừng Preview
+    if (previewSource.isPlaying)
     {
-        if (songs == null || songs.Length == 0)
-            return;
-
-        if (previewSource == null) return;
-
-        if (previewSource.isPlaying)
-        {
-            StopPreview();
-            return;
-        }
-
-        previewSource.clip = songs[songIndex].music;
-        previewSource.Play();
+        StopPreview();
+        return;
     }
 
-    private void StopPreview()
+    if (songs[songIndex].music == null)
+        return;
+
+    // Tắt nhạc nền
+    if (BackgroundMusic.Instance != null)
     {
-        if (previewSource != null)
-            previewSource.Stop();
+        BackgroundMusic.Instance.StopImmediately();
     }
+
+    // Phát nhạc đang chọn
+    previewSource.clip = songs[songIndex].music;
+    previewSource.Play();
+}
+
+    private void StopPreview(bool resumeBackground = true)
+{
+    if (previewSource != null)
+    {
+        previewSource.Stop();
+    }
+
+    // Phát lại nhạc nền
+    if (resumeBackground &&
+        BackgroundMusic.Instance != null)
+    {
+        BackgroundMusic.Instance.Play();
+    }
+}
 
     public void StartPractice()
     {
@@ -210,8 +231,13 @@ public class PracticeSettingsManager : MonoBehaviour
         PracticeSettings.SelectedMidi = selectedSong.midiFileName;
         PracticeSettings.SongName = selectedSong.songName;
 
-        StopPreview();
+        StopPreview(false);
 
-        SceneManager.LoadScene(practiceSceneName);
+if (BackgroundMusic.Instance != null)
+{
+    BackgroundMusic.Instance.StopImmediately();
+}
+
+SceneManager.LoadScene(practiceSceneName);
     }
 }

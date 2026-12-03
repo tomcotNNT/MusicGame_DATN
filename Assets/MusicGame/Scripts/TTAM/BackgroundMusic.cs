@@ -177,4 +177,17 @@ public class BackgroundMusic : MonoBehaviour
 
         fadeRoutine = null;
     }
+    public void StopImmediately()
+{
+    if (fadeRoutine != null)
+    {
+        StopCoroutine(fadeRoutine);
+        fadeRoutine = null;
+    }
+
+    if (source != null)
+    {
+        source.Stop();
+    }
+}
 }
