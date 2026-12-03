@@ -18,7 +18,7 @@ MonoBehaviour:
     enableAutoResolution:
       value: 0
     autoResolveOnBuild:
-      value: 1
+      value: 0
     autoResolutionDisabledWarning:
       value: 1
     promptBeforeAutoResolution:
@@ -34,7 +34,7 @@ MonoBehaviour:
     localMavenRepoDir:
       value: Assets/GeneratedLocalRepo
     patchSettingsTemplateGradle:
-      value: 1
+      value: 0
   ios:
     verboseLogging:
       value: 0

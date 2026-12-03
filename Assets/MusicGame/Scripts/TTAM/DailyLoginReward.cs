@@ -140,8 +140,19 @@ public class DailyLoginReward : MonoBehaviour
     }
 
     private void Build()
-    {
-        TMP_FontAsset font = NeonUI.FindGameFont();
+{
+    TMP_FontAsset font = Resources.Load<TMP_FontAsset>(
+    "Font/HollyBerryPop-LVxvE SDF");
+
+if (font == null)
+{
+    Debug.LogWarning("Khong tim thay Font HollyBerryPop!");
+    font = NeonUI.FindGameFont();
+}
+else
+{
+    Debug.Log("Da tai Font HollyBerryPop thanh cong!");
+}
 
         root = new GameObject("DailyLoginCanvas");
         root.transform.SetParent(transform, false);

@@ -1,3 +1,4 @@
+using Firebase.Auth;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -12,7 +13,19 @@ using UnityEngine.SceneManagement;
 public static class PracticeMode
 {
     public const string SceneName = "Practice";
-    public const string TutorialKey = "TutorialDone";          // trùng tên cờ cũ của TutorialFlow / SelectLevel
+    public const string TutorialKey = "TutorialDone";
+    private static string AccountTutorialKey
+{
+    get
+    {
+        var user = FirebaseAuth.DefaultInstance.CurrentUser;
+
+        if (user == null)
+            return null;
+
+        return TutorialKey + "_" + user.UserId;
+    }
+}          // trùng tên cờ cũ của TutorialFlow / SelectLevel
     private const string LobbyScene = "SelectSong";
 
     /// <summary>Đang ở scene luyện tập (cả 2 chế độ).</summary>
@@ -24,7 +37,18 @@ public static class PracticeMode
     /// <summary>true = đếm ngược READY/GO chờ, để hướng dẫn chạy trước (RhythmCountdown kiểm tra).</summary>
     public static bool HoldCountdown => InScene && IsTutorial;
 
-    public static bool TutorialDone => PlayerPrefs.GetInt(TutorialKey, 0) == 1;
+    public static bool TutorialDone
+{
+    get
+    {
+        string key = AccountTutorialKey;
+
+        if (string.IsNullOrEmpty(key))
+            return true;
+
+        return PlayerPrefs.GetInt(key, 0) == 1;
+    }
+}
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetStatics()
@@ -80,17 +104,36 @@ public static class PracticeMode
     }
 
     public static void CompleteTutorial()
+{
+    string key = AccountTutorialKey;
+
+    if (!string.IsNullOrEmpty(key))
     {
-        PlayerPrefs.SetInt(TutorialKey, 1);
+        PlayerPrefs.SetInt(key, 1);
         PlayerPrefs.Save();
-        IsTutorial = false;
     }
 
-    public static void ResetTutorial()
+    IsTutorial = false;
+}
+
+    #if UNITY_EDITOR
+[UnityEditor.MenuItem("Tools/Tutorial/Reset Tutorial")]
+#endif
+public static void ResetTutorial()
+{
+    string key = AccountTutorialKey;
+
+    if (string.IsNullOrEmpty(key))
     {
-        PlayerPrefs.DeleteKey(TutorialKey);
-        PlayerPrefs.Save();
+        Debug.LogWarning("Chua dang nhap tai khoan!");
+        return;
     }
+
+    PlayerPrefs.DeleteKey(key);
+    PlayerPrefs.Save();
+
+    Debug.Log("Reset Tutorial thanh cong!");
+}
 
     // ---------------------------------------------------------------- kỷ lục luyện tập (theo từng bài)
     public static int BestAccuracy(string song) => PlayerPrefs.GetInt("PracticeBest_" + song, 0);

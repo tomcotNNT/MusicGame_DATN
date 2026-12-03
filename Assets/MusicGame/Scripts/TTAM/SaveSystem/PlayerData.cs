@@ -6,6 +6,7 @@ using System.Collections.Generic;
 public class PlayerData
 {
     public int version = 1;
+    public bool tutorialDone = false;
 
     public List<string> claimedAchievements = new List<string>();
     public ComboStatsData comboStats = new ComboStatsData();

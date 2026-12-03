@@ -225,6 +225,18 @@ public class PlayerDataManager : MonoBehaviour
     }
 
     // ================= CURRENCY =================
+    public bool IsTutorialDone()
+{
+    return Data != null && Data.tutorialDone;
+}
+
+public void SetTutorialDone(bool completed)
+{
+    if (Data == null) return;
+
+    Data.tutorialDone = completed;
+    SaveData();
+}
 
     public void AddCoin(int amount)
     {
