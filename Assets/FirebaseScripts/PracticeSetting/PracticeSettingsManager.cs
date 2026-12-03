@@ -12,8 +12,8 @@ public class PracticeSettingsManager : MonoBehaviour
         public string songName;
         public AudioClip music;
         public string midiFileName;
+        public Sprite songCover;
     }
-
     [Header("Panel")]
     public GameObject practicePanel;
 
@@ -30,6 +30,7 @@ public class PracticeSettingsManager : MonoBehaviour
     public PracticeSong[] songs;
     public TMP_Text songNameText;
     public AudioSource previewSource;
+    public Image songCoverImage;
 
     [Header("Scene Settings")]
     public string practiceSceneName = "Practice";
@@ -37,7 +38,7 @@ public class PracticeSettingsManager : MonoBehaviour
     private int songIndex = 0;
 
     private PracticeDifficulty difficulty =
-        PracticeDifficulty.Normal;
+    PracticeDifficulty.Easy;
 
     private void Start()
     {
@@ -129,17 +130,33 @@ public class PracticeSettingsManager : MonoBehaviour
     }
 
     private void UpdateSongUI()
+{
+    if (songs == null || songs.Length == 0)
     {
-        if (songNameText == null) return;
-
-        if (songs == null || songs.Length == 0)
-        {
+        if (songNameText != null)
             songNameText.text = "No songs available";
-            return;
-        }
 
-        songNameText.text = songs[songIndex].songName;
+        if (songCoverImage != null)
+            songCoverImage.enabled = false;
+
+        return;
     }
+
+    PracticeSong currentSong = songs[songIndex];
+
+    // Cập nhật tên bài nhạc
+    if (songNameText != null)
+    {
+        songNameText.text = currentSong.songName;
+    }
+
+    // Cập nhật ảnh bài nhạc
+    if (songCoverImage != null)
+    {
+        songCoverImage.sprite = currentSong.songCover;
+        songCoverImage.enabled = currentSong.songCover != null;
+    }
+}
 
     public void PreviewSong()
     {

@@ -40,11 +40,38 @@ public class LevelManager : MonoBehaviour
         // Màn có nhiều bài -> bốc ngẫu nhiên 1 bài (không trùng bài vừa chơi)
         // Hướng dẫn lần đầu: luôn bài chính (không bốc ngẫu nhiên)
         LevelData baseLevel = currentLevel;
-        if (!(PracticeMode.InScene && PracticeMode.IsTutorial))
-            currentLevel = currentLevel.PickRandomSong();
-        CurrentSongName = currentLevel.CurrentSongName;
-        if (currentLevel != baseLevel)
-            currentLevel.hideFlags = HideFlags.DontSave;
+
+bool isPractice = gameObject.scene.name == "Practice"
+                  && !PracticeMode.IsTutorial;
+
+if (isPractice &&
+    PracticeSettings.SelectedMusic != null &&
+    !string.IsNullOrEmpty(PracticeSettings.SelectedMidi))
+{
+    // Tạo bản sao để không thay đổi LevelData gốc
+    currentLevel = Instantiate(baseLevel);
+
+    // Lấy nhạc và MIDI đã chọn trong Panel
+    currentLevel.music = PracticeSettings.SelectedMusic;
+    currentLevel.midiFileName = PracticeSettings.SelectedMidi;
+
+    CurrentSongName = PracticeSettings.SongName;
+}
+else
+{
+    // Giữ nguyên cơ chế cũ của các màn chơi
+    if (!(PracticeMode.InScene && PracticeMode.IsTutorial))
+    {
+        currentLevel = currentLevel.PickRandomSong();
+    }
+
+    CurrentSongName = currentLevel.CurrentSongName;
+}
+
+if (currentLevel != baseLevel)
+{
+    currentLevel.hideFlags = HideFlags.DontSave;
+}
 
         // Load MIDI
         midiReader.LoadMidi(currentLevel);

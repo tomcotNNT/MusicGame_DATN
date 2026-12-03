@@ -10,7 +10,7 @@ public enum PracticeDifficulty
 public static class PracticeSettings
 {
     public static PracticeDifficulty Difficulty =
-        PracticeDifficulty.Normal;
+    PracticeDifficulty.Easy;
 
     public static AudioClip SelectedMusic;
 

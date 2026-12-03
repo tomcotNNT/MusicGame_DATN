@@ -109,6 +109,11 @@ public class MidiReader : MonoBehaviour
     [SerializeField] private float minimumNoteDistance = 0.15f;
     [SerializeField] private float timeOffset = 0f;
 
+    [Header("Practice Difficulty")]
+    [SerializeField] private float easyNoteDistance = 0.35f;
+    [SerializeField] private float normalNoteDistance = 0.22f;
+    [SerializeField] private float hardNoteDistance = 0.15f;
+
     [Header("Long Note")]
     [SerializeField] private float longNoteMinDuration = 0.5f;
     [SerializeField] private float longNoteTailGap = 0.25f;
@@ -139,6 +144,29 @@ public class MidiReader : MonoBehaviour
         forcedTrackIndex = level.forcedTrackIndex;
         timeOffset = level.timeOffset;
         minimumNoteDistance = level.GetMinNoteDistance();
+
+if (gameObject.scene.name == "Practice" &&
+    !PracticeMode.IsTutorial)
+{
+    switch (PracticeSettings.Difficulty)
+    {
+        case PracticeDifficulty.Easy:
+            minimumNoteDistance = easyNoteDistance;
+            break;
+
+        case PracticeDifficulty.Normal:
+            minimumNoteDistance = normalNoteDistance;
+            break;
+
+        case PracticeDifficulty.Hard:
+            minimumNoteDistance = hardNoteDistance;
+            break;
+    }
+
+    Debug.Log("Practice Difficulty: " +
+        PracticeSettings.Difficulty +
+        " | Note Distance: " + minimumNoteDistance);
+}
 
         string path = Path.Combine(Application.streamingAssetsPath, "MIDI", level.midiFileName);
         byte[] data = ReadAllBytesCompat(path);
