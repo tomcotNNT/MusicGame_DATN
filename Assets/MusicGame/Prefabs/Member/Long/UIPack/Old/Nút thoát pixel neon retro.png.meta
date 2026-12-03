@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 84d2c4bbd771ab44c8378056cde5c397
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7077268854833139798
+    second: "N\xFAt tho\xE1t pixel neon retro_0"
+  - first:
+      213: -7344108038628346300
+    second: "N\xFAt tho\xE1t pixel neon retro_1"
+  - first:
+      213: -7515023800722324151
+    second: "N\xFAt tho\xE1t pixel neon retro_2"
+  - first:
+      213: 143030086964504615
+    second: "N\xFAt tho\xE1t pixel neon retro_3"
+  - first:
+      213: -3363214659033017413
+    second: "N\xFAt tho\xE1t pixel neon retro_4"
+  - first:
+      213: -315228608008235778
+    second: "N\xFAt tho\xE1t pixel neon retro_5"
+  - first:
+      213: 1679161300958986869
+    second: "N\xFAt tho\xE1t pixel neon retro_6"
+  - first:
+      213: -1114838382306173972
+    second: "N\xFAt tho\xE1t pixel neon retro_7"
+  - first:
+      213: 6265276087697301366
+    second: "N\xFAt tho\xE1t pixel neon retro_8"
+  - first:
+      213: -1426165553780714703
+    second: "N\xFAt tho\xE1t pixel neon retro_9"
+  - first:
+      213: 3607857690520654350
+    second: "N\xFAt tho\xE1t pixel neon retro_10"
+  - first:
+      213: -5810207344296251727
+    second: "N\xFAt tho\xE1t pixel neon retro_11"
+  - first:
+      213: 598962726761727971
+    second: "N\xFAt tho\xE1t pixel neon retro_12"
+  - first:
+      213: -6290493613644010413
+    second: "N\xFAt tho\xE1t pixel neon retro_13"
+  - first:
+      213: 5103253984890330592
+    second: "N\xFAt tho\xE1t pixel neon retro_14"
+  - first:
+      213: 5619072510757586845
+    second: "N\xFAt tho\xE1t pixel neon retro_15"
+  - first:
+      213: -8925989297397373410
+    second: "N\xFAt tho\xE1t pixel neon retro_16"
+  - first:
+      213: 2526214963217774405
+    second: "N\xFAt tho\xE1t pixel neon retro_17"
+  - first:
+      213: -3108119107380708984
+    second: "N\xFAt tho\xE1t pixel neon retro_18"
+  - first:
+      213: -4035885856875675345
+    second: "N\xFAt tho\xE1t pixel neon retro_19"
+  - first:
+      213: -2622465062249148423
+    second: "N\xFAt tho\xE1t pixel neon retro_20"
+  - first:
+      213: 4798467252013122077
+    second: "N\xFAt tho\xE1t pixel neon retro_21"
+  - first:
+      213: -8481307070648458499
+    second: "N\xFAt tho\xE1t pixel neon retro_22"
+  - first:
+      213: -6403605215799978805
+    second: "N\xFAt tho\xE1t pixel neon retro_23"
+  - first:
+      213: -4225777113648621764
+    second: "N\xFAt tho\xE1t pixel neon retro_24"
+  - first:
+      213: 64471195041026562
+    second: "N\xFAt tho\xE1t pixel neon retro_25"
+  - first:
+      213: 9078174724749300230
+    second: "N\xFAt tho\xE1t pixel neon retro_26"
+  - first:
+      213: -7778700653449079329
+    second: "N\xFAt tho\xE1t pixel neon retro_27"
+  - first:
+      213: 3707806845057000703
+    second: "N\xFAt tho\xE1t pixel neon retro_28"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_0"
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1195
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf2cb7397d78cd90800000000000000
+      internalID: -7077268854833139798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_1"
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1187
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446777d46ac741a90800000000000000
+      internalID: -7344108038628346300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_2"
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 163
+        width: 930
+        height: 924
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94507576ba545b790800000000000000
+      internalID: -7515023800722324151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_3"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1165
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72866b53b152cf100800000000000000
+      internalID: 143030086964504615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_4"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1165
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb353f036167351d0800000000000000
+      internalID: -3363214659033017413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_5"
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1165
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4d0ac404510abf0800000000000000
+      internalID: -315228608008235778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_6"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1135
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5724e308e449d4710800000000000000
+      internalID: 1679161300958986869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_7"
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1137
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb5ba0e56c4780f0800000000000000
+      internalID: -1114838382306173972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_8"
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1141
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f52fa286bb2f650800000000000000
+      internalID: 6265276087697301366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_9"
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1141
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13390082cfd353ce0800000000000000
+      internalID: -1426165553780714703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_10"
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1141
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0215ab447fa11230800000000000000
+      internalID: 3607857690520654350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_11"
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1131
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be2bd3443ffd5fa0800000000000000
+      internalID: -5810207344296251727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_12"
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1112
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e705523d61ff4800800000000000000
+      internalID: 598962726761727971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_13"
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 1104
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ca2e8036da3b8a0800000000000000
+      internalID: -6290493613644010413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_14"
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1100
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed1cf7067662d640800000000000000
+      internalID: 5103253984890330592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_15"
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1084
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d974eda6da4fafd40800000000000000
+      internalID: 5619072510757586845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_16"
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 1086
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16e0b3a604802480800000000000000
+      internalID: -8925989297397373410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_17"
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 1102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5473fd4ef1bee0320800000000000000
+      internalID: 2526214963217774405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_18"
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1086
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889f7fca32ebdd4d0800000000000000
+      internalID: -3108119107380708984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_19"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 165
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2107ea3237adf7c0800000000000000
+      internalID: -4035885856875675345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_20"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff44c89be12b9bd0800000000000000
+      internalID: -2622465062249148423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_21"
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 118
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d124696da84979240800000000000000
+      internalID: 4798467252013122077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_22"
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 120
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df26df6b7285c4a80800000000000000
+      internalID: -8481307070648458499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_23"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 52
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc45766ebf2d127a0800000000000000
+      internalID: -6403605215799978805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_24"
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 80
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c379ff0ba160b55c0800000000000000
+      internalID: -4225777113648621764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_25"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 52
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2025aa6d53c05e000800000000000000
+      internalID: 64471195041026562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_26"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 37
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6029c9d50d72cfd70800000000000000
+      internalID: 9078174724749300230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_27"
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 49
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5911118f08c0490800000000000000
+      internalID: -7778700653449079329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "N\xFAt tho\xE1t pixel neon retro_28"
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 15
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff462674ea6c47330800000000000000
+      internalID: 3707806845057000703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7129aaab6b6af7044966cdd4c9b8db59
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "N\xFAt tho\xE1t pixel neon retro_0": -7077268854833139798
+      "N\xFAt tho\xE1t pixel neon retro_1": -7344108038628346300
+      "N\xFAt tho\xE1t pixel neon retro_10": 3607857690520654350
+      "N\xFAt tho\xE1t pixel neon retro_11": -5810207344296251727
+      "N\xFAt tho\xE1t pixel neon retro_12": 598962726761727971
+      "N\xFAt tho\xE1t pixel neon retro_13": -6290493613644010413
+      "N\xFAt tho\xE1t pixel neon retro_14": 5103253984890330592
+      "N\xFAt tho\xE1t pixel neon retro_15": 5619072510757586845
+      "N\xFAt tho\xE1t pixel neon retro_16": -8925989297397373410
+      "N\xFAt tho\xE1t pixel neon retro_17": 2526214963217774405
+      "N\xFAt tho\xE1t pixel neon retro_18": -3108119107380708984
+      "N\xFAt tho\xE1t pixel neon retro_19": -4035885856875675345
+      "N\xFAt tho\xE1t pixel neon retro_2": -7515023800722324151
+      "N\xFAt tho\xE1t pixel neon retro_20": -2622465062249148423
+      "N\xFAt tho\xE1t pixel neon retro_21": 4798467252013122077
+      "N\xFAt tho\xE1t pixel neon retro_22": -8481307070648458499
+      "N\xFAt tho\xE1t pixel neon retro_23": -6403605215799978805
+      "N\xFAt tho\xE1t pixel neon retro_24": -4225777113648621764
+      "N\xFAt tho\xE1t pixel neon retro_25": 64471195041026562
+      "N\xFAt tho\xE1t pixel neon retro_26": 9078174724749300230
+      "N\xFAt tho\xE1t pixel neon retro_27": -7778700653449079329
+      "N\xFAt tho\xE1t pixel neon retro_28": 3707806845057000703
+      "N\xFAt tho\xE1t pixel neon retro_3": 143030086964504615
+      "N\xFAt tho\xE1t pixel neon retro_4": -3363214659033017413
+      "N\xFAt tho\xE1t pixel neon retro_5": -315228608008235778
+      "N\xFAt tho\xE1t pixel neon retro_6": 1679161300958986869
+      "N\xFAt tho\xE1t pixel neon retro_7": -1114838382306173972
+      "N\xFAt tho\xE1t pixel neon retro_8": 6265276087697301366
+      "N\xFAt tho\xE1t pixel neon retro_9": -1426165553780714703
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
