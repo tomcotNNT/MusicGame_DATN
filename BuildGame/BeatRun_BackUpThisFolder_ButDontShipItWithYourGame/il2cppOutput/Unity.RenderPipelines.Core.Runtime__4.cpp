@@ -219,7 +219,6 @@ struct ProbeVolumeDebug_t295620780739F33AEAD1D1BB44C5252CE70D3DD8;
 struct ProbeVolumeDebugResources_tC5310AADDB533CA6685572EF4FE9AEA904A93B29;
 struct ProbeVolumeGlobalSettings_t504BE812619E024AF59D5383004928600A355391;
 struct ProbeVolumePerSceneData_t9CB5E88B02731EFB128F452EBF27BD02E4918909;
-struct ProbeVolumeRuntimeResources_tADB1B541CA3B7189C4B98BE872D58860CF9398F0;
 struct ProbeVolumeSceneData_t29FD126D36ED1E093C2EBBFB3F248DD5E2A86D90;
 struct ProbeVolumeScratchBufferPool_t51450AD69BD510651301523B922D3B52E7019591;
 struct ProbeVolumeStreamableAsset_t45F5FD31296C1A6C872BF953287F58BA22777585;
@@ -816,13 +815,6 @@ struct ProbeVolumeGlobalSettings_t504BE812619E024AF59D5383004928600A355391  : pu
 struct ProbeVolumePositioning_tBEC5927F169F6E7805360C3F21094A4DD2B4A86D  : public RuntimeObject
 {
 };
-struct ProbeVolumeRuntimeResources_tADB1B541CA3B7189C4B98BE872D58860CF9398F0  : public RuntimeObject
-{
-	int32_t ___m_Version;
-	ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___probeVolumeBlendStatesCS;
-	ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___probeVolumeUploadDataCS;
-	ComputeShader_tA7BDD0F6EE879D149480F5890BA2E665C50CFBF8* ___probeVolumeUploadDataL2CS;
-};
 struct ProbeVolumeSceneData_t29FD126D36ED1E093C2EBBFB3F248DD5E2A86D90  : public RuntimeObject
 {
 	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___parentAsset;
@@ -1120,16 +1112,6 @@ struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
 };
 struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
 {
-};
-struct GIContributors_t10B30455F59EDB1A9FE5158C86195096551D8FA4 
-{
-	union
-	{
-		struct
-		{
-		};
-		uint8_t GIContributors_t10B30455F59EDB1A9FE5158C86195096551D8FA4__padding[1];
-	};
 };
 struct GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0 
 {
@@ -4688,41 +4670,6 @@ inline void List_1_AddWithResize_m378B392086AAB6F400944FA9839516326B3F7BB8 (List
 {
 	((  void (*) (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*, int32_t, const RuntimeMethod*))List_1_AddWithResize_m378B392086AAB6F400944FA9839516326B3F7BB8_gshared)(__this, ___0_item, method);
 }
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 24843
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ProbeVolumeRuntimeResources_get_version_m35F021613876B503685BC7951622897AEC84AFB9 (ProbeVolumeRuntimeResources_tADB1B541CA3B7189C4B98BE872D58860CF9398F0* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@0bb36005e9ba/Runtime/Lighting/ProbeVolume/ProbeVolumeGlobalSettings.cs:13>
-		int32_t L_0 = __this->___m_Version;
-		return L_0;
-	}
-}
-// Method Definition Index: 24844
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProbeVolumeRuntimeResources__ctor_m9133E431B242BBC7E16CC23931D53535309B58EE (ProbeVolumeRuntimeResources_tADB1B541CA3B7189C4B98BE872D58860CF9398F0* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@0bb36005e9ba/Runtime/Lighting/ProbeVolume/ProbeVolumeGlobalSettings.cs:11>
-		__this->___m_Version = 1;
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		return;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
 #ifdef __clang__
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"

@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using Firebase;
 using Firebase.Auth;
 using TMPro;
 
@@ -27,21 +26,36 @@ public class AuthManager : MonoBehaviour
     private FirebaseAuth auth;
     private bool isBusy;
 
-    private async void Start()
+    private void Start()
     {
         ShowLogin();
+    }
 
-        var status = await FirebaseApp.CheckAndFixDependenciesAsync();
+    private bool TryGetAuth(TMP_Text message)
+    {
+        if (isBusy)
+        {
+            message.text = "Please wait...";
+            return false;
+        }
 
-        if (status == DependencyStatus.Available)
+        var manager = FirebaseManager.Instance;
+        if (manager == null)
         {
-            auth = FirebaseAuth.DefaultInstance;
-            Debug.Log("Firebase Auth Ready!");
+            message.text = "FirebaseManager is missing!";
+            return false;
         }
-        else
+
+        if (!manager.IsReady || manager.Auth == null)
         {
-            loginMessage.text = "Firebase connection failed!";
+            message.text = string.IsNullOrEmpty(manager.InitializationError)
+                ? "Firebase is initializing. Please try again."
+                : manager.InitializationError;
+            return false;
         }
+
+        auth = manager.Auth;
+        return true;
     }
 
     public void ShowRegister()
@@ -64,7 +78,7 @@ public class AuthManager : MonoBehaviour
 
     public async void Register()
     {
-        if (isBusy || auth == null) return;
+        if (!TryGetAuth(registerMessage)) return;
 
         string email = registerEmail.text.Trim();
         string password = registerPassword.text;
@@ -123,7 +137,8 @@ public class AuthManager : MonoBehaviour
 
     public async void Login()
     {
-        if (isBusy || auth == null) return;
+        Debug.Log("Login button clicked");
+        if (!TryGetAuth(loginMessage)) return;
 
         string email = loginEmail.text.Trim();
         string password = loginPassword.text;
@@ -159,7 +174,7 @@ public class AuthManager : MonoBehaviour
 
     public async void ForgotPassword()
     {
-        if (isBusy || auth == null) return;
+        if (!TryGetAuth(loginMessage)) return;
 
         string email = loginEmail.text.Trim();
 

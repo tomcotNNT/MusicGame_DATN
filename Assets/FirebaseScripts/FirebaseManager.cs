@@ -10,6 +10,7 @@ public class FirebaseManager : MonoBehaviour
 
     public FirebaseAuth Auth { get; private set; }
     public bool IsReady { get; private set; }
+    public string InitializationError { get; private set; }
 
     private void Awake()
     {
@@ -32,6 +33,7 @@ public class FirebaseManager : MonoBehaviour
         {
             if (task.IsCanceled || task.IsFaulted)
             {
+                InitializationError = "Firebase initialization failed. Check Android log.";
                 Debug.LogError("Firebase initialization failed: "
                     + task.Exception);
                 return;
@@ -39,14 +41,24 @@ public class FirebaseManager : MonoBehaviour
 
             if (task.Result == DependencyStatus.Available)
             {
-                Auth = FirebaseAuth.DefaultInstance;
-                IsReady = true;
+                try
+                {
+                    Auth = FirebaseAuth.DefaultInstance;
+                    IsReady = true;
+                }
+                catch (System.Exception e)
+                {
+                    InitializationError = "Firebase Auth initialization failed.";
+                    Debug.LogException(e);
+                    return;
+                }
 
                 Debug.Log("Firebase connected successfully!");
             }
             else
             {
-                Debug.LogError("Firebase Error: " + task.Result);
+                InitializationError = "Firebase Error: " + task.Result;
+                Debug.LogError(InitializationError);
             }
         });
     }

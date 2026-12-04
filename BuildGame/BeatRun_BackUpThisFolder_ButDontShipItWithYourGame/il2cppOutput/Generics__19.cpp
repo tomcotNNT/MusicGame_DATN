@@ -5843,7 +5843,7 @@ IL2CPP_EXTERN_C  int32_t CustomStyleProperty_1_GetHashCode_m728F3D620894896FF88E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71919
+// Method Definition Index: 71923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_m1BF222FDD35C5C1D93BCEE9C5CF8AE3B2C4206A7_gshared (DataPointComparer_1_tF0903CA0DFACB1F9DE4EEBCB251A17389C66A3AC* __this, DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE ___0_x, DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE ___1_y, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5859,7 +5859,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_m1BF222FD
 		return L_2;
 	}
 }
-// Method Definition Index: 71920
+// Method Definition Index: 71924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_mB6BEF2D849D91B64704252D0C7401E3973C49C94_gshared (DataPointComparer_1_tF0903CA0DFACB1F9DE4EEBCB251A17389C66A3AC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5876,7 +5876,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_mB6BEF2D849D91
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71919
+// Method Definition Index: 71923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_m4A193A788A260529B83E6D5A2C43F92319A4C9F6_gshared (DataPointComparer_1_t6D6A7F31B80F30764311D46EB24354FE0BB642AF* __this, DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758 ___0_x, DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758 ___1_y, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5892,7 +5892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_m4A193A78
 		return L_2;
 	}
 }
-// Method Definition Index: 71920
+// Method Definition Index: 71924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_m8D969A7864F1791F1BEF4238DDAF0B09765B2C84_gshared (DataPointComparer_1_t6D6A7F31B80F30764311D46EB24354FE0BB642AF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5909,7 +5909,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_m8D969A7864F17
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71919
+// Method Definition Index: 71923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_m390F528869D57C775146954901CBF2BF62AF9036_gshared (DataPointComparer_1_t7A8235814C27F7B4BC0C16929B07730C938100F8* __this, DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761 ___0_x, DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761 ___1_y, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5925,7 +5925,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_m390F5288
 		return L_2;
 	}
 }
-// Method Definition Index: 71920
+// Method Definition Index: 71924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_m9AF4BFC1C1A32B2DD90FF54F1BCA227C24F5E6F1_gshared (DataPointComparer_1_t7A8235814C27F7B4BC0C16929B07730C938100F8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5942,7 +5942,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_m9AF4BFC1C1A32
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71919
+// Method Definition Index: 71923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_mEEEBD6EE2C44D0E85E5DD047605118732D978061_gshared (DataPointComparer_1_t94F55841BF77FE070EA60DEDAAAB5DCD66F52407* __this, DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1 ___0_x, DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1 ___1_y, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5958,7 +5958,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_mEEEBD6EE
 		return L_2;
 	}
 }
-// Method Definition Index: 71920
+// Method Definition Index: 71924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_m0199179BABD3210A2A2E700B9B6F7A090845BEB8_gshared (DataPointComparer_1_t94F55841BF77FE070EA60DEDAAAB5DCD66F52407* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5975,7 +5975,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_m0199179BABD32
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71919
+// Method Definition Index: 71923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_mE63B7CB51E506934591BE42CEB98DC832CBFCFB7_gshared (DataPointComparer_1_t99110C5CADB29D39EAF2BE4D9ECED277D4A553D7* __this, DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9 ___0_x, DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9 ___1_y, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5991,7 +5991,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_mE63B7CB5
 		return L_2;
 	}
 }
-// Method Definition Index: 71920
+// Method Definition Index: 71924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_m2DB30463358F05533F323A974EDF48E84F0BACFE_gshared (DataPointComparer_1_t99110C5CADB29D39EAF2BE4D9ECED277D4A553D7* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6008,7 +6008,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_m2DB30463358F0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71919
+// Method Definition Index: 71923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_m24C143C6F39550FEC03A554C9F7395B16ACB2E9B_gshared (DataPointComparer_1_tA95EF3EB250F1136ABECC3709FB609D9D79BB27F* __this, DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371 ___0_x, DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371 ___1_y, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6024,7 +6024,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_m24C143C6
 		return L_2;
 	}
 }
-// Method Definition Index: 71920
+// Method Definition Index: 71924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_mDCFD17944EE73A0D7D15AF5E54314F7A9D878B57_gshared (DataPointComparer_1_tA95EF3EB250F1136ABECC3709FB609D9D79BB27F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6041,7 +6041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_mDCFD17944EE73
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71919
+// Method Definition Index: 71923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_mF0EB7802F7941DA0542AA12284D5A74F5820F79D_gshared (DataPointComparer_1_t1E9232D291B14C9B44BE5290CD15694D020BE86B* __this, Il2CppFullySharedGenericAny ___0_x, Il2CppFullySharedGenericAny ___1_y, const RuntimeMethod* method) 
 {
 	void* L_0 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 0)));
@@ -6059,7 +6059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPointComparer_1_Compare_mF0EB7802
 		return L_4;
 	}
 }
-// Method Definition Index: 71920
+// Method Definition Index: 71924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_m244975F05629F4CF7B73A4967CF910FCC0071224_gshared (DataPointComparer_1_t1E9232D291B14C9B44BE5290CD15694D020BE86B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6076,7 +6076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPointComparer_1__ctor_m244975F05629F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_m2C311E99E35DC3156700A4D2CD11B4747FB45F53_gshared (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6094,7 +6094,7 @@ IL2CPP_EXTERN_C  float DataPoint_1_get_Index_m2C311E99E35DC3156700A4D2CD11B4747F
 	_returnValue = DataPoint_1_get_Index_m2C311E99E35DC3156700A4D2CD11B4747FB45F53_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_mEA321B65777E20A623EA7384FD482CF8F09FF2A1_gshared (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6111,7 +6111,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Index_mEA321B65777E20A623EA7384FD482CF8F09
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE*>(__this + _offset);
 	DataPoint_1_set_Index_mEA321B65777E20A623EA7384FD482CF8F09FF2A1_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_get_Value_mFCF84A1BF31D7E1D4AF92968BD667C2DA8FDDD50_gshared (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6129,7 +6129,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_get_Value_mFCF84A1BF31D7E1D4AF92968BD667C2D
 	_returnValue = DataPoint_1_get_Value_mFCF84A1BF31D7E1D4AF92968BD667C2DA8FDDD50_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mE06FE9DCB50D9768ECE69BAC26878C77F05010C1_gshared (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6146,7 +6146,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Value_mE06FE9DCB50D9768ECE69BAC26878C77F05
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE*>(__this + _offset);
 	DataPoint_1_set_Value_mE06FE9DCB50D9768ECE69BAC26878C77F05010C1_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71915
+// Method Definition Index: 71919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1__ctor_m8F78F80F964561863388CC1C84404CBE19E9E112_gshared (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, float ___0_index, int32_t ___1_value, const RuntimeMethod* method) 
 {
 	{
@@ -6167,7 +6167,7 @@ IL2CPP_EXTERN_C  void DataPoint_1__ctor_m8F78F80F964561863388CC1C84404CBE19E9E11
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE*>(__this + _offset);
 	DataPoint_1__ctor_m8F78F80F964561863388CC1C84404CBE19E9E112(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 71916
+// Method Definition Index: 71920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_mE952238B14F44E9F9A198CF9261B131844534E65_gshared (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6192,7 +6192,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_mE952238B14F44E9F9A198CF9261B1318
 	_returnValue = DataPoint_1_CompareTo_mE952238B14F44E9F9A198CF9261B131844534E65(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71917
+// Method Definition Index: 71921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_m3EB9B4040E59692CE71CD4EA3093B9E85CA3FDF1_gshared (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, float ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6216,7 +6216,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_m3EB9B4040E59692CE71CD4EA3093B9E8
 	_returnValue = DataPoint_1_CompareTo_m3EB9B4040E59692CE71CD4EA3093B9E85CA3FDF1(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71918
+// Method Definition Index: 71922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DataPoint_1_ToString_m20D6619D7843081C11FBDE7E11AAB78149756F23_gshared (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6257,7 +6257,7 @@ IL2CPP_EXTERN_C  String_t* DataPoint_1_ToString_m20D6619D7843081C11FBDE7E11AAB78
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_m3AD1B6D2FD2BBFDD466B776930B3FDFD345D5250_gshared (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6275,7 +6275,7 @@ IL2CPP_EXTERN_C  float DataPoint_1_get_Index_m3AD1B6D2FD2BBFDD466B776930B3FDFD34
 	_returnValue = DataPoint_1_get_Index_m3AD1B6D2FD2BBFDD466B776930B3FDFD345D5250_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m7A8854E12B99853B3CD30707D680E9A9D9B91DA1_gshared (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6292,7 +6292,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Index_m7A8854E12B99853B3CD30707D680E9A9D9B
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758*>(__this + _offset);
 	DataPoint_1_set_Index_m7A8854E12B99853B3CD30707D680E9A9D9B91DA1_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DataPoint_1_get_Value_m5155787FFF2864B209766B3053CFE041B8479E51_gshared (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6310,7 +6310,7 @@ IL2CPP_EXTERN_C  RuntimeObject* DataPoint_1_get_Value_m5155787FFF2864B209766B305
 	_returnValue = DataPoint_1_get_Value_m5155787FFF2864B209766B3053CFE041B8479E51_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mCCAA84C4024E3F9C35BC2987BEBAB69AD301982C_gshared (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6328,7 +6328,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Value_mCCAA84C4024E3F9C35BC2987BEBAB69AD30
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758*>(__this + _offset);
 	DataPoint_1_set_Value_mCCAA84C4024E3F9C35BC2987BEBAB69AD301982C_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71915
+// Method Definition Index: 71919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1__ctor_mC0CFD0D752662831EA9EE63BACF63E7ACEB330C5_gshared (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, float ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
@@ -6350,7 +6350,7 @@ IL2CPP_EXTERN_C  void DataPoint_1__ctor_mC0CFD0D752662831EA9EE63BACF63E7ACEB330C
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758*>(__this + _offset);
 	DataPoint_1__ctor_mC0CFD0D752662831EA9EE63BACF63E7ACEB330C5(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 71916
+// Method Definition Index: 71920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_mA7896766A96897B5E8BA2A820604C00304E355B8_gshared (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758 ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6375,7 +6375,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_mA7896766A96897B5E8BA2A820604C003
 	_returnValue = DataPoint_1_CompareTo_mA7896766A96897B5E8BA2A820604C00304E355B8(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71917
+// Method Definition Index: 71921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_mC6417C246B68F8E1C9F7C89FD56D4A5FF4254A78_gshared (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, float ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6399,7 +6399,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_mC6417C246B68F8E1C9F7C89FD56D4A5F
 	_returnValue = DataPoint_1_CompareTo_mC6417C246B68F8E1C9F7C89FD56D4A5FF4254A78(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71918
+// Method Definition Index: 71922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DataPoint_1_ToString_mF2080FE187F37D1B1825B304BBDA34AADAD6CEED_gshared (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6438,7 +6438,7 @@ IL2CPP_EXTERN_C  String_t* DataPoint_1_ToString_mF2080FE187F37D1B1825B304BBDA34A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mF2E1A76797F08A1E4BB4EFF199CE558775EE5368_gshared (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6456,7 +6456,7 @@ IL2CPP_EXTERN_C  float DataPoint_1_get_Index_mF2E1A76797F08A1E4BB4EFF199CE558775
 	_returnValue = DataPoint_1_get_Index_mF2E1A76797F08A1E4BB4EFF199CE558775EE5368_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_mC560A6F8249C4C2A97DF06A8EA30A69DB8766173_gshared (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6473,7 +6473,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Index_mC560A6F8249C4C2A97DF06A8EA30A69DB87
 	_thisAdjusted = reinterpret_cast<DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761*>(__this + _offset);
 	DataPoint_1_set_Index_mC560A6F8249C4C2A97DF06A8EA30A69DB8766173_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DataPoint_1_get_Value_m88FF41FDF83D4F5D75EDC757E9F6B1D6CE843C03_gshared (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6491,7 +6491,7 @@ IL2CPP_EXTERN_C  float DataPoint_1_get_Value_m88FF41FDF83D4F5D75EDC757E9F6B1D6CE
 	_returnValue = DataPoint_1_get_Value_m88FF41FDF83D4F5D75EDC757E9F6B1D6CE843C03_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_m06380A41A2DB480A81EA391787B8D57D0919C27F_gshared (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6508,7 +6508,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Value_m06380A41A2DB480A81EA391787B8D57D091
 	_thisAdjusted = reinterpret_cast<DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761*>(__this + _offset);
 	DataPoint_1_set_Value_m06380A41A2DB480A81EA391787B8D57D0919C27F_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71915
+// Method Definition Index: 71919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1__ctor_mCA38E9BD6CD598255C365723B90C622215F6C748_gshared (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, float ___0_index, float ___1_value, const RuntimeMethod* method) 
 {
 	{
@@ -6529,7 +6529,7 @@ IL2CPP_EXTERN_C  void DataPoint_1__ctor_mCA38E9BD6CD598255C365723B90C622215F6C74
 	_thisAdjusted = reinterpret_cast<DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761*>(__this + _offset);
 	DataPoint_1__ctor_mCA38E9BD6CD598255C365723B90C622215F6C748(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 71916
+// Method Definition Index: 71920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_m17AC2177869CEA12781A572B01A9B0B920770E66_gshared (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761 ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6554,7 +6554,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_m17AC2177869CEA12781A572B01A9B0B9
 	_returnValue = DataPoint_1_CompareTo_m17AC2177869CEA12781A572B01A9B0B920770E66(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71917
+// Method Definition Index: 71921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_m76E481489DDFDAD373245C4AC14AFF25743DD06D_gshared (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, float ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6578,7 +6578,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_m76E481489DDFDAD373245C4AC14AFF25
 	_returnValue = DataPoint_1_CompareTo_m76E481489DDFDAD373245C4AC14AFF25743DD06D(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71918
+// Method Definition Index: 71922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DataPoint_1_ToString_m3E7A9A7B9DF50E0AD094EB9F83ED4F9D18777E6D_gshared (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6619,7 +6619,7 @@ IL2CPP_EXTERN_C  String_t* DataPoint_1_ToString_m3E7A9A7B9DF50E0AD094EB9F83ED4F9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mBE876AEF9F9299A03FBCB5BD5F50B53DDE1E4CFA_gshared (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6637,7 +6637,7 @@ IL2CPP_EXTERN_C  float DataPoint_1_get_Index_mBE876AEF9F9299A03FBCB5BD5F50B53DDE
 	_returnValue = DataPoint_1_get_Index_mBE876AEF9F9299A03FBCB5BD5F50B53DDE1E4CFA_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m6B6A8356F3F9B1F561E309D0E00F69054EBE3E65_gshared (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6654,7 +6654,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Index_m6B6A8356F3F9B1F561E309D0E00F69054EB
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71*>(__this + _offset);
 	DataPoint_1_set_Index_m6B6A8356F3F9B1F561E309D0E00F69054EBE3E65_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_get_Value_mA8C14149CC5708DF481EC379DF21DF2432C3352C_gshared (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TDataType_t32B1EAD517B9C3FD3E18378CB3CE629FCE3FC915 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 1));
@@ -6674,7 +6674,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_get_Value_mA8C14149CC5708DF481EC379DF21DF2432C
 	DataPoint_1_get_Value_mA8C14149CC5708DF481EC379DF21DF2432C3352C_inline(_thisAdjusted, il2cppRetVal, method);
 	return;
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mE7AB9D153CBE7AA214E60C3A0FA7969EA692BB97_gshared (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, Il2CppFullySharedGenericAny ___0_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TDataType_t32B1EAD517B9C3FD3E18378CB3CE629FCE3FC915 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 1));
@@ -6693,7 +6693,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Value_mE7AB9D153CBE7AA214E60C3A0FA7969EA69
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71*>(__this + _offset);
 	DataPoint_1_set_Value_mE7AB9D153CBE7AA214E60C3A0FA7969EA692BB97_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71915
+// Method Definition Index: 71919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1__ctor_m43F90795DB95692563380A92E6B061E105B2F404_gshared (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, float ___0_index, Il2CppFullySharedGenericAny ___1_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TDataType_t32B1EAD517B9C3FD3E18378CB3CE629FCE3FC915 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 1));
@@ -6716,7 +6716,7 @@ IL2CPP_EXTERN_C  void DataPoint_1__ctor_m43F90795DB95692563380A92E6B061E105B2F40
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71*>(__this + _offset);
 	DataPoint_1__ctor_m43F90795DB95692563380A92E6B061E105B2F404(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 71916
+// Method Definition Index: 71920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_m487A4FAA22937D843A2BBDB821731E977D22B514_gshared (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71 ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6741,7 +6741,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_m487A4FAA22937D843A2BBDB821731E97
 	_returnValue = DataPoint_1_CompareTo_m487A4FAA22937D843A2BBDB821731E977D22B514(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71917
+// Method Definition Index: 71921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_mD1D8D1DCC440AC7C60996BA11B436E18E42EA4B4_gshared (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, float ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6765,7 +6765,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_mD1D8D1DCC440AC7C60996BA11B436E18
 	_returnValue = DataPoint_1_CompareTo_mD1D8D1DCC440AC7C60996BA11B436E18E42EA4B4(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71918
+// Method Definition Index: 71922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DataPoint_1_ToString_m749D462FF1CB358DF3D5AAA97E8B267005BA3D64_gshared (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6806,7 +6806,7 @@ IL2CPP_EXTERN_C  String_t* DataPoint_1_ToString_m749D462FF1CB358DF3D5AAA97E8B267
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_m10BFC2C406D4D73F674A09C1A9E6D6CF0EAB2B9F_gshared (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6824,7 +6824,7 @@ IL2CPP_EXTERN_C  float DataPoint_1_get_Index_m10BFC2C406D4D73F674A09C1A9E6D6CF0E
 	_returnValue = DataPoint_1_get_Index_m10BFC2C406D4D73F674A09C1A9E6D6CF0EAB2B9F_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m8FB23F790F1CB7F02DB2452A83AD1339D35CA0CD_gshared (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6841,7 +6841,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Index_m8FB23F790F1CB7F02DB2452A83AD1339D35
 	_thisAdjusted = reinterpret_cast<DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1*>(__this + _offset);
 	DataPoint_1_set_Index_m8FB23F790F1CB7F02DB2452A83AD1339D35CA0CD_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t89D9A294E7A79BD81BFBDD18654508532958555E DataPoint_1_get_Value_mB27F6BBEAD9A026714F3385AF2A90D08E3714576_gshared (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6859,7 +6859,7 @@ IL2CPP_EXTERN_C  float4_t89D9A294E7A79BD81BFBDD18654508532958555E DataPoint_1_ge
 	_returnValue = DataPoint_1_get_Value_mB27F6BBEAD9A026714F3385AF2A90D08E3714576_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_m3C09DE772EECC3385AD008FF6CDE44C92ED4208A_gshared (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, float4_t89D9A294E7A79BD81BFBDD18654508532958555E ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6876,7 +6876,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Value_m3C09DE772EECC3385AD008FF6CDE44C92ED
 	_thisAdjusted = reinterpret_cast<DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1*>(__this + _offset);
 	DataPoint_1_set_Value_m3C09DE772EECC3385AD008FF6CDE44C92ED4208A_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71915
+// Method Definition Index: 71919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1__ctor_m467AFCF31ED262EBC90831A582AA6898D39038E2_gshared (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, float ___0_index, float4_t89D9A294E7A79BD81BFBDD18654508532958555E ___1_value, const RuntimeMethod* method) 
 {
 	{
@@ -6897,7 +6897,7 @@ IL2CPP_EXTERN_C  void DataPoint_1__ctor_m467AFCF31ED262EBC90831A582AA6898D39038E
 	_thisAdjusted = reinterpret_cast<DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1*>(__this + _offset);
 	DataPoint_1__ctor_m467AFCF31ED262EBC90831A582AA6898D39038E2(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 71916
+// Method Definition Index: 71920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_m5B5389AE57AE47950C51C3E4A9D454AFDA8AA838_gshared (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1 ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6922,7 +6922,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_m5B5389AE57AE47950C51C3E4A9D454AF
 	_returnValue = DataPoint_1_CompareTo_m5B5389AE57AE47950C51C3E4A9D454AFDA8AA838(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71917
+// Method Definition Index: 71921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_m8B5B75A7700B1B8E37AA31DAA40D0660B17FA910_gshared (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, float ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6946,7 +6946,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_m8B5B75A7700B1B8E37AA31DAA40D0660
 	_returnValue = DataPoint_1_CompareTo_m8B5B75A7700B1B8E37AA31DAA40D0660B17FA910(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71918
+// Method Definition Index: 71922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DataPoint_1_ToString_mB88C79D18214C43B42EE3FF502C37A1D384C31F5_gshared (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6987,7 +6987,7 @@ IL2CPP_EXTERN_C  String_t* DataPoint_1_ToString_mB88C79D18214C43B42EE3FF502C37A1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mCF131518F64BF2341644D7DB1F77492A5E473E9B_gshared (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7005,7 +7005,7 @@ IL2CPP_EXTERN_C  float DataPoint_1_get_Index_mCF131518F64BF2341644D7DB1F77492A5E
 	_returnValue = DataPoint_1_get_Index_mCF131518F64BF2341644D7DB1F77492A5E473E9B_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_mE1548BCA33B403E89ED1ADCD4283B02ED3CB48D7_gshared (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -7022,7 +7022,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Index_mE1548BCA33B403E89ED1ADCD4283B02ED3C
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9*>(__this + _offset);
 	DataPoint_1_set_Index_mE1548BCA33B403E89ED1ADCD4283B02ED3CB48D7_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_t3CE18CC7AAC6F3CABAD32CDB40CCB566C0D0AABC DataPoint_1_get_Value_m894EA3B5C21BC61B1B3127CD83945B59B1CCAE79_gshared (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7040,7 +7040,7 @@ IL2CPP_EXTERN_C  Item_t3CE18CC7AAC6F3CABAD32CDB40CCB566C0D0AABC DataPoint_1_get_
 	_returnValue = DataPoint_1_get_Value_m894EA3B5C21BC61B1B3127CD83945B59B1CCAE79_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mA2BB9BCD4D0032636C29B5F95EE42D67C4E3F548_gshared (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, Item_t3CE18CC7AAC6F3CABAD32CDB40CCB566C0D0AABC ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -7058,7 +7058,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Value_mA2BB9BCD4D0032636C29B5F95EE42D67C4E
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9*>(__this + _offset);
 	DataPoint_1_set_Value_mA2BB9BCD4D0032636C29B5F95EE42D67C4E3F548_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71915
+// Method Definition Index: 71919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1__ctor_mE91AFB66B62998785FF858F1DEA47770E9F6B080_gshared (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, float ___0_index, Item_t3CE18CC7AAC6F3CABAD32CDB40CCB566C0D0AABC ___1_value, const RuntimeMethod* method) 
 {
 	{
@@ -7080,7 +7080,7 @@ IL2CPP_EXTERN_C  void DataPoint_1__ctor_mE91AFB66B62998785FF858F1DEA47770E9F6B08
 	_thisAdjusted = reinterpret_cast<DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9*>(__this + _offset);
 	DataPoint_1__ctor_mE91AFB66B62998785FF858F1DEA47770E9F6B080(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 71916
+// Method Definition Index: 71920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_mC86349B79A40E0F7B382C9DD0C0977E01E43EBAD_gshared (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9 ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -7105,7 +7105,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_mC86349B79A40E0F7B382C9DD0C0977E0
 	_returnValue = DataPoint_1_CompareTo_mC86349B79A40E0F7B382C9DD0C0977E01E43EBAD(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71917
+// Method Definition Index: 71921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_m4543A7642E655C06265D4A53145272D5ACB4FAF1_gshared (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, float ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -7129,7 +7129,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_m4543A7642E655C06265D4A53145272D5
 	_returnValue = DataPoint_1_CompareTo_m4543A7642E655C06265D4A53145272D5ACB4FAF1(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71918
+// Method Definition Index: 71922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DataPoint_1_ToString_m972C249F60ED1080781C134D1AA28A44906C4AEE_gshared (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7170,7 +7170,7 @@ IL2CPP_EXTERN_C  String_t* DataPoint_1_ToString_m972C249F60ED1080781C134D1AA28A4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mC1C451BC8DEF2BC801A94589D45B6B669B5EEBFF_gshared (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7188,7 +7188,7 @@ IL2CPP_EXTERN_C  float DataPoint_1_get_Index_mC1C451BC8DEF2BC801A94589D45B6B669B
 	_returnValue = DataPoint_1_get_Index_mC1C451BC8DEF2BC801A94589D45B6B669B5EEBFF_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m0339207211DB797F92ED7A2AEA0A8A3B5807CE1D_gshared (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -7205,7 +7205,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Index_m0339207211DB797F92ED7A2AEA0A8A3B580
 	_thisAdjusted = reinterpret_cast<DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371*>(__this + _offset);
 	DataPoint_1_set_Index_m0339207211DB797F92ED7A2AEA0A8A3B5807CE1D_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RollData_tF7BFF13E2EE8B9622086036A924851E9C5FDC96C DataPoint_1_get_Value_m7A0CF9C49E2D87B4BC690DEE3238DDEA0EF8853F_gshared (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7223,7 +7223,7 @@ IL2CPP_EXTERN_C  RollData_tF7BFF13E2EE8B9622086036A924851E9C5FDC96C DataPoint_1_
 	_returnValue = DataPoint_1_get_Value_m7A0CF9C49E2D87B4BC690DEE3238DDEA0EF8853F_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_m6AC03C62631AF3264A41330160CC3B8552D263AD_gshared (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, RollData_tF7BFF13E2EE8B9622086036A924851E9C5FDC96C ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -7240,7 +7240,7 @@ IL2CPP_EXTERN_C  void DataPoint_1_set_Value_m6AC03C62631AF3264A41330160CC3B8552D
 	_thisAdjusted = reinterpret_cast<DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371*>(__this + _offset);
 	DataPoint_1_set_Value_m6AC03C62631AF3264A41330160CC3B8552D263AD_inline(_thisAdjusted, ___0_value, method);
 }
-// Method Definition Index: 71915
+// Method Definition Index: 71919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataPoint_1__ctor_mDFB8907301C0782B01AAF24BBA416C73F6391DD5_gshared (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, float ___0_index, RollData_tF7BFF13E2EE8B9622086036A924851E9C5FDC96C ___1_value, const RuntimeMethod* method) 
 {
 	{
@@ -7261,7 +7261,7 @@ IL2CPP_EXTERN_C  void DataPoint_1__ctor_mDFB8907301C0782B01AAF24BBA416C73F6391DD
 	_thisAdjusted = reinterpret_cast<DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371*>(__this + _offset);
 	DataPoint_1__ctor_mDFB8907301C0782B01AAF24BBA416C73F6391DD5(_thisAdjusted, ___0_index, ___1_value, method);
 }
-// Method Definition Index: 71916
+// Method Definition Index: 71920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_m0F2A8BD52AB90F8344479656302073E6ACBC300E_gshared (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371 ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -7286,7 +7286,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_m0F2A8BD52AB90F8344479656302073E6
 	_returnValue = DataPoint_1_CompareTo_m0F2A8BD52AB90F8344479656302073E6ACBC300E(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71917
+// Method Definition Index: 71921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DataPoint_1_CompareTo_mAF3ABBBEDAC76D55B354D3A7DA3DEC168983C63E_gshared (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, float ___0_other, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -7310,7 +7310,7 @@ IL2CPP_EXTERN_C  int32_t DataPoint_1_CompareTo_mAF3ABBBEDAC76D55B354D3A7DA3DEC16
 	_returnValue = DataPoint_1_CompareTo_mAF3ABBBEDAC76D55B354D3A7DA3DEC168983C63E(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 71918
+// Method Definition Index: 71922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DataPoint_1_ToString_mC2CFDA8945FEDD08B2C95B2087C758F5B95CC9BD_gshared (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13204,7 +13204,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugUIHandlerField_1__ctor_mF4F61BF5986
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 61066
+// Method Definition Index: 61070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DefaultComparer_1_Compare_m2B69906CEFD90B0F959BCBA26240427D5E34E237_gshared (DefaultComparer_1_tC1A019F89436303DBF74FE9A5AEBA7CCBE80F4A8* __this, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_x, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -13232,7 +13232,7 @@ IL2CPP_EXTERN_C  int32_t DefaultComparer_1_Compare_m2B69906CEFD90B0F959BCBA26240
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 61066
+// Method Definition Index: 61070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DefaultComparer_1_Compare_mFC06C4A12E61CBB1E919D96EAA1B14B36829682A_gshared (DefaultComparer_1_t3EB163AA9F21E455B84313C720D026D0E1D76AC6* __this, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___0_x, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___1_y, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13267,7 +13267,7 @@ IL2CPP_EXTERN_C  int32_t DefaultComparer_1_Compare_mFC06C4A12E61CBB1E919D96EAA1B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 61066
+// Method Definition Index: 61070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DefaultComparer_1_Compare_m394F7F49471D14333A96E4D1609FF38B351FC316_gshared (DefaultComparer_1_t612242F4555E59390215CE9BFA23C8ECB894D939* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -13323,7 +13323,7 @@ IL2CPP_EXTERN_C  int32_t DefaultComparer_1_Compare_m3722E498D85F5CAF5E4A54CF0A07
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 61066
+// Method Definition Index: 61070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DefaultComparer_1_Compare_m3D3D830C6ED5074DBB34AE5D0FD965358815B855_gshared (DefaultComparer_1_t1267744F40E78AC60B232E07670884E601399EA1* __this, uint32_t ___0_x, uint32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -13382,7 +13382,7 @@ IL2CPP_EXTERN_C  int32_t DefaultComparer_1_Compare_m3C39DFBA939D1551D932F121F11C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 61066
+// Method Definition Index: 61070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DefaultComparer_1_Compare_m9AFDE98A831C5D34362AB4315E7367A344D13863_gshared (DefaultComparer_1_t0F39973C3E447023E3D3182C6710202AA34073E9* __this, Il2CppFullySharedGenericAny ___0_x, Il2CppFullySharedGenericAny ___1_y, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t575A15A58669A37242DC151F62F2FB44F3F049C8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 0));
@@ -13599,7 +13599,7 @@ void DefaultInitializer_Invoke_m0939272E92B007EA72061AED172685D6D00DABF5_OpenSta
 	typedef void (*FunctionPointerType) (AxisDescriptor_t02435D5ED1137DE2418332083EF93872D045D46D*, Controller_t528808975F58895807D71F9CE45BBBECB31E9F5E*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_axis, ___1_controller, method);
 }
-// Method Definition Index: 55697
+// Method Definition Index: 55701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultInitializer__ctor_m332CC12AE887D40A29B495CAC68CB5C49A78DB4A_gshared (DefaultInitializer_t32863A57B1C4CD9319A97FF4E0D880DD11357574* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13637,14 +13637,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultInitializer__ctor_m332CC12AE887D4
 	}
 	__this->___extra_arg = (intptr_t)&DefaultInitializer_Invoke_m0939272E92B007EA72061AED172685D6D00DABF5_Multicast;
 }
-// Method Definition Index: 55698
+// Method Definition Index: 55702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultInitializer_Invoke_m0939272E92B007EA72061AED172685D6D00DABF5_gshared (DefaultInitializer_t32863A57B1C4CD9319A97FF4E0D880DD11357574* __this, AxisDescriptor_t02435D5ED1137DE2418332083EF93872D045D46D* ___0_axis, Controller_t528808975F58895807D71F9CE45BBBECB31E9F5E* ___1_controller, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, AxisDescriptor_t02435D5ED1137DE2418332083EF93872D045D46D*, Controller_t528808975F58895807D71F9CE45BBBECB31E9F5E*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_axis, ___1_controller, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 55699
+// Method Definition Index: 55703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DefaultInitializer_BeginInvoke_mB4BA9CF7D00B5EABCB1FBD1C5099BFBD12E49672_gshared (DefaultInitializer_t32863A57B1C4CD9319A97FF4E0D880DD11357574* __this, AxisDescriptor_t02435D5ED1137DE2418332083EF93872D045D46D* ___0_axis, Controller_t528808975F58895807D71F9CE45BBBECB31E9F5E* ___1_controller, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13659,7 +13659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DefaultInitializer_BeginInvoke
 	__d_args[1] = ___1_controller;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 55700
+// Method Definition Index: 55704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultInitializer_EndInvoke_mCC0F49803F805DDA69AF0FC5347644FD8A53A597_gshared (DefaultInitializer_t32863A57B1C4CD9319A97FF4E0D880DD11357574* __this, AxisDescriptor_t02435D5ED1137DE2418332083EF93872D045D46D* ___0_axis, RuntimeObject* ___1_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13695,7 +13695,7 @@ void DefaultInitializer_Invoke_m1F2FAAF5A7C94566B96B2247AB108E72D9FC9873_OpenSta
 	typedef void (*FunctionPointerType) (AxisDescriptor_t02435D5ED1137DE2418332083EF93872D045D46D*, Controller_t8F5FDE999371005951ED5678CF14B2B7AEAEF673*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_axis, ___1_controller, method);
 }
-// Method Definition Index: 55697
+// Method Definition Index: 55701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultInitializer__ctor_m9BC880444BBF90E96492D2231CAE2F23CAFC071F_gshared (DefaultInitializer_t8593FF11D66884C41F590C0D6EB99CD8AFB30C04* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13733,14 +13733,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultInitializer__ctor_m9BC880444BBF90
 	}
 	__this->___extra_arg = (intptr_t)&DefaultInitializer_Invoke_m1F2FAAF5A7C94566B96B2247AB108E72D9FC9873_Multicast;
 }
-// Method Definition Index: 55698
+// Method Definition Index: 55702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultInitializer_Invoke_m1F2FAAF5A7C94566B96B2247AB108E72D9FC9873_gshared (DefaultInitializer_t8593FF11D66884C41F590C0D6EB99CD8AFB30C04* __this, AxisDescriptor_t02435D5ED1137DE2418332083EF93872D045D46D* ___0_axis, Controller_t8F5FDE999371005951ED5678CF14B2B7AEAEF673* ___1_controller, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, AxisDescriptor_t02435D5ED1137DE2418332083EF93872D045D46D*, Controller_t8F5FDE999371005951ED5678CF14B2B7AEAEF673*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_axis, ___1_controller, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 55699
+// Method Definition Index: 55703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DefaultInitializer_BeginInvoke_mF9167CC608380520DCA3B2E24D93892239BA3D1B_gshared (DefaultInitializer_t8593FF11D66884C41F590C0D6EB99CD8AFB30C04* __this, AxisDescriptor_t02435D5ED1137DE2418332083EF93872D045D46D* ___0_axis, Controller_t8F5FDE999371005951ED5678CF14B2B7AEAEF673* ___1_controller, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13755,7 +13755,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DefaultInitializer_BeginInvoke
 	__d_args[1] = ___1_controller;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 55700
+// Method Definition Index: 55704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultInitializer_EndInvoke_mF75DC2997ECC467EFF34BB9F0198EFB386984BA4_gshared (DefaultInitializer_t8593FF11D66884C41F590C0D6EB99CD8AFB30C04* __this, AxisDescriptor_t02435D5ED1137DE2418332083EF93872D045D46D* ___0_axis, RuntimeObject* ___1_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15184,7 +15184,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultTreeViewController_1_U3CSetRootIt
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76257
+// Method Definition Index: 76261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DelegateProperty_2_get_Name_mEED824A0D241861F8FC2831C7A27631DDE0459B0_gshared (DelegateProperty_2_t01193E1768A8EAF3454CBFF6D25951EB24A714D4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15193,7 +15193,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DelegateProperty_2_get_Name_mEED824
 		return L_0;
 	}
 }
-// Method Definition Index: 76258
+// Method Definition Index: 76262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DelegateProperty_2_get_IsReadOnly_mD522F1948CF2E8AF2F7786EE2030F227C9286545_gshared (DelegateProperty_2_t01193E1768A8EAF3454CBFF6D25951EB24A714D4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15202,7 +15202,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DelegateProperty_2_get_IsReadOnly_mD522F
 		return (bool)((((RuntimeObject*)(PropertySetter_2_t797AB5E970C439127F7C26A99ECABAEB82F8DDDA*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 	}
 }
-// Method Definition Index: 76259
+// Method Definition Index: 76263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DelegateProperty_2__ctor_mCC0F3ACE346BA3B05952715FFDB8B276B2F0B6FA_gshared (DelegateProperty_2_t01193E1768A8EAF3454CBFF6D25951EB24A714D4* __this, String_t* ___0_name, PropertyGetter_2_tD8230F45A3604AE20647869510A7F5AB8FD35963* ___1_getter, PropertySetter_2_t797AB5E970C439127F7C26A99ECABAEB82F8DDDA* ___2_setter, const RuntimeMethod* method) 
 {
 	PropertyGetter_2_tD8230F45A3604AE20647869510A7F5AB8FD35963* G_B2_0 = NULL;
@@ -15247,7 +15247,7 @@ IL_0020:
 		return;
 	}
 }
-// Method Definition Index: 76260
+// Method Definition Index: 76264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DelegateProperty_2_GetValue_mE40B88CF84908429BD6DD401955A242745C708D2_gshared (DelegateProperty_2_t01193E1768A8EAF3454CBFF6D25951EB24A714D4* __this, Il2CppFullySharedGenericAny* ___0_container, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TValue_t987955C6D2FF8BE32FB47E71809652F2E2793DBC = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 7));
@@ -15273,7 +15273,7 @@ IL_0010:
 		return;
 	}
 }
-// Method Definition Index: 76261
+// Method Definition Index: 76265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DelegateProperty_2_SetValue_m97C1CB1264A355CD345C8C2F4E32A6064599C223_gshared (DelegateProperty_2_t01193E1768A8EAF3454CBFF6D25951EB24A714D4* __this, Il2CppFullySharedGenericAny* ___0_container, Il2CppFullySharedGenericAny ___1_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TValue_t987955C6D2FF8BE32FB47E71809652F2E2793DBC = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 7));
@@ -15318,7 +15318,7 @@ IL_0017:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 74530
+// Method Definition Index: 74534
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dict_1__ctor_m69C371F63872D7079B6B20E986696119EF2CFD56_gshared (Dict_1_t6D3DFA3B5AD4D67558C9212DEA0404B549BAC6A1* __this, LessOrEqual_tC409471C99F6357033AE8621D376035C801D54B4* ___0_leq, const RuntimeMethod* method) 
 {
 	{
@@ -15353,7 +15353,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dict_1__ctor_m69C371F63872D7079B6B20E986
 		return;
 	}
 }
-// Method Definition Index: 74531
+// Method Definition Index: 74535
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Node_t5499C13260FF84982E6561B8463070184BA0D695* Dict_1_Insert_m3778BF509F71711706BBA3A80B910AC92C51D2B9_gshared (Dict_1_t6D3DFA3B5AD4D67558C9212DEA0404B549BAC6A1* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) 
 {
 	{
@@ -15365,7 +15365,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Node_t5499C13260FF84982E6561B8463070184BA0D69
 		return L_2;
 	}
 }
-// Method Definition Index: 74532
+// Method Definition Index: 74536
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Node_t5499C13260FF84982E6561B8463070184BA0D695* Dict_1_InsertBefore_mA7089829AF21A81C08328223A351E1D1B55C52DA_gshared (Dict_1_t6D3DFA3B5AD4D67558C9212DEA0404B549BAC6A1* __this, Node_t5499C13260FF84982E6561B8463070184BA0D695* ___0_node, RuntimeObject* ___1_key, const RuntimeMethod* method) 
 {
 	Node_t5499C13260FF84982E6561B8463070184BA0D695* V_0 = NULL;
@@ -15445,7 +15445,7 @@ IL_0029:
 		return L_22;
 	}
 }
-// Method Definition Index: 74533
+// Method Definition Index: 74537
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Node_t5499C13260FF84982E6561B8463070184BA0D695* Dict_1_Find_m32716C60DA8E1186DF1E697C0EFF18C3FB3A894B_gshared (Dict_1_t6D3DFA3B5AD4D67558C9212DEA0404B549BAC6A1* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) 
 {
 	Node_t5499C13260FF84982E6561B8463070184BA0D695* V_0 = NULL;
@@ -15493,7 +15493,7 @@ IL_002f:
 		return L_10;
 	}
 }
-// Method Definition Index: 74534
+// Method Definition Index: 74538
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Node_t5499C13260FF84982E6561B8463070184BA0D695* Dict_1_Min_m192FC1C1B89DB1E2C062D255EA49B3C14707E4FE_gshared (Dict_1_t6D3DFA3B5AD4D67558C9212DEA0404B549BAC6A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15504,7 +15504,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Node_t5499C13260FF84982E6561B8463070184BA0D69
 		return L_1;
 	}
 }
-// Method Definition Index: 74535
+// Method Definition Index: 74539
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dict_1_Remove_m3770B678DF9DF8E6F74FBC722306E6AC1642E918_gshared (Dict_1_t6D3DFA3B5AD4D67558C9212DEA0404B549BAC6A1* __this, Node_t5499C13260FF84982E6561B8463070184BA0D695* ___0_node, const RuntimeMethod* method) 
 {
 	{
@@ -16051,7 +16051,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryPool_2__cctor_mDA7E85399F499BF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76368
+// Method Definition Index: 76372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryPropertyBag_2_get_InstantiationKind_m641573CD1323CD15A7F099323BA1B2546F063182_gshared (DictionaryPropertyBag_2_tB597C417CF7505B25BF7B87BA095BDE4F999B934* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16059,7 +16059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DictionaryPropertyBag_2_get_Instantia
 		return (int32_t)(1);
 	}
 }
-// Method Definition Index: 76369
+// Method Definition Index: 76373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E* DictionaryPropertyBag_2_Instantiate_m7778199CDF045586687AB5A9F377D8FB3786C1E0_gshared (DictionaryPropertyBag_2_tB597C417CF7505B25BF7B87BA095BDE4F999B934* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16069,7 +16069,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA84
 		return L_0;
 	}
 }
-// Method Definition Index: 76370
+// Method Definition Index: 76374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DictionaryPropertyBag_2__ctor_m8FC636BBC54135160381FA25CF825CCC925E5E33_gshared (DictionaryPropertyBag_2_tB597C417CF7505B25BF7B87BA095BDE4F999B934* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -27862,7 +27862,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CustomStyleProperty_1_set_na
 		return;
 	}
 }
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_m2C311E99E35DC3156700A4D2CD11B4747FB45F53_gshared_inline (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27871,7 +27871,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_m2C31
 		return L_0;
 	}
 }
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_m3AD1B6D2FD2BBFDD466B776930B3FDFD345D5250_gshared_inline (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27880,7 +27880,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_m3AD1
 		return L_0;
 	}
 }
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mF2E1A76797F08A1E4BB4EFF199CE558775EE5368_gshared_inline (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27889,7 +27889,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mF2E1
 		return L_0;
 	}
 }
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_m10BFC2C406D4D73F674A09C1A9E6D6CF0EAB2B9F_gshared_inline (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27898,7 +27898,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_m10BF
 		return L_0;
 	}
 }
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mCF131518F64BF2341644D7DB1F77492A5E473E9B_gshared_inline (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27907,7 +27907,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mCF13
 		return L_0;
 	}
 }
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mC1C451BC8DEF2BC801A94589D45B6B669B5EEBFF_gshared_inline (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27916,7 +27916,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mC1C4
 		return L_0;
 	}
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_mEA321B65777E20A623EA7384FD482CF8F09FF2A1_gshared_inline (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27926,7 +27926,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_mEA321
 		return;
 	}
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t DataPoint_1_get_Value_mFCF84A1BF31D7E1D4AF92968BD667C2DA8FDDD50_gshared_inline (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27935,7 +27935,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t DataPoint_1_get_Value_mFC
 		return L_0;
 	}
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mE06FE9DCB50D9768ECE69BAC26878C77F05010C1_gshared_inline (DataPoint_1_tC38A0A55D491338BA0D06FDD08D22F84E99773CE* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27945,7 +27945,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mE06FE
 		return;
 	}
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m7A8854E12B99853B3CD30707D680E9A9D9B91DA1_gshared_inline (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27955,7 +27955,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m7A885
 		return;
 	}
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* DataPoint_1_get_Value_m5155787FFF2864B209766B3053CFE041B8479E51_gshared_inline (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27964,7 +27964,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* DataPoint_1_get_Va
 		return L_0;
 	}
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mCCAA84C4024E3F9C35BC2987BEBAB69AD301982C_gshared_inline (DataPoint_1_tD1BFCB1B6A9F7919FCA0852C613D2B338AE88758* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27975,7 +27975,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mCCAA8
 		return;
 	}
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_mC560A6F8249C4C2A97DF06A8EA30A69DB8766173_gshared_inline (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27985,7 +27985,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_mC560A
 		return;
 	}
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Value_m88FF41FDF83D4F5D75EDC757E9F6B1D6CE843C03_gshared_inline (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27994,7 +27994,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Value_m88FF
 		return L_0;
 	}
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_m06380A41A2DB480A81EA391787B8D57D0919C27F_gshared_inline (DataPoint_1_t6B7B80D91DA21439876F6D0784049FBEDDB60761* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -28004,7 +28004,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_m06380
 		return;
 	}
 }
-// Method Definition Index: 71911
+// Method Definition Index: 71915
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mBE876AEF9F9299A03FBCB5BD5F50B53DDE1E4CFA_gshared_inline (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28013,7 +28013,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float DataPoint_1_get_Index_mBE87
 		return L_0;
 	}
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m6B6A8356F3F9B1F561E309D0E00F69054EBE3E65_gshared_inline (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -28023,7 +28023,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m6B6A8
 		return;
 	}
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_get_Value_mA8C14149CC5708DF481EC379DF21DF2432C3352C_gshared_inline (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TDataType_t32B1EAD517B9C3FD3E18378CB3CE629FCE3FC915 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 1));
@@ -28035,7 +28035,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_get_Value_mA8C14
 		return;
 	}
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mE7AB9D153CBE7AA214E60C3A0FA7969EA692BB97_gshared_inline (DataPoint_1_tB4B57FF5C045044B0B4FC8A968B685C6E30D9B71* __this, Il2CppFullySharedGenericAny ___0_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TDataType_t32B1EAD517B9C3FD3E18378CB3CE629FCE3FC915 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 1));
@@ -28047,7 +28047,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mE7AB9
 		return;
 	}
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m8FB23F790F1CB7F02DB2452A83AD1339D35CA0CD_gshared_inline (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -28057,7 +28057,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m8FB23
 		return;
 	}
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t89D9A294E7A79BD81BFBDD18654508532958555E DataPoint_1_get_Value_mB27F6BBEAD9A026714F3385AF2A90D08E3714576_gshared_inline (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28066,7 +28066,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t89D9A294E7A79BD81BFBDD186
 		return L_0;
 	}
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_m3C09DE772EECC3385AD008FF6CDE44C92ED4208A_gshared_inline (DataPoint_1_t3259A8738D178774B1BF86D6B638F3A10EEC06F1* __this, float4_t89D9A294E7A79BD81BFBDD18654508532958555E ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -28076,7 +28076,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_m3C09D
 		return;
 	}
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_mE1548BCA33B403E89ED1ADCD4283B02ED3CB48D7_gshared_inline (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -28086,7 +28086,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_mE1548
 		return;
 	}
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Item_t3CE18CC7AAC6F3CABAD32CDB40CCB566C0D0AABC DataPoint_1_get_Value_m894EA3B5C21BC61B1B3127CD83945B59B1CCAE79_gshared_inline (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28095,7 +28095,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Item_t3CE18CC7AAC6F3CABAD32CDB40C
 		return L_0;
 	}
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mA2BB9BCD4D0032636C29B5F95EE42D67C4E3F548_gshared_inline (DataPoint_1_tE5CFE6BAD59DB571915389ADF6A216CC96F8F9B9* __this, Item_t3CE18CC7AAC6F3CABAD32CDB40CCB566C0D0AABC ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -28106,7 +28106,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_mA2BB9
 		return;
 	}
 }
-// Method Definition Index: 71912
+// Method Definition Index: 71916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m0339207211DB797F92ED7A2AEA0A8A3B5807CE1D_gshared_inline (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -28116,7 +28116,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Index_m03392
 		return;
 	}
 }
-// Method Definition Index: 71913
+// Method Definition Index: 71917
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RollData_tF7BFF13E2EE8B9622086036A924851E9C5FDC96C DataPoint_1_get_Value_m7A0CF9C49E2D87B4BC690DEE3238DDEA0EF8853F_gshared_inline (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28125,7 +28125,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RollData_tF7BFF13E2EE8B9622086036
 		return L_0;
 	}
 }
-// Method Definition Index: 71914
+// Method Definition Index: 71918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataPoint_1_set_Value_m6AC03C62631AF3264A41330160CC3B8552D263AD_gshared_inline (DataPoint_1_t4700A0044591D79EB7F027F9D797B4F2C2220371* __this, RollData_tF7BFF13E2EE8B9622086036A924851E9C5FDC96C ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -28173,7 +28173,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DataSet_1_set_disposed_m4C7C
 		return;
 	}
 }
-// Method Definition Index: 80819
+// Method Definition Index: 80823
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m139A176CD271A0532D75BE08DA7831C8C45CE28F_gshared_inline (Enumerator_t72556E98D7DDBE118A973D782D523D15A96461C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -28237,7 +28237,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Enumerator_get_Current_mB
 		return L_0;
 	}
 }
-// Method Definition Index: 74541
+// Method Definition Index: 74545
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool LessOrEqual_Invoke_mF22E8E76B8F59384AE41C2EB5BAEBB6466531DA1_gshared_inline (LessOrEqual_tC409471C99F6357033AE8621D376035C801D54B4* __this, RuntimeObject* ___0_lhs, RuntimeObject* ___1_rhs, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
