@@ -15,6 +15,7 @@ MonoBehaviour:
   levelName: Game Streaming
   music: {fileID: 8300000, guid: c8b94cb43212cb24193dc457ac7e2ed1, type: 3}
   midiFileName: monume-game-streaming-636275_auto.mid
+  musicGain: 0.6
   forcedTrackIndex: -1
   timeOffset: 0
   extraSongs:

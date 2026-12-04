@@ -44,6 +44,8 @@ public class LevelManager : MonoBehaviour
         {
             // Luyện tập: đúng bài đã chọn ở bảng PRACTICE
             LevelData chosen = PracticeSettings.Active ? currentLevel.PickSong(PracticeSettings.SelectedMidi) : null;
+            if (chosen != null && PracticeSettings.Difficulty == PracticeDifficulty.Hard)
+                chosen = chosen.HardCopy();
             currentLevel = chosen != null ? chosen : currentLevel.PickRandomSong();
         }
         CurrentSongName = currentLevel.CurrentSongName;
@@ -57,6 +59,8 @@ public class LevelManager : MonoBehaviour
         if (currentLevel.music != null)
         {
             audioSource.clip = currentLevel.music;
+            // Bài thu to hơn thì giảm lại (chạy trước AudioVolume nên vẫn theo thanh trượt âm lượng)
+            if (currentLevel.musicGain > 0f) audioSource.volume *= currentLevel.musicGain;
             // audioSource.Play();
         }
         else

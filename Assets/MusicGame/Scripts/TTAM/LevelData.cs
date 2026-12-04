@@ -17,6 +17,8 @@ public class SongVariant
     public float timeOffset = 0f;
     [Tooltip("0 = dùng của màn. >0 = khoảng cách tối thiểu giữa 2 nốt (giây)")]
     public float minNoteDistanceOverride = 0f;
+    [Tooltip("Cân âm lượng giữa các bài (nhân với âm lượng trong scene). 0 = 1 = giữ nguyên")]
+    [Range(0f, 1f)] public float musicGain = 1f;
 }
 
 [CreateAssetMenu(fileName = "LevelData", menuName = "Rhythm/Level Data")]
@@ -30,6 +32,9 @@ public class LevelData : ScriptableObject
 
     [Header("MIDI")]
     public string midiFileName;
+
+    [Tooltip("Cân âm lượng giữa các bài (nhân với âm lượng trong scene). 0 = 1 = giữ nguyên")]
+    [Range(0f, 1f)] public float musicGain = 1f;
 
     [Tooltip("-1 = tự chọn track giai điệu. Số >= 0 = ép dùng track đó (xem Console)")]
     public int forcedTrackIndex = -1;
@@ -88,6 +93,23 @@ public class LevelData : ScriptableObject
     }
 
     /// <summary>
+    /// Bản sao dùng chart dày nốt cho Practice Hard: "xxx_auto.mid" -> "xxx_auto_hard.mid".
+    /// Bài không theo tên này -> giữ chart gốc.
+    /// </summary>
+    public LevelData HardCopy()
+    {
+        const string suffix = "_auto.mid";
+        if (string.IsNullOrEmpty(midiFileName) || !midiFileName.EndsWith(suffix)) return this;
+
+        LevelData copy = Instantiate(this);
+        copy.name = name;
+        copy.levelName = CurrentSongName;
+        copy.midiFileName = midiFileName.Substring(0, midiFileName.Length - suffix.Length) + "_auto_hard.mid";
+        copy.minNoteDistanceOverride = 0.2f;      // không lọc bớt nốt móc đơn (0.26-0.30 s)
+        return copy;
+    }
+
+    /// <summary>
     /// Bốc ngẫu nhiên 1 bài. Không có bài thay thế -> trả về chính asset này.
     /// Có -> trả về bản sao tạm (không sửa asset gốc) đã thay nhạc + MIDI.
     /// </summary>
@@ -122,6 +144,7 @@ public class LevelData : ScriptableObject
         copy.levelName = song.songName;
         copy.music = song.music;
         copy.midiFileName = song.midiFileName;
+        copy.musicGain = song.musicGain;
         copy.forcedTrackIndex = song.forcedTrackIndex;
         copy.timeOffset = song.timeOffset;
         if (song.minNoteDistanceOverride > 0f)

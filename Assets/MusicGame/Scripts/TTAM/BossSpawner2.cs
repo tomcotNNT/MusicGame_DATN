@@ -21,6 +21,9 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
     [SerializeField] private bool itemsByBossPhase = true;
     [SerializeField] private List<GameObject> phase2Prefabs = new List<GameObject>();
     [SerializeField] private List<GameObject> phase3Prefabs = new List<GameObject>();
+    [Tooltip("Vật phẩm chưa tới giai đoạn vẫn xuất hiện thưa (0 = không ra, 3 = thường như loại đã mở)")]
+    [SerializeField, Range(0, 3)] private int lockedWeight = 1;
+    private const int UnlockedWeight = 3;
     private GameObject lastPrefab;
     [SerializeField] private ComboSystem comboSystem;
 
@@ -65,7 +68,7 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
     [Tooltip("Xuất phát ngoài mép màn hình bao xa (đơn vị thế giới)")]
     [SerializeField] private float edgeMargin = 0.8f;
     [Tooltip("Xuất phát cao hơn vạch đánh bao nhiêu (bay chéo xuống)")]
-    [SerializeField] private float edgeHeight = 1.2f;
+    [SerializeField] private float entryHeight = 4.2f;   // cao hơn nút làn -> đường bay không bị nút che
     [Tooltip("Phân thân boss đứng cách mép màn hình vào trong bao xa (đơn vị thế giới)")]
     [SerializeField] private float cloneInsideEdge = 1.6f;
 
@@ -116,6 +119,9 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
     [Header("Kết thúc bài")]
     [Tooltip("Bài kết thúc tại nốt cuối + đuôi (nhạc nhỏ dần), không chờ hết file nhạc")]
     [SerializeField] private SongEnding songEnding = new SongEnding();
+
+    [Tooltip("Hạ boss xong thì kết thúc bài sau bao nhiêu giây (0 = chạy tới hết bài)")]
+    [SerializeField, Min(0f)] private float endAfterDefeat = 4f;
 
     /// <summary>Mốc kết thúc bài (giây) - thanh thời gian chạy theo mốc này.</summary>
     public float SongEndTime => songEnding.EndTime;
@@ -178,6 +184,7 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
 
         nextEventIndex = 0;
         songEnded = false;
+        spawnedCount = 0;
         defeatHandled = false;
 
         lastSpawnTimeOnLane[0] = -999f;
@@ -484,7 +491,11 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
         Transform hitPoint = isLeft ? hitPointLeft : hitPointRight;
         Vector3 edge = EdgeStart(isLeft, hitPoint);
         float inward = edgeMargin + cloneInsideEdge;
-        Vector3 stand = new Vector3(edge.x + (isLeft ? inward : -inward), boss.transform.position.y, boss.transform.position.z);
+        // Không đứng xa hơn điểm A/B của boss (tránh bị nút làn / mép màn hình che)
+        float standX = edge.x + (isLeft ? inward : -inward);
+        float pointX = boss.PointX(isLeft);
+        standX = isLeft ? Mathf.Max(standX, pointX) : Mathf.Min(standX, pointX);
+        Vector3 stand = new Vector3(standX, boss.transform.position.y, boss.transform.position.z);
         boss.SummonCloneAt(stand, isLeft, castDelay);
         return edge;
     }
@@ -498,7 +509,28 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
 
         float halfWidth = cam.orthographicSize * cam.aspect;
         float x = cam.transform.position.x + (isLeft ? -1f : 1f) * (halfWidth + edgeMargin);
-        return new Vector3(x, hitPoint.position.y + edgeHeight, hitPoint.position.z);
+        return new Vector3(x, hitPoint.position.y + entryHeight, hitPoint.position.z);
+    }
+
+    [Header("Vật phẩm đặc biệt (ảnh ở Resources/Man2Art)")]
+    [Tooltip("Cứ bao nhiêu nốt thì ra 1 thánh giá (trúng = dập 1 nến). 0 = tắt")]
+    [SerializeField, Min(0)] private int crossEvery = 17;
+    private int spawnedCount;
+
+    /// <summary>Vừa thả vật phẩm đặc biệt.</summary>
+    public event Action<EnemyMan2.SpecialKind> SpecialSpawned;
+
+    private void TrySpecial(EnemyMan2 movement)
+    {
+        spawnedCount++;
+        Man2Art art = Man2Art.Load();
+        if (art == null) return;
+
+        if (crossEvery > 0 && art.holyCross != null && spawnedCount % crossEvery == 0)
+            movement.SetSpecial(EnemyMan2.SpecialKind.HolyCross, art.holyCross);
+
+        if (movement.Special != EnemyMan2.SpecialKind.None)
+            SpecialSpawned?.Invoke(movement.Special);
     }
 
     private bool SpawnEnemy(int lane, float hitTime, float spawnTime) =>
@@ -563,6 +595,9 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
             () => SongTime
         );
 
+        movement.SetStyle(prefab.name, midiReader.Bpm);
+        TrySpecial(movement);
+
         rhythm.Initialize(
             new float[] { hitTime },
             isLeft,
@@ -571,6 +606,7 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
 
         // Trúng / trượt do spawner báo cho ComboSystem -> enemy không báo nữa (tránh cộng 2 lần)
         rhythm.ReportToCombo = false;
+        rhythm.DestroyOnComplete = false;   // EnemyMan2.MarkHit tự huỷ sau khi chạy Burst
 
         activeEnemies.Add(new ActiveEnemy
         {
@@ -614,14 +650,14 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
 
                 if (comboSystem != null)
                     comboSystem.MissNote();
-                    boss.OnPlayerMiss();
+                boss.OnPlayerMiss();
 
                 // Cho cơ chế màn (ví dụ quái phát nổ ở Màn 4) biết vị trí bị bỏ lỡ
                 RhythmEvents.RaiseNoteMissed(e.rhythm.transform.position, e.rhythm.IsLeft);
 
                 activeEnemies.RemoveAt(i);
 
-                Destroy(e.rhythm.gameObject);
+                ReleaseMissed(e);
             }
         }
     }
@@ -640,7 +676,7 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
         bool reachedEnd = songEnding.Tick(SongTime);
 
         bool finished =
-            nextEventIndex >= spawnEvents.Count &&
+            (nextEventIndex >= spawnEvents.Count || BossDefeated) &&
             spawnEventCoroutine == null &&
             reachedEnd &&
             activeEnemies.Count == 0;
@@ -661,18 +697,20 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
 
     private GameObject GetRandomPrefab()
     {
-        // Danh sách được phép theo giai đoạn máu boss (giai đoạn càng cao càng nhiều loại vật phẩm)
+        // Trộn đủ loại từ đầu: loại đã mở theo giai đoạn máu boss ra thường xuyên, loại chưa mở ra thưa
         var pool = new List<GameObject>();
-        void AddAll(List<GameObject> list)
+        void AddAll(List<GameObject> list, bool unlocked)
         {
+            int weight = unlocked ? UnlockedWeight : lockedWeight;
             if (list == null) return;
-            foreach (GameObject g in list) if (g != null) pool.Add(g);
+            foreach (GameObject g in list)
+                for (int i = 0; g != null && i < weight; i++) pool.Add(g);
         }
 
         int phase = boss != null ? boss.Phase : 1;
-        AddAll(enemyPrefabs);
-        if (!itemsByBossPhase || phase >= 2) AddAll(phase2Prefabs);
-        if (!itemsByBossPhase || phase >= 3) AddAll(phase3Prefabs);
+        AddAll(enemyPrefabs, true);
+        AddAll(phase2Prefabs, !itemsByBossPhase || phase >= 2);
+        AddAll(phase3Prefabs, !itemsByBossPhase || phase >= 3);
 
         if (pool.Count == 0)
             return null;
@@ -781,7 +819,10 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
         ClearActiveEnemies();
 
         if (showDebug)
-            Debug.Log("[Man2] Boss bị hạ tại " + SongTime.ToString("F2") + "s -> ngừng sinh quái, nhạc chạy tới hết bài");
+            Debug.Log("[Man2] Boss bị hạ tại " + SongTime.ToString("F2") + "s -> ngừng sinh quái, kết thúc sau " + endAfterDefeat + "s");
+
+        if (endAfterDefeat > 0f)
+            songEnding.EndEarly(SongTime + endAfterDefeat);
 
         BossGate.RaiseDefeated(this);
     }
@@ -857,10 +898,24 @@ public class BossSpawner2 : MonoBehaviour, IRhythmSongClock, ISongPausable, IBos
 
         if (comboSystem != null)
             comboSystem.MissNote();
-            boss.OnPlayerMiss();
+        boss.OnPlayerMiss();
 
         RhythmEvents.RaiseNoteMissed(early.rhythm.transform.position, early.rhythm.IsLeft);
-        Destroy(early.rhythm.gameObject);
+        ReleaseMissed(early);
+    }
+
+    // Quái bị lỡ lao vào cắn nhân vật rồi biến mất (không còn đánh được nữa)
+    private void ReleaseMissed(ActiveEnemy e)
+    {
+        // Thánh giá không cắn
+        if (e.movement == null || e.movement.Special != EnemyMan2.SpecialKind.None)
+        {
+            Destroy(e.rhythm.gameObject);
+            return;
+        }
+
+        e.rhythm.enabled = false;
+        e.movement.MarkMissed();
     }
 
     public void StopSpawner()

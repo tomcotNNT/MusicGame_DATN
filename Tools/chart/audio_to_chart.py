@@ -5,7 +5,7 @@ kênh trống (kênh 10). MidiReader chế độ Drums (Map Drums By Type) đọ
 
 Cách dùng (từ thư mục gốc dự án):
     python Tools/chart/audio_to_chart.py Assets/MusicGame/Music/TTAM/Man3.wav --name Man4 --density 2.2 \
-        --min-gap 0.3 --min-gap-lane 0.35 --latency -75
+        --min-gap 0.3 --min-gap-lane 0.35
 Kết quả: Assets/StreamingAssets/MIDI/<name>_auto.mid
 Cần: numpy, miniaudio (pip install --user numpy miniaudio)
 """
@@ -20,7 +20,7 @@ ap.add_argument("--name", required=True)
 ap.add_argument("--density", type=float, default=1.9, help="nốt / giây")
 ap.add_argument("--min-gap", type=float, default=0.15, help="giây giữa 2 nốt bất kỳ (trừ hợp âm)")
 ap.add_argument("--min-gap-lane", type=float, default=0.15, help="giây giữa 2 nốt cùng làn")
-ap.add_argument("--latency", type=float, default=-60.0, help="bù trễ phân tích (ms)")
+ap.add_argument("--latency", type=float, default=10.0, help="bù khâu phân tích (ms); -60 cũ làm nốt sớm 70 ms")
 ap.add_argument("--bpm", type=float, default=0.0, help="0 = tự dò")
 ap.add_argument("--subdivision", type=int, default=2)
 ap.add_argument("--no-chords", action="store_true")

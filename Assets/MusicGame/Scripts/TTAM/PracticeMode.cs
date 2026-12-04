@@ -93,6 +93,10 @@ public static class PracticeMode
     }
 
     // ---------------------------------------------------------------- kỷ lục luyện tập (theo từng bài)
+    /// <summary>Khoá kỷ lục: riêng theo độ khó (Normal giữ khoá cũ).</summary>
+    public static string RecordKey(string song, PracticeDifficulty difficulty) =>
+        difficulty == PracticeDifficulty.Normal ? song : song + "_" + difficulty;
+
     public static int BestAccuracy(string song) => PlayerPrefs.GetInt("PracticeBest_" + song, 0);
 
     /// <summary>Lưu kỷ lục độ chính xác (%) của bài. Trả về true nếu là kỷ lục mới.</summary>

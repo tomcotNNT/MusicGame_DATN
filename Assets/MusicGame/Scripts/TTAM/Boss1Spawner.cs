@@ -60,11 +60,18 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
     [SerializeField, Min(0f)] private float earlyMissWindow = 0.15f;
 
     [Header("Cốt truyện: âm thanh trở lại Melodia")]
-    [Tooltip("Nhạc bị bóp nghẹt lúc đầu (thành phố mất âm thanh), trong dần theo máu boss đã mất, hạ boss = nhạc trong hẳn. " +
-             "Tắt = nhạc bình thường như cũ")]
+    [Tooltip("Nhạc như loa hỏng lúc đầu (thành phố mất âm thanh): rè, mỏng, không rõ. Trúng đủ nốt = nhạc trong hẳn. Tắt = nhạc bình thường")]
     [SerializeField] private bool muffleUntilRestored = true;
-    [Tooltip("Tần số cắt lúc đầu (Hz). Càng nhỏ nhạc càng đục. 900 = nghe như qua bức tường")]
-    [SerializeField, Range(200f, 5000f)] private float muffledCutoff = 900f;
+    [Tooltip("Trúng bao nhiêu nốt thì nhạc trong hẳn (trượt không bị tụt lại)")]
+    [SerializeField, Min(1)] private int notesToRestore = 18;
+    [Tooltip("Lúc đầu cắt tiếng cao hơn mức này (Hz). Càng nhỏ càng không rõ")]
+    [SerializeField, Range(400f, 5000f)] private float brokenLowPass = 1100f;
+    [Tooltip("Lúc đầu cắt tiếng trầm thấp hơn mức này (Hz). Càng lớn càng mỏng, chói như loa hỏng")]
+    [SerializeField, Range(10f, 1200f)] private float brokenHighPass = 450f;
+    [Tooltip("Độ rè lúc đầu (0 = không rè)")]
+    [SerializeField, Range(0f, 0.95f)] private float brokenDistortion = 0.75f;
+    [Tooltip("Độ the thé (cộng hưởng) lúc đầu. 1 = bình thường")]
+    [SerializeField, Range(1f, 5f)] private float brokenResonance = 2.5f;
     [Tooltip("Độ mượt khi nhạc trong dần (giây)")]
     [SerializeField, Min(0.01f)] private float restoreSmoothTime = 0.35f;
 
@@ -74,7 +81,14 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
 
     private const float OpenCutoff = 22000f;
     private AudioLowPassFilter lowPass;
+    private AudioHighPassFilter highPass;
+    private AudioDistortionFilter distortion;
     private float currentCutoff;
+    private int restoredNotes;
+    private float restoredSmooth;
+
+    /// <summary>Phần âm thanh đã trả lại cho Melodia (0–1): số nốt trúng / notesToRestore, hạ boss = 1.</summary>
+    public float SoundRestored => BossDefeated ? 1f : Mathf.Clamp01((float)restoredNotes / Mathf.Max(1, notesToRestore));
 
     private bool defeatHandled;
 
@@ -230,9 +244,14 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
         lastSpawnTimeOnLane[1] = -999f;
         activeItems.Clear();
 
+        // Gắn bộ lọc TRƯỚC khi lên lịch phát (thêm bộ lọc sau khi PlayScheduled có thể làm mất tiếng)
+        SetupMuffle();
         clock.Start(musicSource, countdown);
         songEnding.Setup(musicSource, spawnEvents[spawnEvents.Count - 1].time);
-        SetupMuffle();
+        musicRetries = 0;
+        musicLogged = false;
+        stuckSince = -1f;
+        lastSamples = -1;
 
         isPlaying = true;
         diagStartedAt = Time.unscaledTime;
@@ -343,8 +362,57 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
         }
         CheckMissedItems();
         UpdateMuffle();
+        GuardMusic();
         CheckSongEnd();
     }
+
+    // =========================================
+    // GIỮ NHẠC LUÔN PHÁT
+    // =========================================
+
+    private const int MaxMusicRetries = 3;
+    private int musicRetries;
+    private bool musicLogged;
+    private int lastSamples = -1;
+    private float stuckSince = -1f;
+
+    // Nhạc phải chạy từ SongTime = 0. Nguồn nhạc không phát / đứng yên quá 0.5 s -> phát lại đúng vị trí, ghi lý do
+    private void GuardMusic()
+    {
+        if (drill || songEnded || musicSource == null || musicSource.clip == null) return;
+        if (clock.IsPaused || clock.UsingFallback || AudioListener.pause || Time.timeScale == 0f) { stuckSince = -1f; return; }
+
+        float now = SongTime;
+        if (now < 0.3f || now >= Mathf.Min(songEnding.EndTime, musicSource.clip.length) - 0.5f) return;
+
+        if (!musicLogged)
+        {
+            musicLogged = true;
+            Debug.Log("[Man1] Nhạc: " + MusicState());
+        }
+
+        int samples = musicSource.timeSamples;
+        bool running = musicSource.isPlaying && samples != lastSamples;
+        lastSamples = samples;
+
+        if (running) { stuckSince = -1f; return; }
+        if (stuckSince < 0f) { stuckSince = Time.unscaledTime; return; }
+        if (Time.unscaledTime - stuckSince < 0.5f || musicRetries >= MaxMusicRetries) return;
+
+        musicRetries++;
+        stuckSince = -1f;
+        Debug.LogWarning("[Man1] Mất nhạc, phát lại lần " + musicRetries + ": " + MusicState());
+
+        SetFilters(false);       // loại bỏ khả năng bộ lọc chặn tiếng
+        musicSource.Stop();
+        musicSource.time = Mathf.Clamp(now, 0f, musicSource.clip.length - 0.1f);
+        musicSource.Play();
+    }
+
+    private string MusicState() =>
+        $"bài={musicSource.clip.name}, SongTime={SongTime:F2}, time={musicSource.time:F2}, isPlaying={musicSource.isPlaying}, " +
+        $"volume={musicSource.volume:F2}, mute={musicSource.mute}, listener={AudioListener.volume:F2}, " +
+        $"tải={musicSource.clip.loadState}, lọc={(lowPass != null && lowPass.enabled ? currentCutoff.ToString("F0") + "Hz" : "tắt")}";
 
     // =========================================
     // ÂM THANH TRỞ LẠI (bộ lọc trên nguồn nhạc)
@@ -352,45 +420,62 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
 
     private void SetupMuffle()
     {
+        restoredNotes = 0;
+        restoredSmooth = 0f;
+
         if (musicSource == null)
             return;
 
-        lowPass = musicSource.GetComponent<AudioLowPassFilter>();
-
         if (!muffleUntilRestored || Practice)
         {
-            if (lowPass != null) lowPass.enabled = false;
+            SetFilters(false);
             return;
         }
 
-        if (lowPass == null)
-            lowPass = musicSource.gameObject.AddComponent<AudioLowPassFilter>();
+        GameObject go = musicSource.gameObject;
+        highPass = GetOrAdd<AudioHighPassFilter>(go);
+        lowPass = GetOrAdd<AudioLowPassFilter>(go);
+        distortion = GetOrAdd<AudioDistortionFilter>(go);
+        ApplyMuffle(0f);
+        SetFilters(true);
+    }
 
-        lowPass.lowpassResonanceQ = 1f;
-        currentCutoff = muffledCutoff;
-        lowPass.cutoffFrequency = currentCutoff;
-        lowPass.enabled = true;
+    private static T GetOrAdd<T>(GameObject go) where T : Component
+    {
+        T c = go.GetComponent<T>();
+        return c != null ? c : go.AddComponent<T>();
+    }
+
+    private void SetFilters(bool on)
+    {
+        if (highPass != null) highPass.enabled = on;
+        if (lowPass != null) lowPass.enabled = on;
+        if (distortion != null) distortion.enabled = on;
     }
 
     private void UpdateMuffle()
     {
-        if (lowPass == null || !lowPass.enabled || boss == null)
+        if (lowPass == null || !lowPass.enabled)
             return;
 
-        // Phần âm thanh đã trả lại = phần máu boss đã mất (hạ boss = 100%)
-        float restored = BossDefeated ? 1f
-            : boss.MaxHp > 0 ? 1f - (float)boss.CurrentHp / boss.MaxHp : 0f;
-
-        // Tai nghe theo thang log tần số; ease-out để nửa đầu trận đã nghe rõ dần, không đục quá lâu
-        float k = 1f - (1f - restored) * (1f - restored);
-        float target = Mathf.Exp(Mathf.Lerp(Mathf.Log(muffledCutoff), Mathf.Log(OpenCutoff), k));
-
-        currentCutoff = Mathf.Lerp(currentCutoff, target, 1f - Mathf.Exp(-Time.unscaledDeltaTime / restoreSmoothTime));
-        lowPass.cutoffFrequency = currentCutoff;
+        float restored = SoundRestored;
+        restoredSmooth = Mathf.Lerp(restoredSmooth, restored, 1f - Mathf.Exp(-Time.unscaledDeltaTime / restoreSmoothTime));
+        ApplyMuffle(restoredSmooth);
 
         // Trong hẳn -> tắt bộ lọc, trả nhạc về nguyên bản
-        if (restored >= 1f && currentCutoff >= OpenCutoff * 0.95f)
-            lowPass.enabled = false;
+        if (restored >= 1f && restoredSmooth >= 0.98f)
+            SetFilters(false);
+    }
+
+    // k = 0: loa hỏng (rè, mỏng, không rõ) -> 1: nhạc nguyên bản. Tai nghe theo thang log tần số
+    private void ApplyMuffle(float k)
+    {
+        currentCutoff = Mathf.Exp(Mathf.Lerp(Mathf.Log(brokenLowPass), Mathf.Log(OpenCutoff), k));
+        lowPass.cutoffFrequency = currentCutoff;
+        lowPass.lowpassResonanceQ = Mathf.Lerp(brokenResonance, 1f, k);
+        highPass.cutoffFrequency = Mathf.Exp(Mathf.Lerp(Mathf.Log(brokenHighPass), Mathf.Log(10f), k));
+        highPass.highpassResonanceQ = 1f;
+        distortion.distortionLevel = Mathf.Lerp(brokenDistortion, 0f, k);
     }
 
     private void DropUpcomingItems()
@@ -590,6 +675,7 @@ public class Boss1RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
         float perfectWindow = comboSystem != null ? comboSystem.PerfectWindow : 0.08f;
         target.PlayHit(bestError <= perfectWindow);
 
+        restoredNotes++;
         if (!Practice) boss.TakeHit();
 
         // Cộng combo + điểm (mức theo combo hoặc theo độ lệch, tuỳ chế độ của ComboSystem)

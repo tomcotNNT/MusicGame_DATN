@@ -371,6 +371,9 @@ public class ComboSystem : MonoBehaviour
         RegisterHit(judgeMode == JudgeMode.Timing ? grade : GetGradeAfterIncrement());
     }
 
+    /// <summary>Thu / phóng ảnh PERFECT/GREAT/GOOD/MISS so với cỡ trong scene (gọi sau Start).</summary>
+    public void ScaleJudgment(float factor) => originalJudgmentScale *= factor;
+
     private void SetJudgmentByGrade(ScoreSystem.ScoreGrade grade)
     {
         switch (grade)

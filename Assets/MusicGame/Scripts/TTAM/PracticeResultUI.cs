@@ -35,8 +35,7 @@ public class PracticeResultUI : MonoBehaviour
 
         string song = LevelManager.CurrentSongName;
         // Kỷ lục riêng theo độ khó (Normal giữ khoá cũ)
-        bool custom = PracticeSettings.Active && PracticeSettings.Difficulty != PracticeDifficulty.Normal;
-        string recordKey = custom ? song + "_" + PracticeSettings.Difficulty : song;
+        string recordKey = PracticeMode.RecordKey(song, PracticeSettings.Active ? PracticeSettings.Difficulty : PracticeDifficulty.Normal);
         int oldBest = PracticeMode.BestAccuracy(recordKey);
         bool newBest = !tutorial && PracticeMode.SaveBest(recordKey, accuracy);
         if (PracticeSettings.Active) song += " - " + PracticeSettings.Difficulty;
