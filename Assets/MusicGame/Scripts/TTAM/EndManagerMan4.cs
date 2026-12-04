@@ -8,6 +8,8 @@ public class EndGameManMan4 : EndGameBase
 
     private bool bossDefeated;
 
+    protected override string DefaultBossName => "GIGADEON";
+
     // Câu kết khi thắng: Màn 4 – trận cuối: phá điểm neo cuối, trận pháp sụp đổ
     protected override string DefaultWinStory =>
         "THE LAST ANCHOR FALLS! THE GRAVES' FORMATION COLLAPSES - ASTERISK IS SAFE!";

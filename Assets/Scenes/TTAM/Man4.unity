@@ -12664,8 +12664,8 @@ MonoBehaviour:
   animator: {fileID: 6360283515156174408}
   spawner: {fileID: 25114633}
   comboSystem: {fileID: 25114629}
-  leftKey: 276
-  rightKey: 275
+  leftKey: 97
+  rightKey: 100
   missOnEmptyPress: 0
   hitVFXPrefab: {fileID: 0}
   vfxDestroyTime: 1.5

@@ -14,6 +14,7 @@ public class PracticeSettingsManager : MonoBehaviour
         public string songName;
         public AudioClip music;
         public string midiFileName;
+        public Sprite songCover;
         [Tooltip("Cân âm lượng khi nghe thử (khớp Music Gain trong LevelPractice). 0 = 1")]
         [Range(0f, 1f)] public float gain = 1f;
     }
@@ -38,6 +39,8 @@ public class PracticeSettingsManager : MonoBehaviour
     public PracticeSong[] songs;
     public TMP_Text songNameText;
     public AudioSource previewSource;
+    [Tooltip("Ảnh bìa của bài đang chọn")]
+    public Image songCoverImage;
 
     [Header("Chữ thông tin (để trống = không hiện)")]
     public TMP_Text difficultyInfoText;
@@ -173,6 +176,12 @@ public class PracticeSettingsManager : MonoBehaviour
 
         if (songNameText != null)
             songNameText.text = song != null ? song.songName.ToUpperInvariant() : "NO SONGS";
+
+        if (songCoverImage != null)
+        {
+            songCoverImage.sprite = song != null ? song.songCover : null;
+            songCoverImage.enabled = songCoverImage.sprite != null;
+        }
 
         if (songInfoText == null) return;
         if (song == null) { songInfoText.text = ""; return; }

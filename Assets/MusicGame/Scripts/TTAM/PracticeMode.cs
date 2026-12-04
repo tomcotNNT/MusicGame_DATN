@@ -1,3 +1,5 @@
+using System;
+using Firebase.Auth;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -24,7 +26,26 @@ public static class PracticeMode
     /// <summary>true = đếm ngược READY/GO chờ, để hướng dẫn chạy trước (RhythmCountdown kiểm tra).</summary>
     public static bool HoldCountdown => InScene && IsTutorial;
 
-    public static bool TutorialDone => PlayerPrefs.GetInt(TutorialKey, 0) == 1;
+    public static bool TutorialDone => PlayerPrefs.GetInt(AccountKey, 0) == 1;
+
+    // Cờ hướng dẫn riêng từng tài khoản; chưa đăng nhập (chạy thẳng sảnh trong Editor) thì dùng cờ chung của máy
+    private static string AccountKey
+    {
+        get
+        {
+            try
+            {
+                FirebaseUser user = FirebaseAuth.DefaultInstance.CurrentUser;
+                if (user != null && !string.IsNullOrEmpty(user.UserId))
+                    return TutorialKey + "_" + user.UserId;
+            }
+            catch (Exception e)
+            {
+                Debug.LogWarning("[Practice] Firebase chưa sẵn sàng: " + e.Message);
+            }
+            return TutorialKey;
+        }
+    }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetStatics()
@@ -81,14 +102,14 @@ public static class PracticeMode
 
     public static void CompleteTutorial()
     {
-        PlayerPrefs.SetInt(TutorialKey, 1);
+        PlayerPrefs.SetInt(AccountKey, 1);
         PlayerPrefs.Save();
         IsTutorial = false;
     }
 
     public static void ResetTutorial()
     {
-        PlayerPrefs.DeleteKey(TutorialKey);
+        PlayerPrefs.DeleteKey(AccountKey);
         PlayerPrefs.Save();
     }
 

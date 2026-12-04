@@ -448,3 +448,13 @@ Nguyên nhân tìm được:
   `LevelData.HardCopy`, `LevelManager`: chỉ dùng ở Practice độ khó Hard; Màn 1, 2 không đổi. Biên dịch 0 lỗi, chưa chơi thử.
 - **PRACTICE MODE xếp lại lần 2 (04/12):** `SelectSong.unity`: thẻ 1520×780, 2 khung 640×372 dùng ảnh mới `NTam/UI/PracticeFrame.png` (cắt sát viền, 9-slice, hiện đúng cả khi chưa Play), chữ to hơn,
   nền tối 98%. Bỏ bước thay khung lúc chạy. Tên bài Music 1–4 (`LevelPractice.asset` + scene); kỷ lục Practice tính lại theo tên mới. Biên dịch 0 lỗi, chưa chạy thử.
+- **Lấy chọn lọc từ nhánh MRV (04/12):** không merge (MRV kèm BuildGame ~810 MB, đường dẫn gradle ổ E, đổi tên google-services.json). Chép riêng:
+  4 ảnh bìa bài + nút LOGOUT (`LogoutManager`, hỏi lại trước khi thoát); `PracticeMode`: cờ hướng dẫn riêng từng tài khoản (chưa đăng nhập dùng cờ máy); `firebase_url` vào `google-services.json`.
+  `SelectSong.unity`: ảnh bìa trong bảng Practice, nút LOGOUT cạnh SETTING. Biên dịch 0 lỗi, chưa chạy thử.
+- **Rà soát Màn 3, 4 (04/12):** `SubmarineSpawner`, `Boss4Spawner`: hạ boss xong kết thúc sau 5 s / 4 s (`endAfterDefeat`) như Màn 1, 2, không còn chờ trống tới hết bài.
+  `Level4.asset`: Halloween musicGain 0.75 (to hơn Man3.wav 2.5 dB). `StoryMan4.unity`: khung cuối đổi sang "So you're the true form of Gigadeon... FINAL BATTLE!"
+  (khung cũ "The final anchor is here..." ở ngoài cửa hang, sai thứ tự). `Story3-2.png`: sửa chính tả "submanine" → "submarine". Chưa chạy thử.
+- **Gói A Màn 3, 4 (04/12):** `Level4.asset`: Màn 4 chỉ dùng Halloween (không trùng nhạc Màn 3; file `Man4_auto.mid` vẫn giữ). Tên boss HUD: SUBMARINE, GIGADEON (`EndManagerMan3/4`).
+  `StoryEnding.unity`: cảnh kết 3 khung mới (`StoryBG/Ending/Ending_1..3.png`, sửa lời thoại từ khung có sẵn), nền tối, chữ THE END; khung 4, 5 cũ chỉ tắt. Không đổi tên 3 sao. Chưa chạy thử.
+- **Màn 4 bấm không bắt nốt (04/12):** `Man4.unity`: Ramona gán phím mũi tên (Màn 1–3 và 2 nhân vật kia là A/D) → nút lún mà không đánh. Đổi về A/D;
+  `PlayerController1–4` nhận cả A/D và mũi tên, khớp hiệu ứng nút. Biên dịch 0 lỗi, chưa chạy thử.
