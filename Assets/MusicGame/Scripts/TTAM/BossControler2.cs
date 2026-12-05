@@ -122,6 +122,33 @@ public class BossController2 : MonoBehaviour
 
     public bool IsAtPointA => atA;
 
+    /// <summary>Hoành độ điểm đứng của boss ở mỗi phía.</summary>
+    public float PointX(bool left)
+    {
+        Transform p = left ? pointA : pointB;
+        return p != null ? p.position.x : transform.position.x;
+    }
+
+    /// <summary>Boss hồi máu. Giai đoạn đã qua không quay lại.</summary>
+    public void Heal(int amount)
+    {
+        if (!IsDefeated && MaxHp > 0) CurrentHp = Mathf.Min(MaxHp, CurrentHp + Mathf.Max(0, amount));
+    }
+
+    /// <summary>Nghi lễ bị phá: boss mất thêm máu và loạng choạng (không bao giờ chết vì đòn này).</summary>
+    public void RitualBroken(float hpFraction)
+    {
+        if (IsDefeated || MaxHp <= 0) return;
+
+        CurrentHp = Mathf.Max(1, CurrentHp - Mathf.CeilToInt(MaxHp * hpFraction));
+        flashT = 1f;
+        recoil = staggerRecoil;
+        tilt = staggerTilt;
+        tiltT = 0.45f;
+        Shake(0.3f, 0.2f);
+        UpdatePhase();
+    }
+
     private int attackHash;
     private int vanishHash;
     private int appearHash;

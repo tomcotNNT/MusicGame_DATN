@@ -87,7 +87,7 @@ public static class NeonUI
 
     public static RectTransform MakeButton(Transform parent, string label, Color color, Vector2 pos, Vector2 size, float fontSize, Action onClick, TMP_FontAsset font)
     {
-        var img = Img(string.IsNullOrEmpty(label) ? "Button" : label, parent, ButtonSprite(), color, size);
+        var img = Img(string.IsNullOrEmpty(label) ? "Button" : label, parent, ThemedButtonSprite(), Color.white, size);
         var rt = img.rectTransform;
         rt.anchoredPosition = pos;
         var btn = img.gameObject.AddComponent<Button>();
@@ -100,7 +100,20 @@ public static class NeonUI
         btn.onClick.AddListener(() => onClick?.Invoke());
         img.gameObject.AddComponent<NeonPressBounce>();
         Text("Label", rt, label, fontSize, Color.white, new Vector2(0, 3), size, font);
+        SetButtonColor(img, color);
         return rt;
+    }
+
+    /// <summary>Màu ý nghĩa của nút: có ảnh theme thì tô vào chữ (ảnh giữ màu gốc), không thì tô cả nút.</summary>
+    public static void SetButtonColor(Image img, Color color)
+    {
+        if (img == null) return;
+        if (img.sprite == ButtonSprite()) { img.color = color; return; }
+        img.color = color == Slate ? new Color(0.78f, 0.78f, 0.85f, 1f) : Color.white;
+        var label = img.GetComponentInChildren<TMP_Text>(true);
+        if (label == null) return;
+        Color.RGBToHSV(color, out float h, out float s, out _);
+        label.color = Color.HSVToRGB(h, Mathf.Min(s, color == Slate ? 0.15f : 0.6f), 1f);   // đủ sáng trên nền tối
     }
 
     public static TMP_FontAsset FindGameFont()
@@ -124,8 +137,24 @@ public static class NeonUI
     // ===============================================================
     // SPRITE VẼ BẰNG CODE
     // ===============================================================
-    /// <summary>Thẻ: viền đen - xanh neon - đen - hồng, nền tím đậm chuyển sắc.</summary>
+    /// <summary>Khung bảng: ảnh trong Resources/UiTheme, để trống thì dùng khung vẽ bằng code.</summary>
     public static Sprite FrameSprite()
+    {
+        UiTheme theme = UiTheme.Load();
+        Sprite s = theme != null ? theme.panel.Build() : null;
+        return s != null ? s : ThinFrameSprite();
+    }
+
+    /// <summary>Nút bấm: ảnh trong Resources/UiTheme, để trống thì dùng nút vẽ bằng code.</summary>
+    public static Sprite ThemedButtonSprite()
+    {
+        UiTheme theme = UiTheme.Load();
+        Sprite s = theme != null ? theme.button.Build() : null;
+        return s != null ? s : ButtonSprite();
+    }
+
+    /// <summary>Khung mảnh cho HUD / thanh hướng dẫn: viền đen - xanh neon - đen - hồng, nền tím đậm chuyển sắc.</summary>
+    public static Sprite ThinFrameSprite()
     {
         if (frame != null) return frame;
         const int S = 32;

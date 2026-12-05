@@ -66,6 +66,10 @@ public class Boss4RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
              "Spam liên tục luôn chạm vùng này trước nên không ăn được nốt. 0 = tắt")]
     [SerializeField, Min(0f)] private float earlyMissWindow = 0.15f;
 
+    [Header("Hạ boss xong")]
+    [Tooltip("Hạ boss xong bài kết thúc sau bao nhiêu giây (nhạc nhỏ dần rồi ra bảng tổng kết). 0 = chờ hết bài")]
+    [SerializeField, Min(0f)] private float endAfterDefeat = 4f;
+
     private bool defeatHandled;
 
     /// <summary>Boss đã bị hạ trong bài này chưa (cổng Boss X%).</summary>
@@ -486,7 +490,13 @@ public class Boss4RhythmSpawner : MonoBehaviour, IRhythmSongClock, ISongPausable
         ClearActiveItems();
 
         if (showDebug)
-            Debug.Log("[Man4] Boss bị hạ tại " + SongTime.ToString("F2") + "s -> ngừng sinh nốt, nhạc chạy tới hết bài");
+            Debug.Log("[Man4] Boss bị hạ tại " + SongTime.ToString("F2") + "s -> ngừng sinh nốt, kết thúc sau " + endAfterDefeat + "s");
+
+        if (endAfterDefeat > 0f)
+        {
+            nextEventIndex = spawnEvents.Count;   // không còn nốt nào để chờ
+            songEnding.EndEarly(SongTime + endAfterDefeat);
+        }
 
         BossGate.RaiseDefeated(this);
     }

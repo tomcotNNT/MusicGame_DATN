@@ -574,7 +574,8 @@ if (gameObject.scene.name == "Practice" &&
                 ? lastTimeByPitchLane.TryGetValue(lane, out previousTime)
                 : (previousTime = lastAcceptedTime) > -999f;
 
-            if (hasPrevious && start - previousTime < minimumNoteDistance)
+            // Trừ 20 ms: nốt cách nhau đúng bằng mức tối thiểu không bị bỏ vì sai số làm tròn
+            if (hasPrevious && start - previousTime < minimumNoteDistance - 0.02f)
                 continue;
 
             float end = TickToSeconds(n.endTick) + timeOffset;

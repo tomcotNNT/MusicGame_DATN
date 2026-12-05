@@ -88,7 +88,7 @@ public class PlayTurnUI : MonoBehaviour
             timerText.text = label;
 
         if (notEnoughTimerText != null && notEnoughPanel != null && notEnoughPanel.activeSelf)
-            notEnoughTimerText.text = $"Lượt tiếp theo sau {label}";
+            notEnoughTimerText.text = $"Next energy in {label}";
     }
 
     private static string FormatTime(TimeSpan t)

@@ -41,7 +41,7 @@ public class PurchasePanel : MonoBehaviour
 
     [Header("Nhãn DEMO (đồ án: nạp thử, không thanh toán thật)")]
     [SerializeField] private bool showDemoBadge = true;
-    [SerializeField] private string demoText = "DEMO - NẠP THỬ MIỄN PHÍ, KHÔNG DÙNG TIỀN THẬT";
+    [SerializeField] private string demoLabel = "DEMO - FREE TEST PURCHASE, NO REAL MONEY";
 
     private void Awake()
     {
@@ -103,7 +103,7 @@ public class PurchasePanel : MonoBehaviour
         trt.offsetMin = trt.offsetMax = Vector2.zero;
         var t = textGo.AddComponent<TextMeshProUGUI>();
         if (sample != null && sample.font != null) t.font = sample.font;
-        t.text = demoText;
+        t.text = demoLabel;
         t.fontSize = 30;
         t.color = new Color32(255, 214, 64, 255);
         t.alignment = TextAlignmentOptions.Center;
@@ -169,7 +169,7 @@ public class PurchasePanel : MonoBehaviour
         switch (type)
         {
             case CurrencyManager.CurrencyType.Coin:
-                PlayerDataManager.Instance.AddCoin(value);
+                PlayerDataManager.Instance.AddPurchasedCoin(value);   // nạp không tính vào thành tựu "kiếm vàng"
                 break;
 
             case CurrencyManager.CurrencyType.Diamond:

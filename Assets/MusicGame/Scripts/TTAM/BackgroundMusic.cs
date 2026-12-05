@@ -92,6 +92,9 @@ public class BackgroundMusic : MonoBehaviour
 
     private bool IsGameplayScene(string sceneName)
     {
+        // Phòng luyện tập có nhạc riêng (danh sách trong scene chưa có tên này -> nhạc sảnh chồng lên nhạc bài)
+        if (sceneName == PracticeMode.SceneName) return true;
+
         foreach (var s in gameplayScenes)
         {
             // "Man4_Test" (scene thử nghiệm) cũng tính là màn chơi của "Man4"

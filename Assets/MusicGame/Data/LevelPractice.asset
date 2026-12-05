@@ -12,25 +12,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f68ab6cdf0bad1d4496d76fce63011d0, type: 3}
   m_Name: LevelPractice
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  levelName: Gameplay Shorts
+  levelName: Music 1
   music: {fileID: 8300000, guid: 8d25f07b11743964dab180d532c98122, type: 3}
   midiFileName: monume-gameplay-shorts-636280_auto.mid
   forcedTrackIndex: -1
   timeOffset: 0
   extraSongs:
-  - songName: Theme Game Music
+  - songName: Music 2
     music: {fileID: 8300000, guid: 6bdca1fb59c69a24c825cddf946c10c3, type: 3}
     midiFileName: monume-theme-game-music-636271_auto.mid
     forcedTrackIndex: -1
     timeOffset: 0
     minNoteDistanceOverride: 0
-  - songName: Game Streaming
+  - songName: Music 3
     music: {fileID: 8300000, guid: c8b94cb43212cb24193dc457ac7e2ed1, type: 3}
     midiFileName: monume-game-streaming-636275_auto.mid
+    musicGain: 0.6
     forcedTrackIndex: -1
     timeOffset: 0
     minNoteDistanceOverride: 0
-  - songName: Monume Game
+  - songName: Music 4
     music: {fileID: 8300000, guid: 73ecf30ce5190e445a119d261f595ba0, type: 3}
     midiFileName: monume-game-636273_auto.mid
     forcedTrackIndex: -1

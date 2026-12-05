@@ -145,7 +145,14 @@ public class SongClock
         if (!IsPaused) return;
 
         IsPaused = false;
-        songStartDsp += Now() - pauseStartDsp;
+
+        // Lấy thẳng dspTime: lúc pause dspTime có thể đứng yên. Trước đây bị hiểu nhầm là "âm thanh kẹt"
+        // -> cộng cả thời gian pause vào mốc bài -> nốt lệch nhạc sau khi tiếp tục.
+        fallback = false;
+        lastDsp = AudioSettings.dspTime;
+        lastDspChangeAt = Time.unscaledTime;
+        smoothFrame = -1;
+        songStartDsp += lastDsp - pauseStartDsp;
 
         if (source == null) return;
 

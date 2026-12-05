@@ -1,0 +1,39 @@
+﻿Đăng ký tài khoản	Vào REGISTER, nhập email, mật khẩu từ 6 ký tự và nhập lại mật khẩu. Kiểm tra báo lỗi khi bỏ trống email, mật khẩu ngắn, hai mật khẩu không khớp. Thành công thì quay về màn đăng nhập và điền sẵn email. Cần Internet.
+Đăng nhập	Đăng nhập bằng email và mật khẩu đã đăng ký. Đúng thì vào màn TAP TO START, sai thì báo Login failed. Cần Internet.
+Quên mật khẩu	Nhập email ở màn đăng nhập rồi bấm Forgot Password. Hệ thống gửi email đặt lại mật khẩu. Bỏ trống email thì báo lỗi.
+Ẩn/hiện mật khẩu	Bấm biểu tượng con mắt ở các ô mật khẩu để hiện hoặc ẩn mật khẩu, biểu tượng đổi theo trạng thái.
+Màn hình tải game	Mở game hiện thanh tiến trình và phần trăm, tải xong tự chuyển sang màn đăng nhập.
+Màn hình chính	Chạm bất kỳ đâu ở màn TAP TO START để vào sảnh.
+Hướng dẫn chơi lần đầu	Lần đầu vào sảnh tự mở hướng dẫn: giới thiệu 2 vòng bấm, tập làn dưới, làn trên, xen kẽ, canh nhịp và chơi thử khoảng 35 giây. Trượt thì thả lại nốt. Có nút SKIP. Lần sau không tự mở lại.
+Phòng luyện tập	Bấm PRACTICE ở sảnh, mở bảng rồi bấm START để vào luyện tập. Chơi bằng Ramona, không boss, không trừ lượt, không nhận vàng hay sao.
+Nghe thử nhạc luyện tập	Trong bảng PRACTICE dùng nút trước/sau để đổi tên bài, bấm nghe thử để phát hoặc dừng nhạc. Đóng bảng thì nhạc dừng.
+Kết quả luyện tập	Hết bài hiện độ chính xác, Perfect, Great, Miss, combo cao nhất và kỷ lục của bài. Có nút REPLAY và LOBBY.
+Chọn màn chơi	Ở sảnh dùng mũi tên trái/phải để chọn 1 trong 4 màn. Màn khóa có biểu tượng ổ khóa.
+Mở khóa màn chơi	Màn sau chỉ mở khi màn trước đã mở, đạt ít nhất 1 sao và đủ vàng: Màn 2 là 1400, Màn 3 là 2500, Màn 4 là 3500. Thiếu điều kiện thì báo lý do.
+Chọn và mở khóa nhân vật	Chọn Ramona, Chau hoặc Stephen trước khi vào màn. Nhân vật khóa phải mua bằng vàng. Nhân vật đã chọn phải đúng khi vào màn chơi.
+Cốt truyện dạng truyện tranh	Trước mỗi màn có trang truyện, chạm để hiện từng khung, xong bấm Next để vào màn. Màn 4 có thêm trang mở đầu.
+Bấm nốt 2 làn	Khi vật thể hoặc quái vào vòng bấm thì bấm nút làn tương ứng, có thể bấm 2 nút cùng lúc. Trên máy tính dùng phím A và D.
+Chấm điểm theo nhịp	Bấm đúng nhịp được Perfect (300 điểm), lệch ít được Great (200 điểm), bỏ lỡ là Miss. Điểm cập nhật trên màn hình.
+Chống bấm liên tục	Bấm quá sớm trước khi nốt vào vùng trúng thì nốt bị tính Miss.
+Combo và hiệu ứng combo	Số combo hiện từ x2. Mốc 5, 10, 15 và mỗi 5 combo tiếp theo có hiệu ứng, màu theo nhân vật. Trượt thì combo về 0, đang từ 5 trở lên hiện COMBO BREAK.
+Đếm ngược và thanh tiến trình bài	Vào màn hiện READY, GO có tiếng. Thanh trên cùng hiện máu boss và thời gian bài.
+Bốc bài hát ngẫu nhiên	Màn 1, 2 và 4 có 2 bài, mỗi lần chơi chọn ngẫu nhiên và không lặp liền. Màn 3 có 1 bài.
+Màn 1 - Giai điệu đã mất	Boss VARGO ném đồ vật xuống 2 vòng bấm. Nhạc lúc đầu bị đục và trong dần theo máu boss đã mất. Đánh trúng có nốt nhạc bay lên.
+Màn 2 - Nghi thức hắc ám	Quái bay vào từ hai bên. Boss dịch chuyển, tạo phân thân, có vòng phù chú dưới chân mờ dần theo máu và lửa đầu lâu khi máu thấp.
+Màn 3 - Kho báu vực thẳm	Đánh boss tàu ngầm dưới biển. Đánh trúng có hiệu ứng sóng nước, nền có cá và sứa. Hạ boss thì tàu nổ.
+Màn 4 - Hang động bí ẩn	Màn cuối, nốt dày nhất. Quái một đầu lao tới, không đánh kịp thì phát nổ.
+Boss và hạ boss	Mỗi nốt trúng trừ máu boss. Máu về 0 thì boss bị hạ, ngừng sinh nốt và hiện nút SKIP để vào kết quả.
+Tạm dừng	Nút PAUSE dừng nhạc và nốt. Có Resume, Replay, Home, chỉnh âm lượng nhạc, âm thanh và bật/tắt hiệu ứng. Tiếp tục không bị lệch nhạc.
+Bảng kết quả và tính sao	Tối đa 3 sao: đạt mốc điểm, đạt mốc combo, hạ boss. Sao sáng từ trái qua phải. Hiện điểm, combo, vàng, Perfect/Great/Good/Miss và câu kết cốt truyện khi thắng.
+Chơi lại, màn kế, về sảnh	Nút REPLAY, NEXT, HOME ở bảng kết quả. NEXT chỉ hiện khi thắng và có màn kế đã mở khóa.
+Cảnh kết thúc	Thắng Màn 4 bấm NEXT để xem cảnh kết thúc TO BE CONTINUED rồi về sảnh, không trừ lượt.
+Lượt chơi	Tối đa 5 lượt, mỗi lần vào màn trừ 1, hồi 1 lượt mỗi 10 phút. Thắng từ 1 sao được hoàn lượt.
+Hồi lượt bằng kim cương	Hết lượt mà vào màn sẽ hiện popup, dùng 20 kim cương để hồi đầy. Không đủ kim cương thì nút bị khóa.
+Bảng nạp vàng và kim cương (DEMO)	Bấm dấu cộng cạnh vàng hoặc kim cương, chọn gói để cộng tiền thử. Không thanh toán thật.
+Xem quảng cáo nhận thưởng	Xem hết quảng cáo nhận vàng, tối đa 5 lần mỗi ngày, có thời gian chờ giữa các lần. Cần Internet.
+Thưởng đăng nhập 7 ngày	Mỗi ngày vào sảnh lần đầu hiện popup nhận thưởng, nhận liên tiếp thì thưởng tăng, bỏ 1 ngày thì về ngày 1.
+Nhiệm vụ hằng ngày	3 nhiệm vụ: hoàn thành 3 màn, đạt 100 Perfect, đạt combo 50. Xong bấm nhận 500 vàng mỗi nhiệm vụ, mỗi nhiệm vụ nhận 1 lần mỗi ngày.
+Thành tựu	Các mốc kiếm vàng, combo và tổng điểm cao. Đạt mốc thì nhận thưởng, nhận rồi không nhận lại được.
+Cài đặt âm thanh	Trong SETTING bật/tắt nhạc và âm thanh, trạng thái được giữ khi mở lại.
+Thông tin game	Trong SETTING mở và đóng bảng ABOUT, bảng RATE.
+Lưu tiến trình	Vàng, kim cương, lượt, sao, màn và nhân vật đã mở, nhiệm vụ được lưu trên máy. Thoát game mở lại vẫn còn.

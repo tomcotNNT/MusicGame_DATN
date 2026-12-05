@@ -166,6 +166,22 @@ public abstract class EndGameBase : MonoBehaviour
     [Tooltip("Để trống = dùng tên mặc định của màn (Màn 1: VARGO). Chữ tiếng Anh để đúng font HollyBerryPop")]
     [SerializeField] private string bossName = "";
 
+    // Tên 3 sao trên bảng kết quả (màn đổi theo cốt truyện). BossStarName trống = chữ trong scene
+    protected virtual string ScoreStarName => "SCORE";
+    protected virtual string ComboStarName => "COMBO";
+    protected virtual string BossStarName => "";
+
+    /// <summary>Mốc combo của sao 2. 0 = bài chưa bắt đầu.</summary>
+    public int LiveComboGoal
+    {
+        get
+        {
+            if (LiveTotalNotes <= 0) return 0;
+            ResolveStarThresholds(out _, out int goal);
+            return goal;
+        }
+    }
+
     /// <summary>Tên mặc định của boss màn này khi ô Boss Name để trống.</summary>
     protected virtual string DefaultBossName => "BOSS";
 
@@ -374,9 +390,9 @@ public abstract class EndGameBase : MonoBehaviour
 
             string[] captions =
             {
-                "SCORE " + scoreGoal.ToString("#,##0", CultureInfo.InvariantCulture),
-                "COMBO " + comboGoal,
-                (labels[2] ?? "").ToUpperInvariant(),
+                ScoreStarName + " " + scoreGoal.ToString("#,##0", CultureInfo.InvariantCulture),
+                ComboStarName + " " + comboGoal,
+                (string.IsNullOrEmpty(BossStarName) ? labels[2] ?? "" : BossStarName).ToUpperInvariant(),
             };
 
             // Sao sáng luôn từ trái qua phải (1 sao = sao trái): đưa điều kiện ĐÃ ĐẠT lên trước,

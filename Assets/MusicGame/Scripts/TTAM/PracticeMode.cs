@@ -1,3 +1,4 @@
+using System;
 using Firebase.Auth;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -13,19 +14,7 @@ using UnityEngine.SceneManagement;
 public static class PracticeMode
 {
     public const string SceneName = "Practice";
-    public const string TutorialKey = "TutorialDone";
-    private static string AccountTutorialKey
-{
-    get
-    {
-        var user = FirebaseAuth.DefaultInstance.CurrentUser;
-
-        if (user == null)
-            return null;
-
-        return TutorialKey + "_" + user.UserId;
-    }
-}          // trùng tên cờ cũ của TutorialFlow / SelectLevel
+    public const string TutorialKey = "TutorialDone";          // trùng tên cờ cũ của TutorialFlow / SelectLevel
     private const string LobbyScene = "SelectSong";
 
     /// <summary>Đang ở scene luyện tập (cả 2 chế độ).</summary>
@@ -37,18 +26,26 @@ public static class PracticeMode
     /// <summary>true = đếm ngược READY/GO chờ, để hướng dẫn chạy trước (RhythmCountdown kiểm tra).</summary>
     public static bool HoldCountdown => InScene && IsTutorial;
 
-    public static bool TutorialDone
-{
-    get
+    public static bool TutorialDone => PlayerPrefs.GetInt(AccountKey, 0) == 1;
+
+    // Cờ hướng dẫn riêng từng tài khoản; chưa đăng nhập (chạy thẳng sảnh trong Editor) thì dùng cờ chung của máy
+    private static string AccountKey
     {
-        string key = AccountTutorialKey;
-
-        if (string.IsNullOrEmpty(key))
-            return true;
-
-        return PlayerPrefs.GetInt(key, 0) == 1;
+        get
+        {
+            try
+            {
+                FirebaseUser user = FirebaseAuth.DefaultInstance.CurrentUser;
+                if (user != null && !string.IsNullOrEmpty(user.UserId))
+                    return TutorialKey + "_" + user.UserId;
+            }
+            catch (Exception e)
+            {
+                Debug.LogWarning("[Practice] Firebase chưa sẵn sàng: " + e.Message);
+            }
+            return TutorialKey;
+        }
     }
-}
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetStatics()
@@ -104,38 +101,23 @@ public static class PracticeMode
     }
 
     public static void CompleteTutorial()
-{
-    string key = AccountTutorialKey;
-
-    if (!string.IsNullOrEmpty(key))
     {
-        PlayerPrefs.SetInt(key, 1);
+        PlayerPrefs.SetInt(AccountKey, 1);
+        PlayerPrefs.Save();
+        IsTutorial = false;
+    }
+
+    public static void ResetTutorial()
+    {
+        PlayerPrefs.DeleteKey(AccountKey);
         PlayerPrefs.Save();
     }
 
-    IsTutorial = false;
-}
-
-    #if UNITY_EDITOR
-[UnityEditor.MenuItem("Tools/Tutorial/Reset Tutorial")]
-#endif
-public static void ResetTutorial()
-{
-    string key = AccountTutorialKey;
-
-    if (string.IsNullOrEmpty(key))
-    {
-        Debug.LogWarning("Chua dang nhap tai khoan!");
-        return;
-    }
-
-    PlayerPrefs.DeleteKey(key);
-    PlayerPrefs.Save();
-
-    Debug.Log("Reset Tutorial thanh cong!");
-}
-
     // ---------------------------------------------------------------- kỷ lục luyện tập (theo từng bài)
+    /// <summary>Khoá kỷ lục: riêng theo độ khó (Normal giữ khoá cũ).</summary>
+    public static string RecordKey(string song, PracticeDifficulty difficulty) =>
+        difficulty == PracticeDifficulty.Normal ? song : song + "_" + difficulty;
+
     public static int BestAccuracy(string song) => PlayerPrefs.GetInt("PracticeBest_" + song, 0);
 
     /// <summary>Lưu kỷ lục độ chính xác (%) của bài. Trả về true nếu là kỷ lục mới.</summary>

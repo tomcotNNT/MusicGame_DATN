@@ -94,10 +94,10 @@ public class PlayerControllerSub : MonoBehaviour
     private void Update()
     {
         // Bàn phím (test trong Editor)
-        if (Input.GetKeyDown(leftKey))
+        if (Input.GetKeyDown(leftKey) || Input.GetKeyDown(KeyCode.LeftArrow))
             Attack(true);
 
-        if (Input.GetKeyDown(rightKey))
+        if (Input.GetKeyDown(rightKey) || Input.GetKeyDown(KeyCode.RightArrow))
             Attack(false);
     }
 

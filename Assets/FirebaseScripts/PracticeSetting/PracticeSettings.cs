@@ -18,6 +18,20 @@ public static class PracticeSettings
 
     public static string SongName;
 
+    /// <summary>Đang luyện tập với bài / độ khó người chơi chọn ở bảng PRACTICE (hướng dẫn thì không áp dụng).</summary>
+    public static bool Active =>
+        PracticeMode.InScene && !PracticeMode.IsTutorial &&
+        SelectedMusic != null && !string.IsNullOrEmpty(SelectedMidi);
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStatics()
+    {
+        Difficulty = PracticeDifficulty.Normal;
+        SelectedMusic = null;
+        SelectedMidi = null;
+        SongName = null;
+    }
+
     public static float FallDuration
     {
         get

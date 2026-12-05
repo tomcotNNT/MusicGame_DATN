@@ -211,7 +211,7 @@ public class PauseMenuUI : MonoBehaviour
     {
         bool on = AudioVolume.EffectsOn;
         effectsLabel.text = on ? "TOUCH EFFECTS  ON" : "TOUCH EFFECTS  OFF";
-        effectsImage.color = on ? Violet : Slate;
+        NeonUI.SetButtonColor(effectsImage, on ? Violet : Slate);
         effectsLabel.color = on ? Color.white : new Color(1, 1, 1, 0.55f);
     }
 
@@ -220,7 +220,7 @@ public class PauseMenuUI : MonoBehaviour
     // ===============================================================
     private RectTransform MakeButton(RectTransform parent, string label, Color color, Vector2 pos, Vector2 size, float fontSize, Action onClick)
     {
-        var img = Img(label.Length > 0 ? label : "Button", parent, ButtonSprite(), color, size);
+        var img = Img(label.Length > 0 ? label : "Button", parent, NeonUI.ThemedButtonSprite(), Color.white, size);
         var rt = img.rectTransform;
         rt.anchoredPosition = pos;
         var btn = img.gameObject.AddComponent<Button>();
@@ -234,6 +234,7 @@ public class PauseMenuUI : MonoBehaviour
         img.gameObject.AddComponent<NeonPressBounce>();
         var t = Text("Label", rt, label, fontSize, Color.white, new Vector2(0, 3), size);
         t.outlineWidth = 0.2f; t.outlineColor = Ink;
+        NeonUI.SetButtonColor(img, color);
         Track(rt);
         return rt;
     }

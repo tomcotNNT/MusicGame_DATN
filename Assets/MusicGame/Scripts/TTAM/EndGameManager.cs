@@ -10,6 +10,12 @@ public class EndGameManager : EndGameBase
 
     private bool bossDefeated;
 
+    // Cốt truyện Màn 2: pháp sư trùm mũ lộ mặt – Count Noctis, chúa tể ma cà rồng
+    protected override string DefaultBossName => "NOCTIS";
+    protected override string ScoreStarName => "CLEANSE BEASTS";
+    protected override string ComboStarName => "BREAK RITUAL";
+    protected override string BossStarName => "DEFEAT NOCTIS";
+
     // Câu kết khi thắng: Màn 2 – nghi thức bị phá, dấu ấn bia mộ thứ hai
     protected override string DefaultWinStory =>
         "THE RITUAL IS BROKEN! THE SAME GRAVE MARK GLOWS ON THE ALTAR...";

@@ -19,7 +19,7 @@ public class AchievementPanel : MonoBehaviour
     [Header("Notice Panel (hiện khi nhận thưởng)")]
     [SerializeField] private GameObject noticePanel;
     [SerializeField] private TMP_Text noticeTitleText;       // "Notice" (có thể bỏ trống)
-    [SerializeField] private TMP_Text noticeMessageText;     // "Bạn nhận được"
+    [SerializeField] private TMP_Text noticeMessageText;     // "You received"
     [SerializeField] private Image noticeRewardIcon;
     [SerializeField] private TMP_Text noticeAmountText;      // "x100"
     [SerializeField] private Button noticeOkButton;
@@ -225,7 +225,9 @@ public class AchievementPanel : MonoBehaviour
     {
         if (noticePanel == null)
         {
-            Debug.LogWarning("AchievementPanel: chưa gán Notice Panel!");
+            // Chưa gán bảng thông báo trong scene -> hiện thông báo nổi
+            NeonToast.Show("YOU RECEIVED " + def.rewardAmount.ToString("N0") +
+                           (def.rewardType == CurrencyManager.CurrencyType.Coin ? " GOLD!" : " DIAMONDS!"));
             return;
         }
 
@@ -233,7 +235,7 @@ public class AchievementPanel : MonoBehaviour
             noticeTitleText.text = "Notice";
 
         if (noticeMessageText != null)
-            noticeMessageText.text = "Bạn nhận được";
+            noticeMessageText.text = "You received";
 
         if (noticeRewardIcon != null)
             noticeRewardIcon.sprite = GetRewardIcon(def.rewardType);

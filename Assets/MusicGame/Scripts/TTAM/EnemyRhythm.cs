@@ -51,6 +51,9 @@ public class EnemyRhythmController : MonoBehaviour
     /// </summary>
     public bool ReportToCombo { get; set; } = true;
     public bool IsCompleted => completed;
+
+    /// <summary>Tắt khi nơi khác tự huỷ quái (Màn 2: để kịp chạy hoạt ảnh Burst).</summary>
+    public bool DestroyOnComplete { get; set; } = true;
     public int CurrentIndex => currentIndex;
     public int TotalNotes => noteTimes == null ? 0 : noteTimes.Length;
 
@@ -223,7 +226,8 @@ public class EnemyRhythmController : MonoBehaviour
 
         onCompleted?.Invoke();
 
-        Destroy(gameObject);
+        if (DestroyOnComplete)
+            Destroy(gameObject);
     }
 
     private void FailSequence()

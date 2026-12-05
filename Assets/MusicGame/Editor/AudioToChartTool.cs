@@ -40,7 +40,7 @@ public class AudioToChartTool : EditorWindow
         public float maxLaneShare = 0.62f;    // 1 làn không quá 62% tổng nốt
         public float minSectionShare = 0.5f;  // mỗi đoạn 4 s có điểm nhấn: tối thiểu 50% mật độ mục tiêu
         public float minStartTime = 1.6f;     // không đặt nốt trước mốc này: nốt cần 1.5 s để rơi / bay tới vạch
-        public float latencyCompMs = -60f;    // bù trễ của khâu phân tích: đo trên 8 bài, nốt ra trễ 45-75 ms -> mặc định -60
+        public float latencyCompMs = 10f;     // bù khâu phân tích: lưới dò được sớm hơn tiếng thật ~10 ms (đo lại 04/12; mức -60 cũ làm nốt sớm 70 ms)
     }
 
     public class Analysis

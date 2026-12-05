@@ -387,3 +387,74 @@ Nguyên nhân tìm được:
 - **Câu kết Màn 2–4 (02/12):** `DefaultWinStory` – Màn 2 *"THE RITUAL IS BROKEN! THE SAME GRAVE MARK GLOWS ON THE ALTAR..."*;
   Màn 3 *"THE SUBMARINE SINKS! IN THE CHEST: AN OLD MAP OF ASTERISK... AND A THIRD GRAVE MARK."*;
   Màn 4 *"THE LAST ANCHOR FALLS! THE GRAVES' FORMATION COLLAPSES - ASTERISK IS SAFE!"*. Sửa được ở ô Win Story. Biên dịch 0 lỗi.
+
+### Đăng nhập / đăng ký (03/12/2026)
+- `AuthManager.cs`: kiểm tra dạng email trước khi gửi; báo lỗi riêng theo `AuthError`; khóa nút khi đang xử lý; báo khi Firebase
+  chưa sẵn sàng; xoá mật khẩu khi đổi bảng; chuyển scene bằng SceneFader; lỗi chỉ ghi Warning (Error Pause không dừng game).
+  Còn phiên cũ → bảng "WELCOME BACK!" CONTINUE / SWITCH ACCOUNT (đăng xuất).
+- `Login.unity` (CRLF): USERNAME → EMAIL (2 chỗ), tiêu đề bảng đăng ký SIGN IN → SIGN UP.
+- `buildcheck.sh` (scratchpad): bỏ qua `Assets/firebase/` (asmdef riêng, trước đó báo lỗi giả). Biên dịch 0 lỗi, chưa chạy thử.
+- Chưa làm: Canvas Constant Pixel Size; Firebase trong mainTemplate.gradle; lưu dữ liệu theo tài khoản.
+
+### ADMIN ở MainMenu + ẩn thưởng đăng nhập (03/12/2026)
+- `MainMenu.unity` (CRLF): object thật `Canvas/AdminButton` (chép từ AdminToggle của sảnh, font HollyBerryPop, góc phải trên) + `MainMenuAdmin.cs`:
+  RESET TUTORIAL xoá cờ TutorialDone → vào sảnh tự chạy hướng dẫn. Ô `onlyInDebugBuild` (đang tắt = hiện cả bản phát hành).
+- `DailyLoginReward`: `Enabled = false` → tạm ẩn popup, dữ liệu streak giữ nguyên. Biên dịch 0 lỗi, chưa chạy thử.
+- **Panel hướng dẫn mới (03/12):** `PracticeTutorial` – thanh gọn 1000×150 ở đáy màn hình (trước 1180×300 ở trên, che combo): ô phím màu theo làn,
+  tên bước, 1 câu ngắn, STEP x/9, chấm tiến độ; quầng sáng ở nút làn cần bấm; SKIP nhỏ góc phải dưới; tạm dừng không tính là chạm tiếp. Biên dịch 0 lỗi.
+- **Đồng bộ giao diện bảng dựng bằng code (03/12):** thêm `UiTheme.cs` + `Resources/UiTheme.asset` (ô khung bảng, nút; để trống = vẽ bằng code).
+  Đang dùng "Khung giao diện pixel neon xanh tím" (cùng ảnh nút PRACTICE ở sảnh), cắt 9 mảnh lúc chạy, không sửa ảnh gốc.
+  `NeonUI.FrameSprite/ThemedButtonSprite/SetButtonColor`; `ThinFrameSprite` giữ khung mảnh cho HUD + thanh hướng dẫn.
+  Màu ý nghĩa của nút chuyển sang chữ (`PauseMenuUI`, `TurnShopPopup` sửa theo). Biên dịch 0 lỗi, chưa chạy thử trong Unity.
+
+### Rà soát tồn đọng trước khi nộp (04/12/2026)
+- `PracticeTutorial`: bỏ "press A / press D" (game chỉ chạy điện thoại), ô phím A/D → L/R.
+- Chữ tiếng Việt người chơi thấy → tiếng Anh: TurnShopPopup, DailyLoginReward, PlayTurnUI, ArchivementPanel, PurchasePanel (nhãn DEMO, đổi tên ô thành `demoLabel`), LevelSelectionManager.
+- Mới `NeonToast`, `LobbyButtons`: Energy "+" mở bảng hồi lượt; VIP/Discount/Share báo COMING SOON; Rate báo cảm ơn. Không sửa scene.
+- Mở khoá màn không được → hiện lý do (toast); nhận thành tựu → toast (2 ô này chưa gán trong scene).
+- PRACTICE: bài + độ khó đã chọn có tác dụng (`PracticeSettings.Active`), kỷ lục riêng theo độ khó, vào qua PracticeMode.OpenPractice.
+- Vàng nạp DEMO không tính vào thành tựu kiếm vàng (`CurrencyData.purchasedCoin`); save cũ đã tính thì giữ nguyên.
+- `SelectLevel`: phím G/R gian lận chỉ còn trong Editor. `AuthManager`: canvas Login co theo màn hình 1920×1080.
+- Biên dịch 0 lỗi, chưa chạy thử. Còn: Firebase chưa có trong mainTemplate.gradle (Force Resolve), MainMenu AdminButton hiện ở bản phát hành.
+- **Màn 1 mất nhạc (04/12):** `Boss1Spawner` – gắn bộ lọc nhạc đục trước khi lên lịch phát; độ đục đầu bài 900 → 1800 Hz (ô mới `startCutoff`);
+  `GuardMusic`: nhạc không chạy quá 0.5 s thì phát lại đúng vị trí, ghi `[Man1] Nhạc:` / `[Man1] Mất nhạc` ra Console.
+  `BackgroundMusic`: vào Practice tắt nhạc sảnh (trước đó chồng 2 nhạc). Chưa tái hiện được lỗi, biên dịch 0 lỗi, chưa chạy thử.
+- **Màn 1 – nhạc loa hỏng + thành phố sáng dần (04/12):** `Boss1Spawner` – lúc đầu nhạc rè, mỏng, không rõ (cắt trầm 450 Hz, cắt cao 1100 Hz, méo 0.75,
+  cộng hưởng 2.5), trong hẳn sau 18 nốt TRÚNG (`notesToRestore`), thay cho theo máu boss; trượt không tụt. `MelodiaCityLight.cs` (mới, tự tạo ở Man1):
+  nền + đường tối lúc đầu, sáng 70% theo âm thanh + 30% theo máu boss, rực lên khi hạ boss. Không sửa scene. Biên dịch 0 lỗi, chưa chạy thử.
+- **Màn 2 – gói A + B (04/12):** không sửa scene/prefab. `BossSpawner2`: hạ boss xong kết thúc sau 4 s (`endAfterDefeat`); vật phẩm chưa tới giai đoạn vẫn ra thưa
+  (`lockedWeight`); bay vào từ cao hơn (`entryHeight` 4.2 thay `edgeHeight` 1.2) để không bị nút làn che; phân thân không đứng xa hơn điểm A/B; quái lỡ lao vào cắn.
+  `EnemyMan2`: kiểu bay theo loại (dơi sóng, đầu lâu zic-zac, ma mờ-hiện, cầu máu đập nhịp), quầng sáng, vẽ trước nhân vật; `EnemyRhythm.DestroyOnComplete` để kịp chạy Burst.
+  `Man2RitualDirector.cs` (mới, tự tạo): 5 nến nghi lễ theo combo (khớp mốc sao 2, phá xong boss mất 5% máu), trăng máu, linh hồn, chớp đỏ khi bị cắn, chữ dẫn truyện, chữ chấm điểm nhỏ 80%.
+  Boss tên NOCTIS; sao: CLEANSE BEASTS / BREAK RITUAL / DEFEAT NOCTIS (`EndGameBase`, `EndGameManager`); `NeonSongHUD` nhãn tên boss nằm gọn trong khung (mọi màn).
+  Không trừ điểm khi bị cắn. Biên dịch 0 lỗi, chưa chạy thử.
+- **Nhịp nhạc Màn 1, 2, Practice (04/12):** đo bằng bộ dò hiệu chuẩn (sai số 3–4 ms): 4 chart `monume-*_auto.mid` sớm hơn nhạc 60–72 ms (do bù trễ −60 của tool).
+  Gắn lại từng nốt vào lưới phách / điểm nhấn thật, dời hoặc bỏ nốt rơi vào chỗ không có tiếng: 4 bài về 0 ms. Không đổi nhạc.
+  `AudioToChartTool` + `audio_to_chart.py`: bù trễ mặc định −60 → +10 ms. `MIDIReader`: khoảng cách tối thiểu nới 20 ms (nốt cách đúng 0.30 s từng có thể bị bỏ).
+  Sửa tiếp: `Man3_auto.mid`, `Man4_auto.mid` (sớm 82 ms), `Man4_halloween_auto.mid` (sớm 72 ms): dời về đúng lưới phách, giữ nguyên số nốt. Biên dịch 0 lỗi, chưa nghe thử trên điện thoại.
+- **Màn 2 – 6 ảnh mới + sửa Pause (04/12):** `Man2Art.cs` + `Resources/Man2Art.asset` (nến, lửa, linh hồn, trăng máu, thánh giá, chén máu, cắt từ `BeatRun Asset (29).png`).
+  Thánh giá: cứ 17 nốt, trúng dập 1 nến. Chén máu: cứ 12 nốt, lỡ thì boss hồi 2 máu. Trăng máu hiện đúng chỗ mặt trăng nền ở giai đoạn 2–3. Không sửa scene.
+  `SongClock.Resume`: dspTime đứng yên lúc pause bị hiểu nhầm là âm thanh kẹt → nốt lệch nhạc sau khi tiếp tục (thấy trong Editor.log); lấy thẳng dspTime. Biên dịch 0 lỗi, chưa chạy thử.
+- **Sửa lỗi cơ bản (04/12):** `LevelData.musicGain` + `LevelManager`: cân âm lượng theo bài, Game Streaming = 0.6 (Level2, LevelPractice). `Man2.unity`: 3 chữ "Trên 500 điểm" → "Score over 500".
+  Biên dịch 0 lỗi, chưa chạy thử. Không tự sửa gradle Firebase (cần Force Resolve để tạo AAR từ .srcaar).
+- **Monume Game bỏ nốt yếu (04/12):** `monume-game-636273_auto.mid` 108 → 79 nốt (bỏ 29 nốt rơi vào tiếng nhẹ; trái 30 / phải 49). Đoạn 42.6–48.6 s trống nốt,
+  nốt cuối 85.8 s. Máu boss, mốc sao tự tính theo số nốt. Dùng chung cho Màn 2 và Practice. Chưa nghe thử.
+  Nhóm chốt: giữ nút ADMIN ở MainMenu, không đổi co giãn Canvas, không thêm tính năng Màn 1.
+- **Màn 2 – bỏ chén máu (04/12):** xoá hẳn vật phẩm chén máu (hồi máu boss, chữ dẫn, ảnh trong `Man2Art`) theo yêu cầu; còn thánh giá. `BossSpawner2`, `Man2RitualDirector`, `EnemyMan2`, `Man2Art`. Chưa chạy thử.
+- **Bảng PRACTICE MODE (04/12):** `PracticeSettingsManager`: nghe thử tắt nhạc sảnh rồi trả lại, âm lượng theo thanh trượt + cân bài, đổi bài vẫn nghe tiếp; nút độ khó sáng/tối + phóng to
+  (bỏ nhuộm xanh); nhớ bài + độ khó lần trước; hiện kỷ lục, thời lượng, mô tả độ khó; lỗi báo toast; chặn bấm Start 2 lần. `PracticeMode.RecordKey` dùng chung với `PracticeResultUI`.
+  `SelectSong.unity`: xếp lại panel (thẻ 1360×754 đúng tỉ lệ, 2 khung, scale 1), nền tối che nút sảnh/ADMIN, 4 chữ mới. Vẫn là object thật. Biên dịch 0 lỗi, chưa chạy thử.
+- **Practice Hard dày nốt (04/12):** 4 chart mới `monume-*_auto_hard.mid` (thêm nốt móc đơn đúng chỗ có tiếng): Shorts 175→280, Theme 109→174, Streaming 96→153, Monume Game 79→126.
+  `LevelData.HardCopy`, `LevelManager`: chỉ dùng ở Practice độ khó Hard; Màn 1, 2 không đổi. Biên dịch 0 lỗi, chưa chơi thử.
+- **PRACTICE MODE xếp lại lần 2 (04/12):** `SelectSong.unity`: thẻ 1520×780, 2 khung 640×372 dùng ảnh mới `NTam/UI/PracticeFrame.png` (cắt sát viền, 9-slice, hiện đúng cả khi chưa Play), chữ to hơn,
+  nền tối 98%. Bỏ bước thay khung lúc chạy. Tên bài Music 1–4 (`LevelPractice.asset` + scene); kỷ lục Practice tính lại theo tên mới. Biên dịch 0 lỗi, chưa chạy thử.
+- **Lấy chọn lọc từ nhánh MRV (04/12):** không merge (MRV kèm BuildGame ~810 MB, đường dẫn gradle ổ E, đổi tên google-services.json). Chép riêng:
+  4 ảnh bìa bài + nút LOGOUT (`LogoutManager`, hỏi lại trước khi thoát); `PracticeMode`: cờ hướng dẫn riêng từng tài khoản (chưa đăng nhập dùng cờ máy); `firebase_url` vào `google-services.json`.
+  `SelectSong.unity`: ảnh bìa trong bảng Practice, nút LOGOUT cạnh SETTING. Biên dịch 0 lỗi, chưa chạy thử.
+- **Rà soát Màn 3, 4 (04/12):** `SubmarineSpawner`, `Boss4Spawner`: hạ boss xong kết thúc sau 5 s / 4 s (`endAfterDefeat`) như Màn 1, 2, không còn chờ trống tới hết bài.
+  `Level4.asset`: Halloween musicGain 0.75 (to hơn Man3.wav 2.5 dB). `StoryMan4.unity`: khung cuối đổi sang "So you're the true form of Gigadeon... FINAL BATTLE!"
+  (khung cũ "The final anchor is here..." ở ngoài cửa hang, sai thứ tự). `Story3-2.png`: sửa chính tả "submanine" → "submarine". Chưa chạy thử.
+- **Gói A Màn 3, 4 (04/12):** `Level4.asset`: Màn 4 chỉ dùng Halloween (không trùng nhạc Màn 3; file `Man4_auto.mid` vẫn giữ). Tên boss HUD: SUBMARINE, GIGADEON (`EndManagerMan3/4`).
+  `StoryEnding.unity`: cảnh kết 3 khung mới (`StoryBG/Ending/Ending_1..3.png`, sửa lời thoại từ khung có sẵn), nền tối, chữ THE END; khung 4, 5 cũ chỉ tắt. Không đổi tên 3 sao. Chưa chạy thử.
+- **Màn 4 bấm không bắt nốt (04/12):** `Man4.unity`: Ramona gán phím mũi tên (Màn 1–3 và 2 nhân vật kia là A/D) → nút lún mà không đánh. Đổi về A/D;
+  `PlayerController1–4` nhận cả A/D và mũi tên, khớp hiệu ứng nút. Biên dịch 0 lỗi, chưa chạy thử.

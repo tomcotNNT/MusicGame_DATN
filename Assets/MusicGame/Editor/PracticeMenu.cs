@@ -17,8 +17,7 @@ public static class PracticeMenu
     [MenuItem("Tools/BeatRun/Reset hướng dẫn lần đầu")]
     private static void ResetTutorial()
     {
-        PlayerPrefs.DeleteKey("TutorialDone");
-        PlayerPrefs.Save();
+        PracticeMode.ResetTutorial();
         Debug.Log("[BeatRun] Đã xoá cờ TutorialDone – vào sảnh sẽ tự mở hướng dẫn.");
     }
 
